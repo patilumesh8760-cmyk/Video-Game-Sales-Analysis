@@ -1,0 +1,1581 @@
+Rank,Name,Platform,Year,Genre,Publisher,NA_Sales,EU_Sales,JP_Sales,Other_Sales,Global_Sales
+1,Wii Sports,Wii,2006,Sports,Nintendo,41.49,29.02,3.77,8.46,82.74
+2,Super Mario Bros.,NES,1985,Platform,Nintendo,29.08,3.58,6.81,0.77,40.24
+3,Mario Kart Wii,Wii,2008,Racing,Nintendo,15.85,12.88,3.79,3.31,35.82
+4,Wii Sports Resort,Wii,2009,Sports,Nintendo,15.75,11.01,3.28,2.96,33.0
+5,Pokemon Red/Pokemon Blue,GB,1996,Role-Playing,Nintendo,11.27,8.89,10.22,1.0,31.37
+6,Tetris,GB,1989,Puzzle,Nintendo,23.2,2.26,4.22,0.58,30.26
+7,New Super Mario Bros.,DS,2006,Platform,Nintendo,11.38,9.23,6.5,2.9,30.01
+8,Wii Play,Wii,2006,Misc,Nintendo,14.03,9.2,2.93,2.85,29.02
+9,New Super Mario Bros. Wii,Wii,2009,Platform,Nintendo,14.59,7.06,4.7,2.26,28.62
+10,Duck Hunt,NES,1984,Shooter,Nintendo,26.93,0.63,0.28,0.47,28.31
+11,Nintendogs,DS,2005,Simulation,Nintendo,9.07,11.0,1.93,2.75,24.76
+12,Mario Kart DS,DS,2005,Racing,Nintendo,9.81,7.57,4.13,1.92,23.42
+13,Pokemon Gold/Pokemon Silver,GB,1999,Role-Playing,Nintendo,9.0,6.18,7.2,0.71,23.1
+14,Wii Fit,Wii,2007,Sports,Nintendo,8.94,8.03,3.6,2.15,22.72
+15,Wii Fit Plus,Wii,2009,Sports,Nintendo,9.09,8.59,2.53,1.79,22.0
+16,Kinect Adventures!,X360,2010,Misc,Microsoft Game Studios,14.97,4.94,0.24,1.67,21.82
+17,Grand Theft Auto V,PS3,2013,Action,Take-Two Interactive,7.01,9.27,0.97,4.14,21.4
+18,Grand Theft Auto: San Andreas,PS2,2004,Action,Take-Two Interactive,9.43,0.4,0.41,10.57,20.81
+19,Super Mario World,SNES,1990,Platform,Nintendo,12.78,3.75,3.54,0.55,20.61
+20,Brain Age: Train Your Brain,DS,2005,Misc,Nintendo,4.75,9.26,4.16,2.05,20.22
+21,Pokemon Diamond/Pokemon Pearl,DS,2006,Role-Playing,Nintendo,6.42,4.52,6.04,1.37,18.36
+22,Super Mario Land,GB,1989,Platform,Nintendo,10.83,2.71,4.18,0.42,18.14
+23,Super Mario Bros. 3,NES,1988,Platform,Nintendo,11.47,3.14,3.84,0.55,17.28
+24,Grand Theft Auto V,X360,2013,Action,Take-Two Interactive,9.63,5.31,0.06,1.38,16.38
+25,Grand Theft Auto: Vice City,PS2,2002,Action,Take-Two Interactive,8.41,5.49,0.47,1.78,16.15
+26,Pokemon Ruby/Pokemon Sapphire,GBA,2002,Role-Playing,Nintendo,6.06,3.9,5.38,0.5,15.85
+27,Pokemon Black/Pokemon White,DS,2010,Role-Playing,Nintendo,5.57,3.28,5.65,0.82,15.32
+28,Brain Age 2: More Training,DS,2005,Puzzle,Nintendo,3.44,5.36,5.32,1.18,15.3
+29,Gran Turismo 3: A-Spec,PS2,2001,Racing,Sony Computer Entertainment,6.88,5.1,1.87,1.16,14.98
+30,Call of Duty: Modern Warfare 3,X360,2011,Shooter,Activision,9.03,4.28,0.13,1.32,14.76
+31,Call of Duty: Black Ops,X360,2010,Shooter,Activision,9.67,3.73,0.11,1.13,14.64
+32,Pokemon X/Pokemon Y,3DS,2013,Role-Playing,Nintendo,5.17,4.05,4.34,0.79,14.35
+33,Call of Duty: Black Ops II,PS3,2012,Shooter,Activision,4.99,5.88,0.65,2.52,14.03
+34,Call of Duty: Black Ops II,X360,2012,Shooter,Activision,8.25,4.3,0.07,1.12,13.73
+35,Call of Duty: Modern Warfare 2,X360,2009,Shooter,Activision,8.52,3.63,0.08,1.29,13.51
+36,Call of Duty: Modern Warfare 3,PS3,2011,Shooter,Activision,5.54,5.82,0.49,1.62,13.46
+37,Grand Theft Auto III,PS2,2001,Action,Take-Two Interactive,6.99,4.51,0.3,1.3,13.1
+38,Super Smash Bros. Brawl,Wii,2008,Fighting,Nintendo,6.75,2.61,2.66,1.02,13.04
+39,Call of Duty: Black Ops,PS3,2010,Shooter,Activision,5.98,4.44,0.48,1.83,12.73
+40,Mario Kart 7,3DS,2011,Racing,Nintendo,4.74,3.91,2.67,0.89,12.21
+41,Halo 3,X360,2007,Shooter,Microsoft Game Studios,7.97,2.83,0.13,1.21,12.14
+42,Grand Theft Auto V,PS4,2014,Action,Take-Two Interactive,3.8,5.81,0.36,2.02,11.98
+43,Super Mario 64,N64,1996,Platform,Nintendo,6.91,2.85,1.91,0.23,11.89
+44,Gran Turismo 4,PS2,2004,Racing,Sony Computer Entertainment,3.01,0.01,1.1,7.53,11.66
+45,Super Mario Galaxy,Wii,2007,Platform,Nintendo,6.16,3.4,1.2,0.76,11.52
+46,Pokemon Omega Ruby/Pokemon Alpha Sapphire,3DS,2014,Role-Playing,Nintendo,4.23,3.37,3.08,0.65,11.33
+47,Gran Turismo,PS,1997,Racing,Sony Computer Entertainment,4.02,3.87,2.54,0.52,10.95
+48,Call of Duty: Ghosts,X360,2013,Shooter,Activision,6.72,2.63,0.04,0.82,10.21
+49,Halo: Reach,X360,2010,Shooter,Microsoft Game Studios,7.03,1.98,0.08,0.78,9.87
+50,Halo 4,X360,2012,Shooter,Microsoft Game Studios,6.63,2.36,0.04,0.73,9.76
+51,Final Fantasy VII,PS,1997,Role-Playing,Sony Computer Entertainment,3.01,2.47,3.28,0.96,9.72
+52,Silent Hill 2014,PS,1995,Action,Konami Digital Entertainment,4.81,2.98,0.61,1.02,9.42
+53,Minecraft,X360,2013,Misc,Microsoft Game Studios,5.58,2.83,0.02,0.77,9.2
+54,The Elder Scrolls V: Skyrim,X360,2011,Role-Playing,Bethesda Softworks,5.03,2.86,0.1,0.85,8.84
+55,Super Mario Kart,SNES,1992,Racing,Nintendo,3.54,1.24,3.81,0.18,8.76
+56,FIFA 16,PS4,2015,Sports,Electronic Arts,1.11,6.06,0.06,1.26,8.49
+57,Super Smash Bros. for Nintendo 3DS,3DS,2014,Fighting,Nintendo,3.24,2.29,2.42,0.54,8.49
+58,The Sims 3,PC,2009,Simulation,Electronic Arts,0.98,6.42,0.0,0.71,8.11
+59,Call of Duty: Advanced Warfare,PS4,2014,Shooter,Activision,2.8,3.3,0.14,1.37,7.61
+60,The Legend of Zelda: Ocarina of Time,N64,1998,Action,Nintendo,4.1,1.89,1.45,0.16,7.6
+61,Mario Kart 8,WiiU,2014,Racing,Nintendo,3.13,2.07,1.27,0.49,6.96
+62,Fallout IV: 2010,GB,1996,Role-Playing,Bethesda Softworks,2.55,1.47,1.65,1.29,6.96
+63,Metal Gear Solid IV: Chronicles,GC,2005,Role-Playing,Konami Digital Entertainment,3.72,1.8,0.64,0.78,6.94
+64,Fallout 4,PS4,2015,Role-Playing,Bethesda Softworks,2.47,3.12,0.24,1.07,6.91
+65,Uncharted 3: Drake's Deception,PS3,2011,Action,Sony Computer Entertainment,2.77,2.8,0.19,1.06,6.81
+66,Bioshock All-Stars,Wii,2007,Puzzle,Take-Two Interactive,2.59,2.11,0.08,1.92,6.7
+67,Pokemon HD: 2006,GB,1999,Role-Playing,Nintendo,3.55,1.43,1.23,0.46,6.67
+68,Castlevania Chronicles,PC,2007,Platform,Konami Digital Entertainment,3.02,1.57,0.23,1.82,6.64
+69,Red Dead Redemption,PS3,2010,Action,Take-Two Interactive,2.79,2.61,0.17,1.03,6.6
+70,FIFA 15,PS4,2014,Sports,Electronic Arts,0.79,4.29,0.05,1.47,6.59
+71,World of Warcraft,PC,2004,Role-Playing,Activision,0.07,0.11,0.0,6.18,6.34
+72,God of War Ultimate,WiiU,2015,Action,Sony Computer Entertainment,3.05,1.5,0.09,1.57,6.21
+73,Gears of War 3,X360,2011,Shooter,Microsoft Game Studios,4.05,1.53,0.07,0.49,6.14
+74,Age of Empires III: Generations,DS,2007,Strategy,Microsoft Game Studios,3.07,1.5,0.44,0.96,5.97
+75,Castlevania IV: Evolution,WiiU,2014,Platform,Konami Digital Entertainment,2.54,2.05,0.47,0.9,5.96
+76,The Last of Us,PS3,2013,Action,Sony Computer Entertainment,2.74,2.05,0.17,0.96,5.91
+77,Super Mario HD: Evolution,Wii,2010,Platform,Nintendo,2.83,1.87,0.44,0.71,5.85
+78,Silent Hill III: Ultimate,Wii,2006,Action,Konami Digital Entertainment,2.4,1.2,0.33,1.89,5.82
+79,God of War Unleashed,3DS,2015,Fighting,Sony Computer Entertainment,2.49,1.46,0.46,1.26,5.67
+80,Tetris III: 2006,X360,2009,Puzzle,Nintendo,1.99,1.31,0.41,1.9,5.61
+81,Halo IV: All-Stars,PC,2005,Shooter,Microsoft Game Studios,1.95,1.57,0.45,1.46,5.43
+82,Silent Hill 2010,PSP,2008,Action,Konami Digital Entertainment,1.94,1.88,0.08,1.51,5.41
+83,Metal Gear Solid Revolution,PC,2004,Action,Konami Digital Entertainment,2.22,1.56,0.48,1.06,5.32
+84,Age of Empires III: 2014,XB,2001,Fighting,Microsoft Game Studios,2.3,1.16,0.45,1.39,5.3
+85,Resident Evil HD: All-Stars,GBA,2005,Action,Capcom,2.22,1.11,0.07,1.86,5.26
+86,Command & Conquer II: Evolution,PS3,2011,Strategy,Tecmo Koei,1.91,1.18,0.35,1.81,5.25
+87,Metal Gear Solid 4: Guns of the Patriots,PS3,2008,Action,Konami Digital Entertainment,1.94,1.73,0.83,0.73,5.24
+88,Assassin's Creed 2006,DS,2009,Action,Ubisoft,2.67,1.81,0.29,0.47,5.24
+89,Need for Speed 3D: 2012,DS,2008,Racing,Electronic Arts,2.88,1.75,0.49,0.12,5.24
+90,Diablo III,PC,2012,Role-Playing,Activision,2.43,2.15,0.0,0.62,5.2
+91,Tekken II: Prime,PS2,2004,Fighting,Namco Bandai Games,2.69,1.23,1.1,0.1,5.12
+92,Castlevania: Prime,GC,2000,Platform,Konami Digital Entertainment,1.94,1.7,0.16,1.31,5.11
+93,Resident Evil 5,PS3,2009,Action,Capcom,1.96,1.41,1.08,0.65,5.1
+94,LEGO IV: 2016,PC,2010,Adventure,Warner Bros. Interactive Entertainment,2.66,1.06,0.11,1.21,5.04
+95,God of War III: Retribution,PC,2009,Action,Sony Computer Entertainment,2.03,1.68,0.2,1.12,5.03
+96,Halo 8: Origins,PS,1999,Shooter,Microsoft Game Studios,2.02,1.29,0.47,1.23,5.01
+97,The Sims Vengeance,PSP,2009,Simulation,Electronic Arts,2.4,1.01,0.42,1.17,5.0
+98,Final Fantasy Tournament,PS3,2007,Sports,Square Enix,2.26,1.7,0.36,0.61,4.93
+99,God of War III,PS3,2010,Action,Sony Computer Entertainment,2.74,1.36,0.12,0.63,4.84
+100,Bioshock 3D: Prime,GB,1999,Shooter,Take-Two Interactive,2.16,1.48,0.41,0.79,4.84
+101,StarCraft II: Wings of Liberty,PC,2010,Strategy,Activision,2.56,1.68,0.0,0.59,4.83
+102,Batman: Arkham City,PS3,2011,Action,Warner Bros. Interactive Entertainment,2.11,1.93,0.11,0.68,4.83
+103,Kingdom Hearts II,PS2,2005,Role-Playing,Square Enix,2.2,0.58,1.38,0.59,4.75
+104,Madden NFL Tournament,GBA,2001,Sports,Electronic Arts,1.73,1.31,0.46,1.17,4.67
+105,Pac-Man II: Tournament,PC,2003,Puzzle,Namco Bandai Games,2.33,1.42,0.33,0.55,4.63
+106,NBA 2K Unleashed,PC,2010,Sports,Take-Two Interactive,1.63,1.08,0.27,1.56,4.54
+107,Command & Conquer Ultimate,GB,1997,Strategy,Electronic Arts,2.1,1.54,0.43,0.46,4.53
+108,Bioshock II: Unleashed,3DS,2013,Shooter,Take-Two Interactive,2.22,1.36,0.44,0.43,4.45
+109,Halo III: Revolution,PS2,2001,Shooter,Microsoft Game Studios,1.84,1.25,0.38,0.97,4.44
+110,Monster Hunter Ultimate,DS,2009,Role-Playing,Capcom,2.14,1.23,0.94,0.08,4.39
+111,Final Fantasy Tournament,PS2,2003,Role-Playing,Square Enix,2.22,0.97,0.35,0.85,4.39
+112,God of War Evolution,PSP,2012,Action,Sony Computer Entertainment,2.35,1.19,0.17,0.65,4.36
+113,Tekken III: Evolution,PS4,2015,Fighting,Namco Bandai Games,2.13,1.18,0.88,0.08,4.27
+114,Battlefield 2016,N64,1995,Shooter,Electronic Arts,2.27,1.07,0.38,0.55,4.27
+115,Castlevania 1: 2014,N64,1996,Platform,Konami Digital Entertainment,2.14,0.86,0.31,0.94,4.25
+116,Street Fighter II: Generations,DS,2006,Fighting,Capcom,1.54,1.38,0.39,0.9,4.21
+117,Pac-Man III: Revolution,XB,2004,Puzzle,THQ,1.66,1.11,0.05,1.36,4.18
+118,Tetris IV: Prime,PS2,2005,Puzzle,Warner Bros. Interactive Entertainment,2.0,1.09,0.08,0.97,4.14
+119,Castlevania Chronicles,N64,1996,Platform,Konami Digital Entertainment,2.18,1.11,0.09,0.74,4.12
+120,Sonic the Hedgehog Retribution,PSP,2007,Platform,Sega,2.14,0.83,0.31,0.82,4.1
+121,Bioshock 3D: Chronicles,PS,1999,Shooter,Take-Two Interactive,2.05,1.17,0.07,0.8,4.09
+122,Borderlands HD: Vengeance,DS,2008,Shooter,Take-Two Interactive,1.77,1.36,0.09,0.85,4.07
+123,Star Wars HD: Retribution,PS,1995,Action,LucasArts,1.91,1.03,0.22,0.91,4.07
+124,Age of Empires Arena,GBA,2001,Strategy,Microsoft Game Studios,1.63,1.22,0.22,0.93,4.0
+125,Tom Clancy's 2006,WiiU,2015,Shooter,Ubisoft,2.1,0.92,0.07,0.89,3.98
+126,Street Fighter Unleashed,WiiU,2015,Fighting,Capcom,1.92,1.25,0.36,0.43,3.96
+127,Assassin's Creed Chronicles,XOne,2013,Action,Ubisoft,1.96,1.29,0.06,0.65,3.96
+128,Half-Life 2,PC,2004,Shooter,Vivendi Games,2.28,1.22,0.0,0.43,3.93
+129,Castlevania 3D: Retribution,GBA,2004,Racing,Konami Digital Entertainment,1.54,0.99,0.06,1.33,3.92
+130,Borderlands 2006,DS,2009,Shooter,Take-Two Interactive,2.13,0.89,0.33,0.57,3.92
+131,Pac-Man 3D: Origins,PS3,2010,Puzzle,Namco Bandai Games,1.65,1.31,0.27,0.69,3.92
+132,Super Mario 2012,DS,2010,Platform,Nintendo,1.83,1.06,0.26,0.74,3.89
+133,Tom Clancy's: Evolution,PS,1998,Shooter,Sega,1.45,1.04,0.08,1.31,3.88
+134,Mega Man 2010,XOne,2016,Misc,Capcom,1.58,1.07,0.28,0.93,3.86
+135,LEGO Vengeance,PSP,2007,Adventure,Warner Bros. Interactive Entertainment,1.38,1.21,0.1,1.14,3.83
+136,Spyro the Dragon 3D: Chronicles,XB,2002,Platform,Sony Computer Entertainment,1.63,0.91,0.09,1.18,3.81
+137,Street Fighter Arena,DS,2006,Fighting,Capcom,1.9,0.78,0.69,0.43,3.8
+138,Guitar Hero: 2016,PS3,2011,Misc,Activision,1.89,1.02,0.36,0.52,3.79
+139,Battlefield 2012,PS3,2007,Shooter,Electronic Arts,1.81,0.93,0.1,0.95,3.79
+140,Far Cry 3D: Arena,PS3,2010,Shooter,Ubisoft,1.55,0.78,0.07,1.36,3.76
+141,Crash Bandicoot 2012,GB,1996,Platform,Sony Computer Entertainment,1.79,0.85,0.19,0.91,3.74
+142,The Witcher 3: Wild Hunt,PS4,2015,Role-Playing,Namco Bandai Games,0.96,2.0,0.21,0.56,3.73
+143,Pac-Man Origins,Wii,2008,Puzzle,Namco Bandai Games,1.7,1.26,0.04,0.73,3.73
+144,Pac-Man Arena,PS,1996,Puzzle,Namco Bandai Games,1.86,0.92,0.33,0.61,3.72
+145,Star Wars 2010,X360,2010,Action,LucasArts,1.89,1.03,0.08,0.71,3.71
+146,Spyro the Dragon Revolution,PS2,2004,Platform,Sony Computer Entertainment,1.66,0.91,0.17,0.95,3.69
+147,Street Fighter Legacy,PC,2000,Fighting,Capcom,1.46,0.96,0.32,0.94,3.68
+148,Rayman 8: Ultimate,N64,1997,Platform,Ubisoft,1.91,1.08,0.34,0.32,3.65
+149,Resident Evil 8: Unleashed,PC,2001,Action,Capcom,1.95,0.91,0.09,0.69,3.64
+150,Rayman 5: Evolution,N64,1998,Platform,Ubisoft,1.87,0.86,0.2,0.64,3.57
+151,Sonic the Hedgehog IV: Evolution,PS4,2015,Platform,Sega,1.42,0.84,0.33,0.97,3.56
+152,Rayman IV: Tournament,Wii,2012,Platform,Ubisoft,1.33,1.2,0.31,0.71,3.55
+153,Tony Hawk's Pro Skater 2014,PS4,2016,Sports,Activision,1.74,1.03,0.08,0.69,3.54
+154,Madden NFL Legacy,N64,1999,Sports,Electronic Arts,1.25,0.93,0.25,1.1,3.53
+155,Mega Man III: Origins,XOne,2016,Platform,Capcom,1.82,0.71,0.28,0.71,3.52
+156,Metal Gear Solid III: Origins,XB,2003,Action,Konami Digital Entertainment,1.7,1.05,0.33,0.43,3.51
+157,Civilization 4: Ultimate,N64,1997,Strategy,Take-Two Interactive,1.63,0.76,0.18,0.94,3.51
+158,Star Wars Evolution,GC,2001,Action,LucasArts,1.65,0.95,0.21,0.68,3.49
+159,Madden NFL: 2012,PS4,2016,Sports,Electronic Arts,1.27,0.82,0.21,1.16,3.46
+160,Tekken: Tournament,PC,2011,Fighting,Atari,1.62,1.05,0.24,0.55,3.46
+161,Gran Turismo Legacy,PC,2010,Racing,Sony Computer Entertainment,1.73,0.88,0.33,0.47,3.41
+162,SimCity All-Stars,PS,1995,Simulation,Electronic Arts,1.83,0.84,0.15,0.59,3.41
+163,Madden NFL 2012,PS2,2001,Sports,Electronic Arts,1.74,1.02,0.21,0.43,3.4
+164,Gran Turismo III: Unleashed,XB,2005,Racing,Sony Computer Entertainment,1.52,1.15,0.16,0.54,3.37
+165,Assassin's Creed IV: Black Flag,PS3,2013,Action,Ubisoft,1.07,1.55,0.11,0.61,3.34
+166,Rayman II: Origins,PS4,2014,Platform,Ubisoft,1.64,1.02,0.12,0.55,3.33
+167,Final Fantasy III: All-Stars,PC,2016,Role-Playing,Square Enix,1.61,0.89,0.74,0.06,3.3
+168,Silent Hill 2010,PS,1995,Action,Konami Digital Entertainment,1.61,0.7,0.08,0.89,3.28
+169,Super Mario Revolution,GBA,2005,Platform,Nintendo,1.47,0.87,0.28,0.66,3.28
+170,Counter-Strike: Source,PC,2004,Shooter,Vivendi Games,1.88,1.05,0.0,0.34,3.27
+171,Far Cry: Origins,PC,2013,Adventure,Ubisoft,1.63,1.01,0.13,0.5,3.27
+172,God of War: All-Stars,PS3,2007,Action,THQ,1.41,0.66,0.05,1.14,3.26
+173,Civilization IV: Origins,PSP,2008,Strategy,Take-Two Interactive,1.64,0.87,0.13,0.6,3.24
+174,Just Dance IV: 2008,N64,1997,Role-Playing,Ubisoft,1.22,0.73,0.52,0.77,3.24
+175,Halo IV: Ultimate,PC,2012,Shooter,Microsoft Game Studios,1.76,0.96,0.04,0.46,3.22
+176,Fallout Evolution,PC,2010,Role-Playing,Bethesda Softworks,1.4,1.08,0.67,0.06,3.21
+177,Mega Man 3D: 2016,GB,1995,Adventure,Capcom,1.4,0.88,0.17,0.75,3.2
+178,Just Dance Evolution,PC,2006,Misc,Ubisoft,1.39,1.1,0.25,0.46,3.2
+179,Just Dance IV: Tournament,WiiU,2013,Misc,Ubisoft,1.29,0.85,0.25,0.79,3.18
+180,Resident Evil Arena,GC,2003,Action,Sega,1.55,1.04,0.12,0.46,3.17
+181,Halo Generations,PC,2015,Action,Microsoft Game Studios,1.19,1.04,0.19,0.74,3.16
+182,Tekken Revolution,PSP,2011,Strategy,Namco Bandai Games,1.34,0.7,0.06,1.06,3.16
+183,Mortal Kombat: 2014,XB,2005,Fighting,Warner Bros. Interactive Entertainment,1.47,1.03,0.38,0.25,3.13
+184,Battlefield HD: Unleashed,WiiU,2014,Simulation,Capcom,1.39,0.79,0.2,0.74,3.12
+185,Age of Empires II: 2012,PS3,2009,Strategy,Microsoft Game Studios,1.29,1.06,0.2,0.57,3.12
+186,NBA 2K 8: Vengeance,PS2,2000,Sports,Take-Two Interactive,1.35,0.89,0.13,0.74,3.11
+187,Pro Evolution Soccer 7: Revolution,PS2,2004,Puzzle,Konami Digital Entertainment,1.28,0.83,0.21,0.76,3.08
+188,Pokemon 2014,PSP,2007,Role-Playing,Nintendo,1.44,0.88,0.69,0.06,3.07
+189,Final Fantasy III: All-Stars,PC,2005,Role-Playing,Square Enix,1.2,0.92,0.35,0.59,3.06
+190,Castlevania 8: Origins,Wii,2008,Simulation,Konami Digital Entertainment,1.23,0.8,0.13,0.88,3.04
+191,Gran Turismo II: Generations,GC,2004,Racing,Sony Computer Entertainment,1.46,0.67,0.09,0.81,3.03
+192,Castlevania III: Generations,GB,1997,Platform,Konami Digital Entertainment,1.45,0.81,0.18,0.59,3.03
+193,WWE SmackDown: 2010,X360,2010,Fighting,THQ,1.14,1.04,0.24,0.56,2.98
+194,Mega Man II: Unleashed,X360,2012,Platform,THQ,1.54,0.8,0.22,0.4,2.96
+195,Metal Gear Solid III: Legacy,XB,2003,Action,Konami Digital Entertainment,1.47,1.01,0.18,0.3,2.96
+196,Street Fighter Prime,XB,2005,Action,Capcom,1.41,0.9,0.15,0.49,2.95
+197,Crash Bandicoot Retribution,PS2,2003,Platform,Sony Computer Entertainment,1.55,0.64,0.11,0.62,2.92
+198,Age of Empires 2: Origins,PC,2000,Strategy,Microsoft Game Studios,1.09,0.64,0.15,1.03,2.91
+199,Age of Empires II: Generations,PS3,2006,Simulation,Microsoft Game Studios,1.33,0.86,0.04,0.67,2.9
+200,Battlefield: Tournament,GC,2002,Shooter,Electronic Arts,1.38,0.96,0.23,0.33,2.9
+201,Assassin's Creed Unleashed,N64,1999,Action,Ubisoft,1.02,0.61,0.25,1.02,2.9
+202,Sonic the Hedgehog III: Arena,N64,1997,Strategy,Sega,1.16,0.89,0.1,0.73,2.88
+203,Just Dance 6: Ultimate,PC,2009,Misc,Ubisoft,1.13,0.73,0.28,0.73,2.87
+204,Command & Conquer IV: Evolution,DS,2006,Strategy,Electronic Arts,1.29,0.74,0.07,0.76,2.86
+205,Dragon Quest Origins,PSP,2007,Role-Playing,Square Enix,1.49,0.76,0.47,0.11,2.83
+206,Civilization 4: 2012,PS3,2006,Strategy,Take-Two Interactive,1.15,0.67,0.25,0.76,2.83
+207,Assassin's Creed II: 2014,PS4,2015,Action,Bethesda Softworks,1.49,0.93,0.05,0.35,2.82
+208,Tekken Revolution,WiiU,2016,Fighting,Namco Bandai Games,1.04,0.64,0.67,0.46,2.81
+209,NBA 2K II: Revolution,Wii,2010,Sports,Activision,1.44,0.84,0.07,0.44,2.79
+210,Pokemon Arena,GBA,2004,Role-Playing,Disney Interactive Studios,1.51,0.79,0.23,0.23,2.76
+211,Tony Hawk's Pro Skater Origins,XB,2003,Sports,Activision,0.98,0.68,0.07,1.03,2.76
+212,Mortal Kombat 2010,PS2,2002,Fighting,Warner Bros. Interactive Entertainment,1.34,0.77,0.58,0.05,2.74
+213,Tekken 2012,PC,2008,Fighting,Namco Bandai Games,1.3,0.67,0.44,0.33,2.74
+214,The Sims HD: Tournament,GB,1997,Simulation,Electronic Arts,1.18,0.58,0.09,0.89,2.74
+215,Need for Speed: Origins,PS3,2008,Racing,Electronic Arts,1.16,0.92,0.27,0.39,2.74
+216,Pac-Man HD: Arena,PS,1996,Puzzle,Namco Bandai Games,1.04,0.85,0.24,0.59,2.72
+217,Need for Speed 2006,Wii,2008,Racing,Electronic Arts,0.97,0.64,0.17,0.92,2.7
+218,God of War II: Generations,GBA,2000,Adventure,Sony Computer Entertainment,1.28,0.94,0.23,0.25,2.7
+219,Pokemon 1: Generations,N64,1996,Role-Playing,Nintendo,1.42,0.77,0.28,0.22,2.69
+220,Battlefield Chronicles,XB,2005,Fighting,Electronic Arts,0.95,0.86,0.3,0.57,2.68
+221,FIFA IV: Evolution,PC,2015,Sports,Electronic Arts,1.15,0.66,0.04,0.83,2.68
+222,Mortal Kombat: Prime,WiiU,2013,Fighting,Warner Bros. Interactive Entertainment,1.03,0.91,0.34,0.39,2.67
+223,Tony Hawk's Pro Skater III: 2008,GC,2003,Adventure,Activision,1.14,0.67,0.21,0.64,2.66
+224,Super Mario II: Prime,PC,2015,Platform,Bethesda Softworks,1.37,0.55,0.03,0.69,2.64
+225,Street Fighter 3D: Tournament,PSP,2010,Fighting,Capcom,1.24,0.86,0.44,0.09,2.63
+226,Madden NFL: Ultimate,X360,2010,Sports,Electronic Arts,1.16,0.58,0.07,0.81,2.62
+227,Pokemon II: Revolution,PC,2005,Role-Playing,Nintendo,1.28,0.77,0.28,0.29,2.62
+228,Command & Conquer Legacy,XB,2002,Strategy,Electronic Arts,0.96,0.69,0.03,0.93,2.61
+229,Battlefield 2014,PS3,2012,Shooter,Electronic Arts,1.31,0.73,0.03,0.54,2.61
+230,Tekken IV: Chronicles,DS,2006,Role-Playing,Namco Bandai Games,1.2,0.64,0.44,0.33,2.61
+231,Final Fantasy: Revolution,X360,2008,Role-Playing,Square Enix,1.37,0.56,0.61,0.06,2.6
+232,Borderlands 3D: Vengeance,PC,2010,Adventure,Take-Two Interactive,0.99,0.56,0.07,0.97,2.59
+233,Pac-Man: Arena,Wii,2010,Puzzle,Namco Bandai Games,0.93,0.56,0.14,0.96,2.59
+234,Tony Hawk's Pro Skater III: Vengeance,PSP,2008,Sports,Activision,1.15,0.57,0.19,0.67,2.58
+235,Star Wars 3D: 2014,PS,1995,Action,LucasArts,1.4,0.88,0.07,0.23,2.58
+236,Just Dance 1: Chronicles,PS2,2004,Misc,Ubisoft,0.96,0.57,0.19,0.86,2.58
+237,Battlefield II: Tournament,WiiU,2013,Shooter,Electronic Arts,1.22,0.56,0.06,0.71,2.55
+238,SimCity Unleashed,GB,1998,Simulation,Electronic Arts,1.12,0.58,0.03,0.82,2.55
+239,The Sims Arena,GC,2003,Simulation,Electronic Arts,0.99,0.82,0.07,0.66,2.54
+240,Borderlands IV: 2008,WiiU,2015,Shooter,Take-Two Interactive,1.12,0.81,0.19,0.41,2.53
+241,Dragon Quest Legacy,3DS,2014,Role-Playing,Disney Interactive Studios,1.06,0.51,0.22,0.74,2.53
+242,Madden NFL Prime,XOne,2014,Sports,Electronic Arts,1.27,0.64,0.22,0.4,2.53
+243,Crash Bandicoot All-Stars,PC,2000,Platform,Sony Computer Entertainment,1.32,0.53,0.06,0.61,2.52
+244,Tony Hawk's Pro Skater Chronicles,N64,1998,Sports,Activision,1.01,0.62,0.23,0.65,2.51
+245,Halo Ultimate,X360,2006,Strategy,Microsoft Game Studios,1.07,0.87,0.04,0.53,2.51
+246,Grand Theft Auto II: Ultimate,PC,2005,Action,Take-Two Interactive,1.16,0.68,0.24,0.42,2.5
+247,Far Cry 2010,PS3,2010,Shooter,LucasArts,1.07,0.57,0.18,0.66,2.48
+248,Guitar Hero HD: Origins,XB,2000,Misc,Warner Bros. Interactive Entertainment,1.02,0.71,0.13,0.62,2.48
+249,Final Fantasy Revolution,DS,2006,Role-Playing,Square Enix,0.98,0.84,0.14,0.52,2.48
+250,Halo Tournament,3DS,2016,Shooter,Microsoft Game Studios,1.25,0.83,0.14,0.26,2.48
+251,Bioshock Unleashed,X360,2012,Shooter,Take-Two Interactive,1.27,0.78,0.05,0.38,2.48
+252,Street Fighter Generations,N64,1999,Fighting,Capcom,1.26,0.64,0.51,0.05,2.46
+253,Need for Speed 2008,PC,2015,Racing,Electronic Arts,0.93,0.7,0.23,0.59,2.45
+254,Tom Clancy's II: 2008,GC,2004,Shooter,Ubisoft,0.93,0.59,0.14,0.77,2.43
+255,Battlefield: Chronicles,Wii,2009,Shooter,Electronic Arts,1.05,0.56,0.1,0.72,2.43
+256,Resident Evil II: Arena,X360,2010,Action,Capcom,1.11,0.84,0.19,0.28,2.42
+257,Tekken HD: 2010,N64,1996,Fighting,Namco Bandai Games,0.85,0.63,0.28,0.65,2.41
+258,Star Wars IV: 2012,XOne,2015,Action,LucasArts,1.26,0.72,0.13,0.3,2.41
+259,Grand Theft Auto 1: Generations,PC,2013,Role-Playing,Take-Two Interactive,1.02,0.59,0.15,0.64,2.4
+260,Rayman III: Prime,N64,1995,Platform,Ubisoft,1.18,0.71,0.12,0.39,2.4
+261,Rayman 3: Legacy,N64,1996,Platform,Ubisoft,0.95,0.73,0.2,0.5,2.38
+262,FIFA: 2012,PSP,2008,Sports,Electronic Arts,1.06,0.58,0.14,0.6,2.38
+263,Age of Empires Evolution,PC,2000,Strategy,Microsoft Game Studios,1.28,0.73,0.14,0.23,2.38
+264,Need for Speed 4: 2006,DS,2006,Adventure,Electronic Arts,1.18,0.67,0.07,0.44,2.36
+265,Super Mario 7: Retribution,PS,1996,Platform,Nintendo,1.27,0.79,0.1,0.2,2.36
+266,Halo Unleashed,PC,2016,Shooter,Microsoft Game Studios,1.19,0.6,0.09,0.46,2.34
+267,Tony Hawk's Pro Skater Unleashed,Wii,2009,Sports,Activision,0.89,0.65,0.12,0.67,2.33
+268,Halo Unleashed,GC,2003,Shooter,Microsoft Game Studios,1.05,0.75,0.09,0.44,2.33
+269,Need for Speed IV: 2016,PS4,2013,Racing,Electronic Arts,1.06,0.8,0.05,0.42,2.33
+270,Need for Speed: Origins,PC,2008,Racing,Electronic Arts,0.86,0.65,0.03,0.78,2.32
+271,Tony Hawk's Pro Skater III: 2012,XB,2005,Sports,Activision,0.95,0.63,0.08,0.66,2.32
+272,Tomb Raider IV: All-Stars,XB,2001,Role-Playing,Square Enix,1.04,0.62,0.37,0.29,2.32
+273,Need for Speed 3: 2008,PS2,2002,Racing,Electronic Arts,1.14,0.57,0.19,0.41,2.31
+274,Resident Evil Ultimate,3DS,2015,Action,Capcom,0.99,0.46,0.05,0.8,2.3
+275,Tony Hawk's Pro Skater 3D: Tournament,WiiU,2015,Sports,Activision,1.16,0.58,0.11,0.45,2.3
+276,Pac-Man III: Vengeance,XOne,2015,Puzzle,Namco Bandai Games,1.03,0.58,0.11,0.58,2.3
+277,Tony Hawk's Pro Skater Vengeance,GBA,2003,Sports,Activision,0.93,0.72,0.1,0.55,2.3
+278,Civilization Evolution,GB,1995,Strategy,Take-Two Interactive,1.05,0.5,0.04,0.71,2.3
+279,Borderlands Chronicles,PC,2006,Shooter,Take-Two Interactive,1.05,0.57,0.22,0.46,2.3
+280,Spyro the Dragon Chronicles,DS,2010,Platform,Sony Computer Entertainment,0.93,0.52,0.15,0.69,2.29
+281,Metal Gear Solid Unleashed,GC,2004,Action,Konami Digital Entertainment,1.16,0.76,0.18,0.18,2.28
+282,Pokemon HD: Tournament,PS,1995,Role-Playing,Nintendo,0.84,0.5,0.46,0.48,2.28
+283,SimCity Tournament,GB,1997,Simulation,Electronic Arts,1.21,0.61,0.2,0.26,2.28
+284,Grand Theft Auto 2012,PC,2001,Action,Take-Two Interactive,0.82,0.48,0.13,0.85,2.28
+285,Civilization IV: Tournament,PS,1995,Strategy,Take-Two Interactive,1.09,0.75,0.03,0.4,2.27
+286,Tetris Origins,N64,1996,Puzzle,Nintendo,1.24,0.5,0.15,0.38,2.27
+287,Madden NFL: 2016,X360,2012,Sports,Electronic Arts,0.86,0.61,0.07,0.71,2.25
+288,Gran Turismo 3D: Ultimate,N64,1996,Action,Sony Computer Entertainment,0.89,0.65,0.1,0.6,2.24
+289,Tetris III: Vengeance,PC,2002,Puzzle,Nintendo,0.79,0.77,0.16,0.51,2.23
+290,NBA 2K HD: Revolution,PS2,2003,Misc,Take-Two Interactive,0.79,0.54,0.13,0.77,2.23
+291,Tomb Raider HD: 2014,GBA,2004,Action,Square Enix,1.22,0.68,0.21,0.12,2.23
+292,Tomb Raider 6: Legacy,N64,1998,Action,Square Enix,1.21,0.72,0.14,0.15,2.22
+293,Mortal Kombat HD: Ultimate,GC,2005,Fighting,Warner Bros. Interactive Entertainment,0.92,0.7,0.38,0.22,2.22
+294,Fallout 4: Legacy,N64,1999,Role-Playing,Bethesda Softworks,1.0,0.71,0.17,0.34,2.22
+295,Civilization: Tournament,PS4,2015,Strategy,Take-Two Interactive,0.96,0.48,0.13,0.65,2.22
+296,Just Dance Legacy,N64,1999,Misc,Ubisoft,1.01,0.73,0.09,0.39,2.22
+297,Metal Gear Solid 2008,GC,2004,Puzzle,Konami Digital Entertainment,0.99,0.69,0.2,0.34,2.22
+298,Final Fantasy All-Stars,PC,2013,Role-Playing,Square Enix,0.96,0.55,0.25,0.45,2.21
+299,Rayman Ultimate,Wii,2011,Platform,Ubisoft,0.99,0.52,0.11,0.59,2.21
+300,The Elder Scrolls III: Ultimate,XB,2005,Role-Playing,Bethesda Softworks,1.03,0.61,0.33,0.23,2.2
+301,Street Fighter III: 2006,PSP,2010,Fighting,Capcom,1.02,0.62,0.41,0.13,2.18
+302,Final Fantasy III: Chronicles,PS,1997,Role-Playing,Square Enix,0.93,0.59,0.12,0.53,2.17
+303,Pac-Man Vengeance,N64,1998,Puzzle,Namco Bandai Games,1.05,0.59,0.1,0.42,2.16
+304,Pac-Man IV: 2010,PS3,2011,Puzzle,Namco Bandai Games,0.84,0.49,0.18,0.65,2.16
+305,Metal Gear Solid 3D: 2014,PS2,2000,Action,Konami Digital Entertainment,0.81,0.63,0.08,0.64,2.16
+306,Mega Man 2008,Wii,2011,Platform,Capcom,1.03,0.74,0.14,0.25,2.16
+307,NBA 2K 2016,GB,1997,Sports,Take-Two Interactive,1.0,0.48,0.05,0.62,2.15
+308,Tony Hawk's Pro Skater Unleashed,XB,2003,Sports,Activision,0.91,0.68,0.04,0.52,2.15
+309,Call of Duty Prime,PC,2012,Shooter,Activision,0.95,0.75,0.03,0.42,2.15
+310,Assassin's Creed IV: Generations,PS4,2015,Action,Konami Digital Entertainment,0.98,0.54,0.13,0.5,2.15
+311,Mortal Kombat Generations,PS,1995,Fighting,Warner Bros. Interactive Entertainment,0.96,0.64,0.49,0.06,2.15
+312,Silent Hill: Generations,XOne,2013,Action,Konami Digital Entertainment,0.77,0.43,0.14,0.8,2.14
+313,The Sims Arena,PS,1996,Shooter,Electronic Arts,1.16,0.62,0.06,0.3,2.14
+314,Mortal Kombat 3D: Vengeance,PSP,2009,Fighting,Warner Bros. Interactive Entertainment,0.79,0.6,0.4,0.35,2.14
+315,Mortal Kombat Ultimate,XOne,2014,Fighting,Warner Bros. Interactive Entertainment,1.05,0.7,0.35,0.04,2.14
+316,Spyro the Dragon IV: Retribution,3DS,2015,Platform,Sony Computer Entertainment,0.78,0.74,0.07,0.55,2.14
+317,Civilization: Legacy,PS3,2010,Strategy,Take-Two Interactive,1.16,0.54,0.1,0.33,2.13
+318,Halo Prime,GC,2000,Shooter,Microsoft Game Studios,0.75,0.46,0.04,0.88,2.13
+319,Rayman III: Retribution,XOne,2015,Platform,Ubisoft,0.81,0.68,0.05,0.59,2.13
+320,Resident Evil: 2016,XB,2004,Action,Capcom,0.82,0.63,0.12,0.55,2.12
+321,Halo 2016,N64,1996,Shooter,Microsoft Game Studios,0.77,0.51,0.14,0.69,2.11
+322,Call of Duty 6: Arena,XOne,2013,Shooter,Activision,0.92,0.56,0.16,0.47,2.11
+323,Tomb Raider 8: Tournament,PS3,2006,Action,Square Enix,0.87,0.52,0.13,0.59,2.11
+324,Tetris III: Chronicles,PSP,2006,Puzzle,Nintendo,0.94,0.64,0.08,0.45,2.11
+325,The Sims III: Unleashed,PS,1998,Simulation,Electronic Arts,1.03,0.43,0.18,0.46,2.1
+326,Tekken Vengeance,WiiU,2014,Fighting,Nintendo,0.82,0.72,0.18,0.37,2.09
+327,Tetris HD: Origins,WiiU,2014,Strategy,Nintendo,1.05,0.49,0.11,0.44,2.09
+328,Dragon Quest Unleashed,N64,1996,Role-Playing,Square Enix,0.94,0.61,0.16,0.37,2.08
+329,WWE SmackDown III: Arena,N64,1997,Action,THQ,0.78,0.57,0.02,0.71,2.08
+330,Madden NFL II: 2016,DS,2006,Sports,Electronic Arts,0.87,0.7,0.1,0.41,2.08
+331,Silent Hill: Evolution,PS,1999,Role-Playing,Konami Digital Entertainment,0.88,0.61,0.37,0.21,2.07
+332,Age of Empires II: 2008,GBA,2005,Strategy,Microsoft Game Studios,0.9,0.42,0.13,0.62,2.07
+333,Tony Hawk's Pro Skater: Evolution,GB,1996,Sports,Activision,0.85,0.68,0.03,0.51,2.07
+334,The Sims: 2016,PC,2015,Platform,Electronic Arts,0.82,0.43,0.05,0.77,2.07
+335,Tetris All-Stars,PSP,2006,Puzzle,Nintendo,0.81,0.52,0.1,0.63,2.06
+336,Final Fantasy III: 2012,N64,1999,Role-Playing,Square Enix,1.02,0.54,0.26,0.23,2.05
+337,Madden NFL IV: Tournament,XOne,2016,Fighting,Bethesda Softworks,0.94,0.46,0.14,0.51,2.05
+338,Guitar Hero 4: 2006,WiiU,2013,Misc,Activision,0.81,0.68,0.2,0.35,2.04
+339,Far Cry HD: 2016,XB,2005,Shooter,Ubisoft,0.79,0.53,0.09,0.63,2.04
+340,Tetris 7: Revolution,PS3,2011,Puzzle,Nintendo,0.75,0.61,0.13,0.54,2.03
+341,Metal Gear Solid HD: 2012,3DS,2013,Action,Konami Digital Entertainment,1.0,0.61,0.12,0.3,2.03
+342,Gran Turismo Tournament,3DS,2013,Racing,Sony Computer Entertainment,0.83,0.6,0.14,0.46,2.03
+343,Halo 7: Chronicles,XOne,2016,Shooter,Microsoft Game Studios,1.0,0.49,0.06,0.47,2.02
+344,Far Cry IV: Retribution,PC,2007,Shooter,Ubisoft,1.01,0.62,0.14,0.25,2.02
+345,Castlevania Revolution,XB,2004,Platform,Konami Digital Entertainment,1.05,0.58,0.04,0.35,2.02
+346,Halo Retribution,GBA,2005,Shooter,Microsoft Game Studios,0.81,0.64,0.04,0.52,2.01
+347,LEGO II: 2008,PC,2004,Adventure,Warner Bros. Interactive Entertainment,0.88,0.5,0.04,0.59,2.01
+348,WWE SmackDown: 2008,Wii,2006,Fighting,THQ,0.94,0.44,0.33,0.29,2.0
+349,Pac-Man Revolution,N64,1996,Puzzle,Namco Bandai Games,0.97,0.54,0.11,0.38,2.0
+350,FIFA 3D: Ultimate,PC,2014,Sports,Take-Two Interactive,0.87,0.45,0.06,0.61,1.99
+351,Rayman 4: 2014,WiiU,2014,Platform,Ubisoft,0.73,0.56,0.12,0.57,1.98
+352,Pokemon II: Origins,PC,2015,Role-Playing,Nintendo,1.0,0.6,0.18,0.2,1.98
+353,Castlevania 3: 2010,N64,1997,Platform,Konami Digital Entertainment,1.07,0.49,0.07,0.34,1.97
+354,Super Mario 1: Origins,PS,1995,Platform,Nintendo,0.92,0.42,0.05,0.58,1.97
+355,NBA 2K HD: Legacy,PS2,2000,Sports,Take-Two Interactive,0.95,0.44,0.09,0.47,1.95
+356,Grand Theft Auto 3D: 2012,GB,1995,Action,Take-Two Interactive,0.86,0.4,0.18,0.51,1.95
+357,Mega Man 2: Legacy,PC,2007,Platform,Capcom,0.76,0.42,0.05,0.72,1.95
+358,Silent Hill III: All-Stars,PS3,2008,Action,Konami Digital Entertainment,1.05,0.5,0.02,0.38,1.95
+359,Assassin's Creed 8: Ultimate,PS3,2009,Action,Ubisoft,0.94,0.51,0.06,0.44,1.95
+360,Castlevania 4: Origins,XB,2005,Platform,Konami Digital Entertainment,0.95,0.46,0.17,0.37,1.95
+361,Bioshock Chronicles,PS,1996,Shooter,Take-Two Interactive,0.86,0.44,0.02,0.63,1.95
+362,Tekken: Ultimate,PS,1998,Misc,Eidos Interactive,0.99,0.64,0.02,0.3,1.95
+363,Far Cry: Legacy,PC,2015,Shooter,Ubisoft,0.87,0.5,0.02,0.56,1.95
+364,Tom Clancy's Evolution,DS,2008,Misc,Ubisoft,0.96,0.63,0.18,0.17,1.94
+365,Need for Speed 2010,X360,2011,Racing,Electronic Arts,0.9,0.5,0.03,0.51,1.94
+366,Sonic the Hedgehog Legacy,PS2,2003,Platform,Sega,0.97,0.39,0.12,0.46,1.94
+367,Assassin's Creed IV: 2010,DS,2010,Action,Ubisoft,0.91,0.62,0.11,0.29,1.93
+368,Need for Speed HD: Retribution,WiiU,2015,Simulation,Electronic Arts,0.77,0.58,0.15,0.43,1.93
+369,Rayman 2014,XB,2000,Platform,Ubisoft,0.84,0.64,0.14,0.31,1.93
+370,Pac-Man 2012,DS,2009,Puzzle,Namco Bandai Games,0.78,0.61,0.17,0.36,1.92
+371,Civilization III: All-Stars,PS3,2010,Strategy,Take-Two Interactive,0.73,0.65,0.02,0.51,1.91
+372,Guitar Hero 3D: All-Stars,3DS,2013,Misc,Activision,0.74,0.52,0.13,0.52,1.91
+373,Tekken Revolution,PS,1999,Fighting,Namco Bandai Games,0.73,0.4,0.43,0.34,1.9
+374,Dragon Quest II: Tournament,GBA,2003,Puzzle,Square Enix,1.03,0.52,0.17,0.18,1.9
+375,Pro Evolution Soccer 3: Ultimate,GB,1995,Simulation,Konami Digital Entertainment,0.71,0.65,0.18,0.36,1.9
+376,Just Dance HD: Tournament,PS,1998,Misc,Ubisoft,1.04,0.6,0.08,0.18,1.9
+377,Resident Evil II: Vengeance,3DS,2013,Action,Capcom,0.76,0.56,0.06,0.51,1.89
+378,Tony Hawk's Pro Skater 6: Vengeance,N64,1996,Sports,Activision,0.71,0.44,0.19,0.55,1.89
+379,Monster Hunter Revolution,N64,1996,Misc,Capcom,0.8,0.58,0.18,0.33,1.89
+380,The Elder Scrolls III: Arena,PC,2001,Role-Playing,Bethesda Softworks,0.82,0.61,0.1,0.36,1.89
+381,SimCity: Revolution,PS2,2002,Simulation,Electronic Arts,0.82,0.48,0.03,0.56,1.89
+382,Borderlands Retribution,PS3,2006,Shooter,Take-Two Interactive,0.78,0.45,0.07,0.58,1.88
+383,Fallout III: All-Stars,PS,1999,Role-Playing,Bethesda Softworks,0.74,0.53,0.29,0.32,1.88
+384,The Elder Scrolls HD: Chronicles,PS3,2007,Role-Playing,Bethesda Softworks,0.81,0.58,0.21,0.27,1.87
+385,LEGO 3D: Vengeance,PC,2006,Adventure,Warner Bros. Interactive Entertainment,0.74,0.6,0.18,0.34,1.86
+386,Tekken Generations,XB,2005,Fighting,Namco Bandai Games,0.85,0.62,0.35,0.04,1.86
+387,Gran Turismo: Vengeance,XOne,2016,Racing,Sony Computer Entertainment,0.99,0.47,0.18,0.22,1.86
+388,Pac-Man 2016,GBA,2002,Puzzle,Namco Bandai Games,0.73,0.44,0.18,0.5,1.85
+389,Tom Clancy's 2014,3DS,2016,Shooter,Ubisoft,0.83,0.47,0.11,0.44,1.85
+390,Sonic the Hedgehog II: Generations,GB,1999,Platform,Sega,0.76,0.53,0.11,0.45,1.85
+391,Mortal Kombat II: 2008,PS4,2014,Fighting,Warner Bros. Interactive Entertainment,0.74,0.48,0.23,0.39,1.84
+392,SimCity Legacy,Wii,2012,Simulation,Electronic Arts,0.81,0.56,0.12,0.34,1.83
+393,Tony Hawk's Pro Skater 3D: Prime,GB,1996,Sports,Activision,0.98,0.46,0.16,0.23,1.83
+394,Metal Gear Solid IV: Unleashed,PS,1998,Puzzle,Konami Digital Entertainment,0.64,0.5,0.13,0.55,1.82
+395,Age of Empires 3D: 2016,N64,1996,Strategy,Microsoft Game Studios,0.88,0.37,0.11,0.46,1.82
+396,Pac-Man Tournament,GC,2001,Puzzle,Namco Bandai Games,0.81,0.42,0.02,0.57,1.82
+397,Battlefield III: Generations,PC,2004,Fighting,Electronic Arts,0.76,0.44,0.4,0.22,1.82
+398,Spyro the Dragon 5: Unleashed,PS2,2001,Misc,Square Enix,0.87,0.47,0.13,0.34,1.81
+399,Madden NFL Generations,PSP,2010,Sports,Electronic Arts,0.95,0.54,0.04,0.27,1.8
+400,Civilization III: Tournament,GB,1997,Strategy,Take-Two Interactive,0.94,0.5,0.16,0.2,1.8
+401,Need for Speed Legacy,PC,2016,Racing,Electronic Arts,0.87,0.53,0.17,0.22,1.79
+402,Bioshock III: Evolution,PS2,2000,Shooter,Take-Two Interactive,0.74,0.46,0.06,0.53,1.79
+403,Battlefield Vengeance,GBA,2003,Shooter,Electronic Arts,0.71,0.56,0.09,0.42,1.78
+404,Tom Clancy's III: Unleashed,PS3,2011,Shooter,Ubisoft,0.86,0.51,0.04,0.37,1.78
+405,Borderlands II: Vengeance,PC,2002,Fighting,Take-Two Interactive,0.89,0.52,0.34,0.03,1.78
+406,Grand Theft Auto: Arena,Wii,2010,Action,Take-Two Interactive,0.9,0.5,0.16,0.22,1.78
+407,Metal Gear Solid IV: 2014,PC,2011,Action,Ubisoft,0.88,0.49,0.03,0.38,1.78
+408,Madden NFL All-Stars,N64,1999,Sports,Tecmo Koei,0.69,0.41,0.07,0.61,1.78
+409,Pokemon II: 2010,DS,2007,Role-Playing,Nintendo,0.86,0.36,0.31,0.25,1.78
+410,Tomb Raider 2016,PS4,2013,Action,Square Enix,0.86,0.53,0.18,0.21,1.78
+411,Command & Conquer II: Retribution,PC,2003,Strategy,Electronic Arts,0.64,0.57,0.15,0.41,1.77
+412,Crash Bandicoot 2010,PS,1998,Platform,Sony Computer Entertainment,0.93,0.36,0.05,0.43,1.77
+413,WWE SmackDown HD: 2016,GBA,2003,Fighting,THQ,0.71,0.56,0.19,0.31,1.77
+414,Mortal Kombat II: Arena,WiiU,2016,Fighting,Warner Bros. Interactive Entertainment,0.71,0.46,0.16,0.44,1.77
+415,Madden NFL HD: 2010,PS4,2013,Sports,Electronic Arts,0.75,0.44,0.15,0.43,1.77
+416,Tony Hawk's Pro Skater III: Arena,N64,1998,Platform,Activision,0.74,0.46,0.11,0.45,1.76
+417,Castlevania 2012,PS,1998,Misc,Konami Digital Entertainment,0.7,0.53,0.07,0.46,1.76
+418,NBA 2K HD: Unleashed,PS4,2014,Sports,Take-Two Interactive,0.65,0.48,0.13,0.5,1.76
+419,NBA 2K 3D: Legacy,N64,1996,Sports,Take-Two Interactive,0.86,0.58,0.03,0.29,1.76
+420,Need for Speed Origins,PC,2000,Racing,Electronic Arts,0.64,0.51,0.12,0.48,1.75
+421,NBA 2K III: Tournament,PC,2012,Sports,Take-Two Interactive,0.83,0.4,0.09,0.43,1.75
+422,The Elder Scrolls: Generations,PSP,2008,Role-Playing,Bethesda Softworks,0.8,0.56,0.31,0.08,1.75
+423,Battlefield HD: Legacy,GB,1995,Racing,Nintendo,0.84,0.36,0.06,0.49,1.75
+424,Grand Theft Auto II: 2012,PS2,2003,Simulation,Take-Two Interactive,0.76,0.35,0.15,0.49,1.75
+425,Sonic the Hedgehog IV: Tournament,Wii,2012,Platform,Sega,0.66,0.57,0.06,0.46,1.75
+426,Pro Evolution Soccer 2: Ultimate,PC,2015,Sports,Konami Digital Entertainment,0.8,0.55,0.1,0.29,1.74
+427,Tony Hawk's Pro Skater Prime,3DS,2014,Sports,Activision,0.63,0.48,0.08,0.55,1.74
+428,The Sims 2010,XB,2003,Simulation,Electronic Arts,0.63,0.59,0.12,0.39,1.73
+429,Pac-Man Unleashed,PC,2014,Sports,Namco Bandai Games,0.86,0.49,0.09,0.29,1.73
+430,Battlefield 2016,PS4,2016,Shooter,Electronic Arts,0.64,0.44,0.1,0.54,1.72
+431,Fallout Arena,PSP,2010,Role-Playing,Eidos Interactive,0.63,0.45,0.4,0.24,1.72
+432,The Elder Scrolls III: 2016,DS,2007,Role-Playing,Bethesda Softworks,0.82,0.52,0.35,0.03,1.72
+433,Resident Evil: 2012,PSP,2011,Action,Capcom,0.64,0.47,0.11,0.5,1.72
+434,FIFA Revolution,PS,1999,Sports,Electronic Arts,0.83,0.35,0.14,0.4,1.72
+435,WWE SmackDown Legacy,DS,2011,Fighting,Ubisoft,0.74,0.39,0.33,0.26,1.72
+436,Pac-Man: Vengeance,N64,1999,Puzzle,Namco Bandai Games,0.93,0.49,0.1,0.2,1.72
+437,Need for Speed 2008,GC,2004,Racing,Electronic Arts,0.72,0.57,0.11,0.32,1.72
+438,Command & Conquer 1: 2016,PC,2007,Strategy,Warner Bros. Interactive Entertainment,0.83,0.5,0.11,0.27,1.71
+439,Tetris 2008,PC,2013,Puzzle,THQ,0.87,0.48,0.07,0.29,1.71
+440,Tomb Raider 2016,3DS,2014,Action,Square Enix,0.84,0.57,0.16,0.14,1.71
+441,Gran Turismo 2016,GB,1998,Racing,Sony Computer Entertainment,0.62,0.44,0.02,0.63,1.71
+442,Tetris III: Retribution,PC,2015,Puzzle,Nintendo,0.82,0.4,0.05,0.43,1.7
+443,WWE SmackDown 2014,PS3,2007,Action,THQ,0.65,0.41,0.06,0.58,1.7
+444,Age of Empires Tournament,DS,2007,Strategy,Microsoft Game Studios,0.78,0.44,0.12,0.36,1.7
+445,Halo: 2012,GBA,2000,Shooter,Microsoft Game Studios,0.82,0.37,0.09,0.42,1.7
+446,Street Fighter 2006,Wii,2008,Fighting,Capcom,0.78,0.54,0.13,0.25,1.7
+447,Tony Hawk's Pro Skater 3D: 2008,PS3,2011,Action,Activision,0.63,0.54,0.08,0.45,1.7
+448,Guitar Hero All-Stars,GBA,2003,Misc,Activision,0.75,0.49,0.08,0.38,1.7
+449,Tekken III: 2008,Wii,2008,Fighting,Namco Bandai Games,0.61,0.58,0.16,0.34,1.69
+450,Pac-Man IV: Ultimate,N64,1999,Puzzle,Namco Bandai Games,0.65,0.57,0.14,0.33,1.69
+451,Spyro the Dragon 3D: 2016,PS3,2012,Platform,Sony Computer Entertainment,0.89,0.45,0.11,0.24,1.69
+452,Rayman Evolution,PS2,2001,Platform,Ubisoft,0.67,0.53,0.16,0.33,1.69
+453,Bioshock 3D: Origins,PS3,2010,Shooter,Take-Two Interactive,0.86,0.35,0.02,0.46,1.69
+454,Guitar Hero 3: Generations,PC,2005,Misc,Activision,0.86,0.47,0.12,0.24,1.69
+455,Pokemon 2014,PS4,2014,Role-Playing,Nintendo,0.77,0.37,0.35,0.2,1.69
+456,Civilization V,PC,2010,Strategy,Take-Two Interactive,0.98,0.52,0.0,0.18,1.68
+457,Madden NFL IV: Ultimate,GB,1996,Sports,Electronic Arts,0.71,0.35,0.05,0.57,1.68
+458,Sonic the Hedgehog III: 2006,N64,1997,Platform,Sega,0.66,0.54,0.06,0.42,1.68
+459,Final Fantasy 6: 2012,PS,1995,Role-Playing,Square Enix,0.76,0.4,0.29,0.23,1.68
+460,Civilization Chronicles,N64,1998,Strategy,THQ,0.65,0.47,0.13,0.41,1.66
+461,Star Wars II: Ultimate,N64,1999,Puzzle,THQ,0.71,0.5,0.15,0.3,1.66
+462,Gran Turismo III: Arena,PS2,2004,Strategy,Sony Computer Entertainment,0.75,0.51,0.08,0.32,1.66
+463,Street Fighter Prime,DS,2006,Fighting,Capcom,0.72,0.52,0.31,0.1,1.65
+464,The Sims Origins,X360,2007,Simulation,Electronic Arts,0.7,0.44,0.08,0.43,1.65
+465,God of War III: Retribution,PC,2007,Action,Sony Computer Entertainment,0.76,0.44,0.09,0.36,1.65
+466,Command & Conquer 1: 2010,3DS,2016,Strategy,Electronic Arts,0.83,0.41,0.16,0.24,1.64
+467,Silent Hill Vengeance,GC,2005,Action,Konami Digital Entertainment,0.73,0.42,0.1,0.38,1.63
+468,Civilization Retribution,PC,2013,Strategy,Take-Two Interactive,0.73,0.41,0.05,0.44,1.63
+469,Madden NFL 3D: 2014,PS2,2001,Sports,Electronic Arts,0.61,0.48,0.16,0.37,1.62
+470,Just Dance 3: Generations,XB,2003,Misc,Ubisoft,0.77,0.5,0.02,0.32,1.61
+471,Resident Evil: Prime,PS,1998,Action,Capcom,0.6,0.36,0.14,0.51,1.61
+472,Spyro the Dragon 3D: 2016,PSP,2009,Platform,Sony Computer Entertainment,0.85,0.48,0.06,0.21,1.6
+473,Borderlands IV: Unleashed,Wii,2008,Shooter,Take-Two Interactive,0.66,0.4,0.05,0.49,1.6
+474,Gran Turismo Generations,GBA,2004,Racing,Sony Computer Entertainment,0.75,0.34,0.08,0.43,1.6
+475,Civilization 2016,XB,2002,Strategy,Take-Two Interactive,0.59,0.5,0.05,0.46,1.6
+476,Assassin's Creed Tournament,GBA,2003,Action,Ubisoft,0.68,0.5,0.06,0.36,1.6
+477,Halo Vengeance,PS4,2013,Shooter,THQ,0.6,0.5,0.13,0.37,1.6
+478,Assassin's Creed Chronicles,GBA,2003,Action,Ubisoft,0.86,0.53,0.12,0.09,1.6
+479,Tetris II: Generations,PC,2001,Puzzle,Nintendo,0.62,0.36,0.13,0.48,1.59
+480,Battlefield III: 2012,PS,1998,Shooter,Electronic Arts,0.84,0.35,0.1,0.3,1.59
+481,Castlevania III: 2006,GB,1997,Platform,Konami Digital Entertainment,0.85,0.53,0.04,0.16,1.58
+482,Tekken All-Stars,Wii,2009,Fighting,Namco Bandai Games,0.56,0.47,0.3,0.25,1.58
+483,Sonic the Hedgehog Unleashed,XB,2000,Platform,Sega,0.6,0.45,0.13,0.4,1.58
+484,Age of Empires Arena,X360,2011,Strategy,Microsoft Game Studios,0.77,0.45,0.08,0.28,1.58
+485,SimCity HD: Arena,GB,1995,Simulation,Tecmo Koei,0.72,0.38,0.09,0.38,1.57
+486,Bioshock: Revolution,DS,2011,Shooter,Take-Two Interactive,0.8,0.4,0.1,0.27,1.57
+487,God of War 2008,PC,2005,Action,Sony Computer Entertainment,0.78,0.52,0.02,0.24,1.56
+488,Battlefield HD: Ultimate,PS,1995,Shooter,Electronic Arts,0.68,0.4,0.05,0.43,1.56
+489,Call of Duty 2008,N64,1999,Racing,Activision,0.6,0.34,0.06,0.56,1.56
+490,Civilization HD: Vengeance,Wii,2011,Strategy,Take-Two Interactive,0.62,0.4,0.11,0.42,1.55
+491,Crash Bandicoot Retribution,XOne,2013,Platform,Sony Computer Entertainment,0.57,0.44,0.03,0.51,1.55
+492,Command & Conquer Tournament,PC,2000,Strategy,Electronic Arts,0.73,0.33,0.13,0.36,1.55
+493,Tony Hawk's Pro Skater III: Revolution,DS,2012,Sports,Activision,0.59,0.39,0.04,0.53,1.55
+494,Spyro the Dragon III: Legacy,GB,1999,Platform,Sony Computer Entertainment,0.55,0.43,0.03,0.54,1.55
+495,Just Dance II: 2006,WiiU,2013,Misc,Ubisoft,0.72,0.38,0.11,0.34,1.55
+496,WWE SmackDown 5: 2006,3DS,2014,Fighting,THQ,0.59,0.53,0.29,0.14,1.55
+497,Age of Empires II: The Age of Kings,PC,1999,Strategy,Microsoft Game Studios,0.32,1.12,0.0,0.1,1.54
+498,Castlevania 5: All-Stars,PC,2010,Platform,Konami Digital Entertainment,0.61,0.39,0.14,0.4,1.54
+499,Castlevania: 2016,X360,2009,Platform,Konami Digital Entertainment,0.68,0.36,0.05,0.45,1.54
+500,FIFA Prime,N64,1998,Sports,Electronic Arts,0.66,0.33,0.12,0.43,1.54
+501,Bioshock II: Generations,PS,1995,Platform,Take-Two Interactive,0.68,0.33,0.14,0.39,1.54
+502,Mortal Kombat Generations,PC,2016,Fighting,Warner Bros. Interactive Entertainment,0.69,0.48,0.34,0.03,1.54
+503,Dragon Quest Chronicles,PS,1999,Role-Playing,Square Enix,0.63,0.45,0.15,0.31,1.54
+504,Mortal Kombat: 2012,XOne,2016,Fighting,Warner Bros. Interactive Entertainment,0.83,0.33,0.26,0.12,1.54
+505,The Elder Scrolls II: Generations,X360,2008,Role-Playing,Bethesda Softworks,0.78,0.39,0.08,0.28,1.53
+506,Monster Hunter 3D: All-Stars,WiiU,2016,Simulation,Capcom,0.65,0.31,0.1,0.47,1.53
+507,Rayman 2008,Wii,2012,Platform,Ubisoft,0.82,0.45,0.12,0.13,1.52
+508,FIFA 2014,PC,2000,Sports,Bethesda Softworks,0.58,0.34,0.06,0.54,1.52
+509,Command & Conquer II: 2006,X360,2006,Strategy,Electronic Arts,0.59,0.35,0.13,0.45,1.52
+510,Fallout: Ultimate,XB,2004,Role-Playing,Bethesda Softworks,0.57,0.31,0.09,0.54,1.51
+511,Command & Conquer: 2014,GBA,2001,Strategy,Electronic Arts,0.59,0.47,0.13,0.32,1.51
+512,The Elder Scrolls 2012,DS,2006,Role-Playing,Bethesda Softworks,0.62,0.44,0.1,0.35,1.51
+513,Pac-Man IV: All-Stars,WiiU,2013,Action,Namco Bandai Games,0.56,0.41,0.11,0.43,1.51
+514,WWE SmackDown IV: Chronicles,PS4,2016,Simulation,THQ,0.77,0.51,0.13,0.1,1.51
+515,Guitar Hero 4: All-Stars,PC,2014,Misc,Activision,0.77,0.39,0.14,0.2,1.5
+516,Spyro the Dragon 2: Prime,WiiU,2016,Platform,Sony Computer Entertainment,0.68,0.47,0.1,0.25,1.5
+517,Pokemon Retribution,PSP,2012,Role-Playing,Nintendo,0.55,0.34,0.17,0.44,1.5
+518,LEGO HD: Generations,PS,1996,Adventure,Warner Bros. Interactive Entertainment,0.63,0.36,0.02,0.49,1.5
+519,Sonic the Hedgehog III: Unleashed,GB,1998,Platform,Sega,0.65,0.5,0.08,0.26,1.49
+520,God of War 6: 2006,GB,1999,Role-Playing,Sony Computer Entertainment,0.57,0.35,0.19,0.38,1.49
+521,Crash Bandicoot Generations,GB,1997,Platform,Sony Computer Entertainment,0.77,0.47,0.07,0.17,1.48
+522,Civilization IV: Chronicles,PSP,2012,Strategy,Take-Two Interactive,0.78,0.47,0.07,0.16,1.48
+523,Silent Hill 6: 2006,XOne,2015,Action,Konami Digital Entertainment,0.67,0.31,0.13,0.37,1.48
+524,Mega Man HD: 2016,PC,2005,Platform,Capcom,0.7,0.51,0.09,0.18,1.48
+525,Battlefield 3D: 2012,PC,2016,Shooter,Electronic Arts,0.69,0.45,0.09,0.25,1.48
+526,Pokemon Generations,PS4,2016,Role-Playing,Nintendo,0.6,0.5,0.31,0.06,1.47
+527,The Elder Scrolls 1: Evolution,PSP,2008,Role-Playing,Bethesda Softworks,0.64,0.5,0.22,0.11,1.47
+528,Civilization 2010,PS,1999,Sports,Take-Two Interactive,0.57,0.3,0.08,0.52,1.47
+529,Sonic the Hedgehog IV: Ultimate,GB,1999,Platform,Sega,0.65,0.3,0.04,0.48,1.47
+530,Gran Turismo Chronicles,DS,2009,Racing,Sony Computer Entertainment,0.54,0.38,0.04,0.51,1.47
+531,Far Cry 3D: Vengeance,PSP,2007,Shooter,Ubisoft,0.67,0.47,0.06,0.26,1.46
+532,Bioshock: Retribution,3DS,2015,Shooter,Take-Two Interactive,0.61,0.43,0.13,0.29,1.46
+533,Street Fighter All-Stars,PC,2013,Fighting,Capcom,0.78,0.38,0.27,0.03,1.46
+534,Crash Bandicoot Tournament,GC,2001,Simulation,Sony Computer Entertainment,0.56,0.45,0.05,0.39,1.45
+535,Tekken III: Legacy,GBA,2004,Fighting,Namco Bandai Games,0.61,0.3,0.32,0.22,1.45
+536,Street Fighter 2014,PC,2002,Fighting,Capcom,0.57,0.37,0.21,0.3,1.45
+537,Gran Turismo IV: Prime,PS,1995,Racing,Sony Computer Entertainment,0.55,0.46,0.05,0.39,1.45
+538,Mortal Kombat 2008,XB,2000,Fighting,Warner Bros. Interactive Entertainment,0.68,0.46,0.12,0.19,1.45
+539,Tom Clancy's IV: Vengeance,XB,2002,Shooter,Ubisoft,0.7,0.34,0.1,0.31,1.45
+540,Tony Hawk's Pro Skater HD: Tournament,GB,1996,Sports,Activision,0.53,0.31,0.04,0.57,1.45
+541,Pac-Man Generations,WiiU,2016,Puzzle,Namco Bandai Games,0.74,0.51,0.02,0.18,1.45
+542,Tetris 3D: Revolution,PC,2005,Puzzle,Nintendo,0.73,0.48,0.06,0.17,1.44
+543,Bioshock Chronicles,WiiU,2016,Shooter,Take-Two Interactive,0.62,0.46,0.08,0.28,1.44
+544,Tekken: 2014,PS2,2002,Fighting,Namco Bandai Games,0.62,0.36,0.1,0.36,1.44
+545,WWE SmackDown Chronicles,XOne,2013,Fighting,THQ,0.57,0.46,0.35,0.05,1.43
+546,Command & Conquer 3D: Retribution,Wii,2012,Strategy,Electronic Arts,0.59,0.43,0.1,0.31,1.43
+547,Just Dance III: Ultimate,N64,1997,Misc,Ubisoft,0.59,0.34,0.07,0.43,1.43
+548,NBA 2K HD: 2012,XB,2002,Sports,Take-Two Interactive,0.58,0.5,0.11,0.24,1.43
+549,FIFA Legacy,PS2,2001,Sports,Electronic Arts,0.51,0.48,0.08,0.36,1.43
+550,Just Dance: Chronicles,PC,2015,Misc,Ubisoft,0.78,0.36,0.02,0.27,1.43
+551,Castlevania Chronicles,N64,1996,Platform,Konami Digital Entertainment,0.73,0.36,0.12,0.22,1.43
+552,Tomb Raider 2014,GBA,2001,Puzzle,Square Enix,0.5,0.43,0.12,0.37,1.42
+553,WWE SmackDown Origins,XOne,2013,Fighting,THQ,0.57,0.37,0.08,0.4,1.42
+554,Metal Gear Solid Chronicles,GB,1998,Action,Konami Digital Entertainment,0.66,0.39,0.12,0.25,1.42
+555,Super Mario III: Legacy,X360,2009,Platform,Sega,0.7,0.32,0.12,0.28,1.42
+556,Just Dance 7: Tournament,GB,1995,Misc,Ubisoft,0.73,0.33,0.04,0.32,1.42
+557,Silent Hill Revolution,X360,2009,Action,Konami Digital Entertainment,0.5,0.39,0.13,0.4,1.42
+558,Resident Evil 3D: Revolution,3DS,2016,Action,Capcom,0.5,0.4,0.1,0.42,1.42
+559,Dragon Quest 2010,PSP,2009,Role-Playing,Square Enix,0.53,0.49,0.18,0.21,1.41
+560,Tekken 2014,GBA,2002,Fighting,Namco Bandai Games,0.59,0.38,0.2,0.24,1.41
+561,Spyro the Dragon 3D: Tournament,N64,1995,Platform,Sony Computer Entertainment,0.76,0.43,0.02,0.2,1.41
+562,Call of Duty Arena,PC,2012,Shooter,Nintendo,0.54,0.36,0.04,0.47,1.41
+563,Tekken 3D: Revolution,XB,2003,Simulation,Namco Bandai Games,0.76,0.49,0.06,0.09,1.4
+564,Metal Gear Solid IV: 2010,PS,1997,Action,Konami Digital Entertainment,0.67,0.43,0.13,0.17,1.4
+565,Fallout 2010,XB,2000,Sports,Bethesda Softworks,0.58,0.33,0.11,0.38,1.4
+566,Civilization: 2014,N64,1999,Strategy,Take-Two Interactive,0.61,0.34,0.11,0.34,1.4
+567,Pokemon All-Stars,WiiU,2015,Role-Playing,Nintendo,0.68,0.42,0.09,0.2,1.39
+568,NBA 2K: Unleashed,N64,1995,Sports,Take-Two Interactive,0.54,0.32,0.04,0.49,1.39
+569,SimCity Origins,XOne,2014,Simulation,Electronic Arts,0.49,0.31,0.11,0.48,1.39
+570,Halo 3D: 2010,GC,2000,Shooter,Microsoft Game Studios,0.62,0.41,0.09,0.27,1.39
+571,Madden NFL Revolution,GB,1995,Sports,Electronic Arts,0.64,0.32,0.1,0.32,1.38
+572,Battlefield 3D: Legacy,PC,2000,Shooter,Electronic Arts,0.65,0.31,0.09,0.33,1.38
+573,Borderlands Revolution,XB,2001,Shooter,Take-Two Interactive,0.67,0.48,0.09,0.14,1.38
+574,Mortal Kombat II: All-Stars,WiiU,2013,Racing,Warner Bros. Interactive Entertainment,0.61,0.43,0.08,0.26,1.38
+575,Dragon Quest 7: Retribution,PS2,2001,Role-Playing,Square Enix,0.54,0.44,0.32,0.08,1.38
+576,Gran Turismo II: 2006,PC,2005,Racing,Sony Computer Entertainment,0.63,0.35,0.09,0.31,1.38
+577,Pokemon IV: Retribution,PC,2004,Role-Playing,Nintendo,0.74,0.38,0.21,0.05,1.38
+578,Mega Man Retribution,PSP,2006,Platform,Capcom,0.59,0.43,0.12,0.23,1.37
+579,The Elder Scrolls III: Evolution,WiiU,2013,Role-Playing,Bethesda Softworks,0.71,0.28,0.34,0.04,1.37
+580,Bioshock Arena,PS4,2014,Shooter,Take-Two Interactive,0.61,0.36,0.05,0.34,1.36
+581,Far Cry IV: Ultimate,PS,1996,Shooter,Ubisoft,0.51,0.45,0.04,0.36,1.36
+582,Sonic the Hedgehog IV: Ultimate,PSP,2011,Fighting,Sega,0.66,0.41,0.21,0.08,1.36
+583,Spyro the Dragon III: 2014,WiiU,2015,Platform,Sony Computer Entertainment,0.56,0.36,0.04,0.4,1.36
+584,Tom Clancy's Generations,GBA,2004,Shooter,Ubisoft,0.51,0.37,0.05,0.43,1.36
+585,Bioshock: Arena,PS2,2001,Shooter,Konami Digital Entertainment,0.72,0.34,0.04,0.26,1.36
+586,Super Mario HD: 2012,GC,2002,Platform,Nintendo,0.71,0.43,0.06,0.16,1.36
+587,Halo Legacy,GC,2001,Shooter,Microsoft Game Studios,0.66,0.3,0.08,0.31,1.35
+588,The Sims IV: Evolution,PS2,2003,Simulation,Electronic Arts,0.51,0.38,0.05,0.41,1.35
+589,Age of Empires IV: Generations,PC,2000,Strategy,Microsoft Game Studios,0.54,0.41,0.09,0.31,1.35
+590,Silent Hill III: Retribution,PC,2002,Action,Konami Digital Entertainment,0.72,0.4,0.12,0.11,1.35
+591,Bioshock HD: Prime,PS2,2000,Shooter,Take-Two Interactive,0.63,0.4,0.04,0.28,1.35
+592,Age of Empires HD: 2008,GB,1999,Strategy,Microsoft Game Studios,0.71,0.42,0.11,0.11,1.35
+593,God of War IV: Revolution,XOne,2016,Action,Sony Computer Entertainment,0.63,0.33,0.08,0.31,1.35
+594,Pac-Man Arena,XOne,2016,Puzzle,Namco Bandai Games,0.65,0.29,0.1,0.3,1.34
+595,FIFA Chronicles,N64,1998,Sports,Microsoft Game Studios,0.61,0.41,0.04,0.28,1.34
+596,Silent Hill 2010,PS2,2001,Sports,LucasArts,0.69,0.46,0.09,0.1,1.34
+597,FIFA IV: 2014,DS,2007,Sports,Disney Interactive Studios,0.68,0.45,0.03,0.18,1.34
+598,Sonic the Hedgehog III: Chronicles,GC,2004,Platform,Sega,0.51,0.32,0.11,0.4,1.34
+599,SimCity II: Revolution,PS2,2003,Simulation,Warner Bros. Interactive Entertainment,0.54,0.36,0.11,0.33,1.34
+600,Age of Empires III: All-Stars,Wii,2008,Strategy,Microsoft Game Studios,0.65,0.33,0.02,0.34,1.34
+601,Rayman: 2012,DS,2009,Platform,Electronic Arts,0.73,0.44,0.1,0.07,1.34
+602,Mega Man HD: Generations,GB,1995,Platform,Capcom,0.7,0.36,0.09,0.18,1.33
+603,Final Fantasy Legacy,Wii,2012,Role-Playing,Square Enix,0.62,0.36,0.11,0.24,1.33
+604,Star Wars 7: Arena,PS,1997,Action,LucasArts,0.65,0.39,0.06,0.23,1.33
+605,Borderlands All-Stars,PS2,2003,Adventure,Take-Two Interactive,0.7,0.33,0.04,0.26,1.33
+606,Tom Clancy's Origins,GC,2005,Shooter,Ubisoft,0.6,0.34,0.04,0.35,1.33
+607,Castlevania All-Stars,PS2,2003,Racing,Konami Digital Entertainment,0.54,0.36,0.1,0.33,1.33
+608,Star Wars HD: Revolution,DS,2007,Action,LucasArts,0.5,0.46,0.03,0.33,1.32
+609,Call of Duty HD: 2010,GB,1999,Shooter,Activision,0.51,0.34,0.07,0.4,1.32
+610,WWE SmackDown HD: 2014,PS,1998,Fighting,THQ,0.62,0.35,0.2,0.15,1.32
+611,Street Fighter All-Stars,PC,2003,Fighting,Capcom,0.56,0.35,0.31,0.1,1.32
+612,Monster Hunter II: Chronicles,X360,2012,Role-Playing,Capcom,0.65,0.43,0.08,0.16,1.32
+613,Crash Bandicoot IV: Revolution,N64,1999,Platform,Sony Computer Entertainment,0.7,0.43,0.02,0.16,1.31
+614,The Sims Origins,PC,2016,Simulation,Electronic Arts,0.5,0.42,0.05,0.34,1.31
+615,Dragon Quest 4: Origins,DS,2009,Role-Playing,Square Enix,0.47,0.29,0.1,0.45,1.31
+616,Bioshock III: Origins,XB,2003,Shooter,Take-Two Interactive,0.56,0.29,0.05,0.41,1.31
+617,LEGO IV: Tournament,DS,2011,Adventure,Warner Bros. Interactive Entertainment,0.64,0.27,0.07,0.33,1.31
+618,Resident Evil II: 2016,GB,1998,Action,Capcom,0.47,0.31,0.13,0.39,1.3
+619,Command & Conquer 2: Generations,PC,2002,Strategy,Electronic Arts,0.55,0.4,0.1,0.25,1.3
+620,Metal Gear Solid: Chronicles,XB,2003,Action,Konami Digital Entertainment,0.59,0.29,0.11,0.31,1.3
+621,WWE SmackDown IV: Tournament,PSP,2010,Fighting,THQ,0.57,0.39,0.14,0.2,1.3
+622,Need for Speed II: Arena,XOne,2015,Racing,Electronic Arts,0.71,0.27,0.06,0.26,1.3
+623,Resident Evil Arena,PSP,2006,Action,Capcom,0.63,0.31,0.02,0.33,1.29
+624,Street Fighter 2008,N64,1996,Fighting,Capcom,0.68,0.27,0.23,0.11,1.29
+625,LEGO Retribution,PC,2001,Adventure,Warner Bros. Interactive Entertainment,0.53,0.37,0.03,0.36,1.29
+626,LEGO: 2010,N64,1997,Adventure,Warner Bros. Interactive Entertainment,0.55,0.29,0.11,0.34,1.29
+627,Metal Gear Solid Arena,GB,1997,Action,Konami Digital Entertainment,0.55,0.33,0.07,0.34,1.29
+628,Civilization IV: Vengeance,PS3,2007,Strategy,Take-Two Interactive,0.64,0.35,0.02,0.28,1.29
+629,Sonic the Hedgehog 3: Arena,DS,2008,Platform,Sega,0.5,0.4,0.05,0.33,1.28
+630,Bioshock 2016,PC,2006,Shooter,Take-Two Interactive,0.55,0.27,0.11,0.35,1.28
+631,Need for Speed 8: Arena,XB,2004,Racing,Electronic Arts,0.6,0.38,0.1,0.19,1.27
+632,WWE SmackDown Chronicles,PC,2011,Strategy,THQ,0.5,0.31,0.12,0.34,1.27
+633,Resident Evil 3D: All-Stars,DS,2010,Action,Capcom,0.49,0.28,0.02,0.48,1.27
+634,Guitar Hero Unleashed,GBA,2002,Misc,Activision,0.66,0.33,0.03,0.25,1.27
+635,WWE SmackDown: 2016,XB,2000,Fighting,THQ,0.66,0.3,0.29,0.02,1.27
+636,Assassin's Creed 3D: Chronicles,XOne,2014,Action,Ubisoft,0.48,0.33,0.09,0.36,1.26
+637,Metal Gear Solid 2: 2014,PC,2015,Action,Konami Digital Entertainment,0.45,0.35,0.05,0.41,1.26
+638,Star Wars Retribution,PC,2002,Sports,LucasArts,0.54,0.28,0.11,0.33,1.26
+639,Mortal Kombat: 2010,PS2,2001,Fighting,Warner Bros. Interactive Entertainment,0.64,0.42,0.18,0.02,1.26
+640,Mega Man HD: All-Stars,GBA,2004,Platform,Capcom,0.46,0.3,0.02,0.48,1.26
+641,Battlefield III: All-Stars,GB,1998,Shooter,Electronic Arts,0.46,0.36,0.04,0.4,1.26
+642,Grand Theft Auto 2008,GC,2005,Action,Take-Two Interactive,0.55,0.39,0.09,0.23,1.26
+643,Dragon Quest 2008,PSP,2012,Sports,Square Enix,0.49,0.38,0.11,0.27,1.25
+644,Monster Hunter HD: Tournament,PC,2014,Role-Playing,Atari,0.65,0.31,0.27,0.02,1.25
+645,Dragon Quest Unleashed,GB,1996,Role-Playing,Square Enix,0.53,0.28,0.17,0.27,1.25
+646,Just Dance All-Stars,PSP,2012,Misc,Ubisoft,0.54,0.34,0.12,0.24,1.24
+647,Pac-Man Generations,PS2,2004,Puzzle,Namco Bandai Games,0.63,0.31,0.05,0.25,1.24
+648,Tetris 5: Ultimate,PC,2005,Puzzle,Nintendo,0.51,0.31,0.09,0.33,1.24
+649,Tom Clancy's 3D: Retribution,DS,2012,Fighting,Ubisoft,0.59,0.28,0.08,0.29,1.24
+650,Civilization IV: All-Stars,N64,1995,Strategy,Ubisoft,0.45,0.34,0.08,0.37,1.24
+651,Tekken 2010,PC,2000,Fighting,Electronic Arts,0.45,0.29,0.16,0.34,1.24
+652,Command & Conquer Evolution,XB,2004,Strategy,Electronic Arts,0.64,0.42,0.07,0.1,1.23
+653,LEGO Evolution,GB,1999,Adventure,Warner Bros. Interactive Entertainment,0.55,0.39,0.09,0.2,1.23
+654,Crash Bandicoot 2010,WiiU,2015,Role-Playing,Sony Computer Entertainment,0.66,0.3,0.21,0.05,1.22
+655,Castlevania III: Revolution,GC,2004,Platform,Konami Digital Entertainment,0.44,0.34,0.03,0.41,1.22
+656,Spyro the Dragon 5: 2010,N64,1999,Platform,Sony Computer Entertainment,0.47,0.34,0.03,0.38,1.22
+657,Mortal Kombat Arena,GB,1996,Racing,Warner Bros. Interactive Entertainment,0.53,0.4,0.1,0.19,1.22
+658,Just Dance IV: Generations,XB,2004,Misc,Ubisoft,0.58,0.35,0.07,0.22,1.22
+659,Crash Bandicoot 3D: 2010,N64,1999,Platform,Sony Computer Entertainment,0.65,0.29,0.09,0.18,1.21
+660,Mortal Kombat Ultimate,WiiU,2016,Fighting,Warner Bros. Interactive Entertainment,0.43,0.27,0.14,0.37,1.21
+661,WWE SmackDown III: Arena,GB,1999,Platform,THQ,0.49,0.29,0.09,0.34,1.21
+662,Pro Evolution Soccer 1: Chronicles,GBA,2001,Sports,Konami Digital Entertainment,0.45,0.29,0.03,0.44,1.21
+663,Final Fantasy 3D: 2010,N64,1998,Role-Playing,Square Enix,0.51,0.32,0.22,0.16,1.21
+664,Monster Hunter 2010,GC,2004,Puzzle,Electronic Arts,0.62,0.28,0.03,0.28,1.21
+665,Pokemon 2: 2016,PC,2001,Role-Playing,Nintendo,0.52,0.35,0.25,0.08,1.2
+666,Need for Speed III: 2012,GC,2003,Racing,THQ,0.46,0.33,0.03,0.38,1.2
+667,Command & Conquer 2008,XB,2005,Platform,Electronic Arts,0.53,0.31,0.08,0.28,1.2
+668,Assassin's Creed III: Retribution,PS,1996,Action,Ubisoft,0.47,0.25,0.09,0.39,1.2
+669,NBA 2K III: Unleashed,PS3,2010,Sports,Take-Two Interactive,0.63,0.4,0.04,0.13,1.2
+670,The Elder Scrolls 5: Arena,GB,1995,Role-Playing,Bethesda Softworks,0.46,0.31,0.21,0.21,1.19
+671,Silent Hill Arena,PS3,2009,Action,Konami Digital Entertainment,0.61,0.37,0.05,0.16,1.19
+672,Tony Hawk's Pro Skater All-Stars,PSP,2010,Sports,Activision,0.62,0.36,0.02,0.19,1.19
+673,Bioshock Tournament,N64,1997,Shooter,LucasArts,0.43,0.34,0.08,0.34,1.19
+674,SimCity III: 2012,3DS,2014,Simulation,Electronic Arts,0.51,0.28,0.04,0.36,1.19
+675,Mortal Kombat Legacy,GB,1998,Fighting,Warner Bros. Interactive Entertainment,0.58,0.27,0.21,0.12,1.18
+676,Pac-Man II: 2006,DS,2010,Puzzle,Namco Bandai Games,0.6,0.38,0.03,0.17,1.18
+677,Command & Conquer Tournament,PS,1999,Puzzle,Electronic Arts,0.56,0.34,0.04,0.24,1.18
+678,SimCity III: 2016,XB,2000,Simulation,Electronic Arts,0.62,0.25,0.07,0.24,1.18
+679,Call of Duty HD: Evolution,PC,2007,Shooter,Activision,0.46,0.31,0.05,0.36,1.18
+680,Bioshock III: Retribution,PC,2001,Shooter,Take-Two Interactive,0.52,0.27,0.05,0.34,1.18
+681,Final Fantasy Prime,GC,2002,Role-Playing,Square Enix,0.61,0.36,0.07,0.14,1.18
+682,Halo 2012,3DS,2013,Shooter,Microsoft Game Studios,0.47,0.41,0.1,0.2,1.18
+683,NBA 2K 7: 2012,PC,2007,Sports,Take-Two Interactive,0.55,0.37,0.08,0.18,1.18
+684,Silent Hill Prime,GBA,2001,Action,Konami Digital Entertainment,0.46,0.27,0.03,0.41,1.17
+685,Guitar Hero 3: Unleashed,PS,1995,Misc,Activision,0.45,0.38,0.07,0.27,1.17
+686,Fallout 2: Chronicles,PSP,2010,Role-Playing,Bethesda Softworks,0.58,0.36,0.21,0.02,1.17
+687,Pro Evolution Soccer II: Unleashed,X360,2006,Sports,Konami Digital Entertainment,0.54,0.39,0.09,0.15,1.17
+688,Madden NFL All-Stars,3DS,2016,Fighting,Konami Digital Entertainment,0.48,0.26,0.19,0.24,1.17
+689,FIFA IV: Origins,PS,1995,Sports,Electronic Arts,0.62,0.3,0.12,0.13,1.17
+690,Age of Empires II: 2006,PS2,2002,Strategy,Microsoft Game Studios,0.56,0.35,0.09,0.16,1.16
+691,Tetris IV: Tournament,X360,2007,Puzzle,Nintendo,0.53,0.4,0.04,0.19,1.16
+692,Grand Theft Auto Chronicles,PS3,2006,Action,Take-Two Interactive,0.58,0.29,0.09,0.2,1.16
+693,Far Cry Origins,GB,1998,Shooter,Ubisoft,0.44,0.26,0.03,0.43,1.16
+694,Pro Evolution Soccer 3D: Vengeance,PC,2015,Sports,Konami Digital Entertainment,0.62,0.31,0.03,0.2,1.16
+695,Metal Gear Solid: 2008,Wii,2008,Action,Konami Digital Entertainment,0.41,0.28,0.11,0.35,1.15
+696,Tetris: 2012,PC,2013,Role-Playing,Nintendo,0.48,0.25,0.09,0.33,1.15
+697,Tekken: Chronicles,3DS,2016,Fighting,Namco Bandai Games,0.4,0.4,0.21,0.14,1.15
+698,Metal Gear Solid II: 2008,PS,1997,Action,Konami Digital Entertainment,0.63,0.33,0.06,0.13,1.15
+699,Pro Evolution Soccer II: Tournament,3DS,2013,Sports,Konami Digital Entertainment,0.47,0.37,0.1,0.21,1.15
+700,Mortal Kombat III: Origins,WiiU,2016,Fighting,Warner Bros. Interactive Entertainment,0.42,0.36,0.09,0.28,1.15
+701,Dragon Quest HD: Generations,XOne,2014,Role-Playing,Square Enix,0.6,0.31,0.17,0.07,1.15
+702,SimCity IV: 2010,N64,1995,Simulation,Sony Computer Entertainment,0.53,0.25,0.03,0.34,1.15
+703,Dragon Quest 2: 2008,PC,2015,Fighting,Square Enix,0.51,0.39,0.06,0.18,1.14
+704,Rayman IV: Generations,PS4,2016,Racing,Ubisoft,0.42,0.39,0.11,0.22,1.14
+705,Super Mario Arena,GBA,2005,Platform,Nintendo,0.57,0.32,0.08,0.17,1.14
+706,God of War HD: Prime,PS3,2011,Action,Sony Computer Entertainment,0.55,0.37,0.09,0.13,1.14
+707,Madden NFL IV: Generations,PC,2014,Sports,Electronic Arts,0.5,0.28,0.08,0.28,1.14
+708,Call of Duty III: Revolution,X360,2008,Shooter,Activision,0.57,0.36,0.02,0.19,1.14
+709,The Elder Scrolls 7: Generations,PC,2010,Role-Playing,Bethesda Softworks,0.56,0.37,0.14,0.07,1.14
+710,LEGO All-Stars,GBA,2003,Adventure,Warner Bros. Interactive Entertainment,0.51,0.35,0.02,0.25,1.13
+711,Bioshock 2010,PSP,2007,Shooter,Take-Two Interactive,0.44,0.29,0.05,0.35,1.13
+712,Just Dance 2008,GC,2001,Misc,Ubisoft,0.57,0.37,0.04,0.15,1.13
+713,NBA 2K 3D: Chronicles,DS,2008,Misc,Take-Two Interactive,0.49,0.35,0.07,0.22,1.13
+714,Tony Hawk's Pro Skater IV: Prime,Wii,2006,Sports,Activision,0.57,0.35,0.08,0.12,1.12
+715,Need for Speed HD: Evolution,PS2,2004,Racing,Electronic Arts,0.61,0.28,0.08,0.15,1.12
+716,WWE SmackDown HD: Retribution,PC,2003,Fighting,THQ,0.61,0.31,0.18,0.02,1.12
+717,Battlefield II: Origins,GBA,2003,Shooter,Electronic Arts,0.45,0.32,0.03,0.32,1.12
+718,Assassin's Creed Prime,N64,1999,Action,Ubisoft,0.43,0.34,0.04,0.3,1.11
+719,SimCity Evolution,XB,2001,Simulation,Electronic Arts,0.41,0.31,0.04,0.35,1.11
+720,Tekken 3D: Prime,PS,1999,Fighting,Namco Bandai Games,0.55,0.36,0.18,0.02,1.11
+721,SimCity Origins,Wii,2011,Simulation,Electronic Arts,0.54,0.31,0.11,0.15,1.11
+722,Halo 2012,PS,1997,Shooter,Microsoft Game Studios,0.41,0.3,0.07,0.33,1.11
+723,Battlefield 3D: 2008,PS3,2006,Shooter,Electronic Arts,0.49,0.26,0.07,0.29,1.11
+724,SimCity IV: 2010,N64,1996,Sports,Electronic Arts,0.51,0.34,0.05,0.2,1.1
+725,Fallout III: 2006,N64,1995,Role-Playing,Bethesda Softworks,0.46,0.28,0.27,0.09,1.1
+726,Battlefield HD: 2008,PS2,2003,Shooter,Electronic Arts,0.56,0.33,0.07,0.14,1.1
+727,Dragon Quest: Legacy,GB,1997,Role-Playing,Square Enix,0.53,0.26,0.15,0.16,1.1
+728,Grand Theft Auto Chronicles,N64,1997,Action,Take-Two Interactive,0.55,0.29,0.02,0.24,1.1
+729,God of War 2008,X360,2010,Puzzle,Sony Computer Entertainment,0.56,0.27,0.11,0.16,1.1
+730,LEGO 2: Retribution,PS2,2004,Adventure,Warner Bros. Interactive Entertainment,0.58,0.28,0.1,0.13,1.09
+731,Bioshock Revolution,PC,2015,Shooter,Take-Two Interactive,0.52,0.22,0.1,0.25,1.09
+732,Mortal Kombat All-Stars,PC,2003,Fighting,Warner Bros. Interactive Entertainment,0.4,0.29,0.09,0.31,1.09
+733,Star Wars HD: Tournament,N64,1995,Action,LucasArts,0.56,0.23,0.08,0.22,1.09
+734,LEGO 2014,PC,2015,Adventure,Warner Bros. Interactive Entertainment,0.48,0.28,0.07,0.26,1.09
+735,Civilization 3D: Ultimate,X360,2008,Strategy,Take-Two Interactive,0.48,0.23,0.05,0.33,1.09
+736,Borderlands IV: Revolution,PS,1999,Shooter,Sega,0.59,0.34,0.08,0.08,1.09
+737,Resident Evil 2: 2012,GB,1998,Action,Capcom,0.44,0.31,0.1,0.24,1.09
+738,Assassin's Creed Evolution,XB,2002,Action,Ubisoft,0.4,0.28,0.04,0.37,1.09
+739,Super Mario Arena,Wii,2006,Platform,Nintendo,0.4,0.33,0.09,0.26,1.08
+740,Dragon Quest: Vengeance,PC,2004,Role-Playing,Square Enix,0.39,0.3,0.2,0.19,1.08
+741,Resident Evil 3: Prime,X360,2007,Action,Capcom,0.56,0.33,0.06,0.13,1.08
+742,Halo 6: Prime,PSP,2006,Strategy,Microsoft Game Studios,0.41,0.37,0.09,0.21,1.08
+743,Need for Speed III: Vengeance,PS4,2015,Racing,Namco Bandai Games,0.53,0.36,0.02,0.17,1.08
+744,Star Wars 7: 2014,GB,1996,Simulation,LucasArts,0.59,0.37,0.1,0.02,1.08
+745,Final Fantasy 5: 2012,GB,1996,Role-Playing,Square Enix,0.42,0.28,0.1,0.28,1.08
+746,Age of Empires 3D: Vengeance,XB,2004,Strategy,Microsoft Game Studios,0.48,0.31,0.07,0.22,1.08
+747,Pro Evolution Soccer II: Prime,GC,2004,Sports,Electronic Arts,0.52,0.36,0.09,0.11,1.08
+748,Tom Clancy's: Arena,WiiU,2016,Shooter,Ubisoft,0.51,0.32,0.1,0.14,1.07
+749,WWE SmackDown HD: 2008,GB,1999,Fighting,THQ,0.46,0.34,0.21,0.06,1.07
+750,Assassin's Creed 6: Vengeance,PS,1999,Action,Ubisoft,0.47,0.27,0.06,0.27,1.07
+751,Final Fantasy Evolution,GB,1998,Role-Playing,Square Enix,0.51,0.33,0.11,0.12,1.07
+752,LEGO IV: Revolution,PSP,2008,Simulation,Warner Bros. Interactive Entertainment,0.39,0.37,0.1,0.21,1.07
+753,Pro Evolution Soccer 2008,PC,2011,Sports,Konami Digital Entertainment,0.4,0.31,0.09,0.27,1.07
+754,Resident Evil Prime,GB,1997,Action,Capcom,0.38,0.36,0.04,0.28,1.06
+755,Tomb Raider Evolution,XOne,2016,Action,Square Enix,0.49,0.33,0.08,0.16,1.06
+756,Need for Speed IV: Chronicles,GC,2005,Racing,Electronic Arts,0.45,0.27,0.06,0.28,1.06
+757,Resident Evil Tournament,GBA,2005,Action,Capcom,0.41,0.25,0.06,0.34,1.06
+758,Gran Turismo III: 2016,WiiU,2015,Racing,Sony Computer Entertainment,0.55,0.32,0.08,0.11,1.06
+759,Resident Evil: 2016,XB,2003,Action,Capcom,0.38,0.35,0.03,0.3,1.06
+760,Silent Hill 7: Chronicles,XOne,2016,Action,Konami Digital Entertainment,0.39,0.35,0.08,0.24,1.06
+761,Halo Tournament,GBA,2003,Shooter,Microsoft Game Studios,0.53,0.34,0.06,0.13,1.06
+762,Star Wars Revolution,PC,2010,Action,Sega,0.56,0.28,0.08,0.13,1.05
+763,Mortal Kombat 2016,PS,1999,Fighting,Warner Bros. Interactive Entertainment,0.45,0.21,0.13,0.26,1.05
+764,Star Wars HD: Retribution,PS,1999,Action,LucasArts,0.38,0.34,0.09,0.24,1.05
+765,Pokemon 2006,N64,1997,Strategy,Nintendo,0.56,0.31,0.07,0.1,1.04
+766,Bioshock Prime,3DS,2013,Shooter,Take-Two Interactive,0.38,0.27,0.05,0.34,1.04
+767,Assassin's Creed Generations,PS,1997,Action,Ubisoft,0.51,0.29,0.02,0.21,1.03
+768,Super Mario IV: Revolution,GBA,2000,Platform,Nintendo,0.38,0.28,0.09,0.28,1.03
+769,SimCity II: Origins,GB,1999,Simulation,Electronic Arts,0.56,0.23,0.07,0.17,1.03
+770,Tetris Vengeance,PSP,2012,Puzzle,Nintendo,0.56,0.32,0.09,0.06,1.03
+771,Mortal Kombat II: Generations,N64,1997,Fighting,Warner Bros. Interactive Entertainment,0.41,0.34,0.07,0.2,1.02
+772,Madden NFL 1: Origins,PSP,2007,Sports,Sega,0.56,0.28,0.08,0.1,1.02
+773,Silent Hill II: 2008,WiiU,2015,Action,Activision,0.48,0.22,0.03,0.29,1.02
+774,Pokemon 2012,Wii,2012,Role-Playing,Nintendo,0.47,0.31,0.22,0.02,1.02
+775,Silent Hill III: Retribution,PS2,2002,Action,Konami Digital Entertainment,0.36,0.21,0.06,0.39,1.02
+776,Monster Hunter Evolution,PC,2010,Role-Playing,Capcom,0.38,0.24,0.25,0.15,1.02
+777,Pac-Man 3D: 2010,PS,1999,Puzzle,Namco Bandai Games,0.54,0.25,0.08,0.14,1.01
+778,Age of Empires HD: 2008,WiiU,2015,Strategy,Microsoft Game Studios,0.39,0.3,0.04,0.28,1.01
+779,Tetris Prime,X360,2009,Puzzle,Nintendo,0.55,0.21,0.05,0.2,1.01
+780,Tetris III: Revolution,GC,2004,Puzzle,Nintendo,0.4,0.27,0.01,0.33,1.01
+781,Need for Speed 2010,DS,2008,Racing,Electronic Arts,0.45,0.21,0.1,0.25,1.01
+782,Tomb Raider Vengeance,DS,2010,Action,Square Enix,0.38,0.29,0.07,0.27,1.01
+783,Bioshock II: Ultimate,N64,1997,Shooter,Take-Two Interactive,0.48,0.35,0.09,0.09,1.01
+784,Dragon Quest II: Vengeance,GB,1999,Role-Playing,Square Enix,0.51,0.31,0.15,0.04,1.01
+785,Pro Evolution Soccer Ultimate,XOne,2013,Racing,Konami Digital Entertainment,0.45,0.26,0.07,0.22,1.0
+786,Star Wars II: Arena,XOne,2015,Action,LucasArts,0.45,0.28,0.03,0.24,1.0
+787,Spyro the Dragon 2: 2012,PC,2003,Puzzle,Sony Computer Entertainment,0.35,0.27,0.08,0.3,1.0
+788,Tekken HD: Tournament,PS,1995,Fighting,Namco Bandai Games,0.54,0.33,0.07,0.06,1.0
+789,Borderlands: Tournament,XOne,2013,Shooter,Take-Two Interactive,0.47,0.21,0.05,0.26,0.99
+790,Guitar Hero 2014,PSP,2010,Misc,Activision,0.5,0.21,0.07,0.21,0.99
+791,NBA 2K III: Origins,Wii,2010,Sports,Take-Two Interactive,0.4,0.3,0.03,0.26,0.99
+792,Tony Hawk's Pro Skater IV: Origins,XB,2002,Sports,Activision,0.48,0.2,0.08,0.23,0.99
+793,Spyro the Dragon Ultimate,PC,2016,Platform,Sony Computer Entertainment,0.46,0.34,0.03,0.16,0.99
+794,Final Fantasy III: Unleashed,GBA,2001,Role-Playing,Square Enix,0.39,0.26,0.22,0.12,0.99
+795,Tony Hawk's Pro Skater II: Evolution,PS,1997,Sports,Activision,0.34,0.33,0.03,0.28,0.98
+796,Grand Theft Auto II: Evolution,PSP,2012,Action,Take-Two Interactive,0.49,0.27,0.01,0.21,0.98
+797,Gran Turismo 2014,PS3,2009,Action,Sony Computer Entertainment,0.38,0.21,0.04,0.35,0.98
+798,Dragon Quest: 2006,PC,2007,Role-Playing,Square Enix,0.44,0.23,0.15,0.15,0.97
+799,Borderlands 3D: 2010,PS,1998,Shooter,Take-Two Interactive,0.36,0.24,0.04,0.33,0.97
+800,Mortal Kombat 3D: Origins,PS,1998,Puzzle,Warner Bros. Interactive Entertainment,0.39,0.21,0.01,0.36,0.97
+801,Tomb Raider 3D: Prime,X360,2011,Action,Square Enix,0.4,0.22,0.06,0.29,0.97
+802,Battlefield II: Legacy,WiiU,2016,Shooter,Sony Computer Entertainment,0.44,0.31,0.06,0.16,0.97
+803,God of War 2012,PS4,2015,Action,Sony Computer Entertainment,0.34,0.28,0.1,0.25,0.97
+804,Resident Evil All-Stars,PS3,2009,Action,Capcom,0.46,0.19,0.04,0.28,0.97
+805,The Elder Scrolls: Chronicles,PSP,2006,Role-Playing,Bethesda Softworks,0.36,0.2,0.08,0.32,0.96
+806,Gran Turismo III: 2010,PC,2003,Racing,Sony Computer Entertainment,0.42,0.22,0.07,0.25,0.96
+807,Halo Prime,PC,2016,Shooter,Microsoft Game Studios,0.38,0.24,0.06,0.28,0.96
+808,Far Cry Prime,X360,2012,Sports,Ubisoft,0.38,0.2,0.05,0.33,0.96
+809,Borderlands IV: Chronicles,X360,2007,Shooter,Take-Two Interactive,0.36,0.26,0.01,0.33,0.96
+810,WWE SmackDown Tournament,PSP,2006,Fighting,THQ,0.5,0.29,0.08,0.09,0.96
+811,Tetris 3D: Tournament,XB,2003,Puzzle,Sony Computer Entertainment,0.46,0.26,0.05,0.19,0.96
+812,Monster Hunter 7: Prime,PS4,2015,Role-Playing,Capcom,0.37,0.26,0.21,0.12,0.96
+813,Borderlands Revolution,PS2,2005,Shooter,Take-Two Interactive,0.52,0.28,0.06,0.09,0.95
+814,Metal Gear Solid Retribution,PS3,2010,Action,Konami Digital Entertainment,0.4,0.25,0.02,0.28,0.95
+815,Bioshock Revolution,X360,2010,Shooter,Take-Two Interactive,0.47,0.26,0.05,0.17,0.95
+816,Tony Hawk's Pro Skater II: Arena,PC,2002,Sports,Activision,0.44,0.33,0.04,0.14,0.95
+817,Far Cry IV: Evolution,XOne,2015,Shooter,Ubisoft,0.39,0.21,0.06,0.29,0.95
+818,Just Dance Vengeance,XB,2005,Misc,Ubisoft,0.35,0.26,0.09,0.24,0.94
+819,The Sims III: Arena,PS,1996,Simulation,Electronic Arts,0.47,0.21,0.01,0.25,0.94
+820,Tony Hawk's Pro Skater II: 2016,Wii,2011,Sports,Activision,0.46,0.27,0.07,0.14,0.94
+821,Bioshock HD: 2006,X360,2006,Shooter,Take-Two Interactive,0.49,0.31,0.01,0.13,0.94
+822,Super Mario Ultimate,PS4,2016,Platform,Capcom,0.38,0.32,0.08,0.16,0.94
+823,NBA 2K II: 2012,PC,2015,Sports,Take-Two Interactive,0.36,0.22,0.06,0.3,0.94
+824,FIFA HD: Arena,PC,2008,Sports,Electronic Arts,0.38,0.21,0.08,0.27,0.94
+825,Spyro the Dragon HD: Unleashed,DS,2009,Platform,Sony Computer Entertainment,0.4,0.21,0.03,0.29,0.93
+826,Bioshock HD: 2010,PS,1998,Shooter,Take-Two Interactive,0.45,0.26,0.06,0.16,0.93
+827,Sonic the Hedgehog 3D: 2010,Wii,2012,Action,Sega,0.35,0.25,0.04,0.29,0.93
+828,WWE SmackDown IV: Vengeance,X360,2012,Fighting,Sony Computer Entertainment,0.47,0.24,0.08,0.14,0.93
+829,Borderlands Revolution,GB,1999,Shooter,Electronic Arts,0.33,0.26,0.03,0.31,0.93
+830,Resident Evil IV: Tournament,PS,1998,Action,Capcom,0.42,0.31,0.02,0.18,0.93
+831,Madden NFL 2010,X360,2007,Sports,Electronic Arts,0.46,0.29,0.06,0.11,0.92
+832,Civilization HD: Unleashed,3DS,2016,Role-Playing,Take-Two Interactive,0.46,0.31,0.13,0.02,0.92
+833,Assassin's Creed Prime,Wii,2012,Action,Sony Computer Entertainment,0.39,0.26,0.04,0.23,0.92
+834,Street Fighter IV: Arena,WiiU,2013,Fighting,Capcom,0.45,0.25,0.07,0.15,0.92
+835,Guitar Hero Unleashed,DS,2011,Role-Playing,Activision,0.48,0.24,0.06,0.13,0.91
+836,Battlefield II: Prime,XOne,2014,Shooter,Electronic Arts,0.38,0.19,0.04,0.3,0.91
+837,Crash Bandicoot Unleashed,GB,1999,Platform,Sony Computer Entertainment,0.35,0.31,0.01,0.24,0.91
+838,Super Mario Vengeance,N64,1996,Role-Playing,Nintendo,0.41,0.27,0.2,0.02,0.9
+839,Age of Empires Vengeance,X360,2008,Action,Microsoft Game Studios,0.33,0.3,0.02,0.25,0.9
+840,Dragon Quest 2014,PS2,2002,Puzzle,Square Enix,0.32,0.18,0.02,0.38,0.9
+841,Spyro the Dragon III: Prime,DS,2007,Platform,Sony Computer Entertainment,0.36,0.31,0.06,0.17,0.9
+842,Tom Clancy's: Evolution,WiiU,2015,Shooter,Ubisoft,0.42,0.25,0.05,0.18,0.9
+843,Sonic the Hedgehog II: Legacy,DS,2009,Platform,Sega,0.38,0.31,0.03,0.17,0.89
+844,Tetris II: 2008,PC,2010,Puzzle,Nintendo,0.4,0.27,0.02,0.2,0.89
+845,WWE SmackDown IV: 2008,GBA,2004,Fighting,THQ,0.4,0.22,0.13,0.14,0.89
+846,Assassin's Creed 3D: Evolution,XB,2003,Action,Ubisoft,0.45,0.27,0.04,0.12,0.88
+847,FIFA IV: Unleashed,PSP,2010,Sports,Electronic Arts,0.46,0.22,0.03,0.17,0.88
+848,Mortal Kombat IV: Evolution,PC,2002,Fighting,Warner Bros. Interactive Entertainment,0.32,0.2,0.17,0.19,0.88
+849,Halo Legacy,PS,1996,Shooter,Microsoft Game Studios,0.44,0.25,0.09,0.1,0.88
+850,Super Mario Legacy,PC,2013,Platform,Eidos Interactive,0.44,0.2,0.01,0.23,0.88
+851,Just Dance Origins,GBA,2002,Misc,Ubisoft,0.39,0.19,0.04,0.26,0.88
+852,Civilization Vengeance,PC,2000,Strategy,Take-Two Interactive,0.47,0.26,0.01,0.14,0.88
+853,Far Cry 2: 2014,PS3,2007,Shooter,Ubisoft,0.41,0.27,0.09,0.11,0.88
+854,Tom Clancy's Vengeance,PC,2011,Shooter,Ubisoft,0.43,0.27,0.01,0.17,0.88
+855,Borderlands Origins,DS,2008,Shooter,Take-Two Interactive,0.43,0.23,0.01,0.2,0.87
+856,Crash Bandicoot 3D: Generations,3DS,2014,Platform,Sony Computer Entertainment,0.38,0.18,0.06,0.25,0.87
+857,LEGO II: 2016,X360,2008,Racing,Warner Bros. Interactive Entertainment,0.38,0.22,0.05,0.22,0.87
+858,Tekken IV: Tournament,X360,2009,Fighting,Namco Bandai Games,0.46,0.2,0.05,0.16,0.87
+859,Super Mario Generations,PC,2012,Platform,Nintendo,0.37,0.23,0.03,0.24,0.87
+860,Sonic the Hedgehog Prime,PC,2011,Platform,Sega,0.46,0.3,0.06,0.05,0.87
+861,Command & Conquer HD: Arena,PS4,2013,Strategy,Electronic Arts,0.39,0.18,0.05,0.25,0.87
+862,Age of Empires HD: 2012,N64,1999,Strategy,Microsoft Game Studios,0.45,0.21,0.06,0.14,0.86
+863,SimCity Arena,XB,2001,Simulation,Electronic Arts,0.32,0.27,0.05,0.22,0.86
+864,LEGO: All-Stars,GBA,2001,Adventure,Warner Bros. Interactive Entertainment,0.41,0.22,0.07,0.16,0.86
+865,Mega Man 2006,WiiU,2014,Platform,Nintendo,0.42,0.19,0.01,0.24,0.86
+866,The Sims Tournament,PS4,2013,Simulation,Electronic Arts,0.37,0.27,0.03,0.19,0.86
+867,Assassin's Creed Tournament,N64,1997,Action,Ubisoft,0.44,0.23,0.08,0.11,0.86
+868,Dragon Quest 2012,XOne,2016,Role-Playing,Square Enix,0.4,0.23,0.17,0.06,0.86
+869,LEGO III: Evolution,DS,2006,Adventure,Warner Bros. Interactive Entertainment,0.36,0.21,0.07,0.22,0.86
+870,Crash Bandicoot HD: Ultimate,PSP,2012,Platform,Sony Computer Entertainment,0.41,0.24,0.07,0.14,0.86
+871,Madden NFL Chronicles,Wii,2011,Sports,Electronic Arts,0.34,0.22,0.05,0.25,0.86
+872,Sonic the Hedgehog II: Vengeance,PC,2014,Platform,Sega,0.35,0.22,0.03,0.25,0.85
+873,Guitar Hero II: All-Stars,GBA,2002,Simulation,Activision,0.46,0.19,0.08,0.12,0.85
+874,Age of Empires 3: 2012,PS4,2014,Shooter,Microsoft Game Studios,0.38,0.19,0.07,0.21,0.85
+875,Street Fighter Evolution,PS4,2015,Fighting,Capcom,0.4,0.18,0.09,0.18,0.85
+876,Pac-Man HD: 2010,PS3,2009,Puzzle,Namco Bandai Games,0.35,0.29,0.05,0.16,0.85
+877,Battlefield Arena,PSP,2012,Shooter,Electronic Arts,0.35,0.25,0.07,0.18,0.85
+878,Tetris 3D: Chronicles,X360,2010,Puzzle,Nintendo,0.47,0.17,0.06,0.15,0.85
+879,Super Mario Retribution,N64,1996,Platform,Nintendo,0.39,0.23,0.02,0.21,0.85
+880,Civilization IV: Evolution,PS4,2016,Racing,Take-Two Interactive,0.3,0.22,0.02,0.3,0.84
+881,Grand Theft Auto Origins,X360,2012,Action,Sony Computer Entertainment,0.31,0.27,0.05,0.21,0.84
+882,Bioshock IV: Tournament,GC,2002,Shooter,Take-Two Interactive,0.39,0.17,0.02,0.26,0.84
+883,Resident Evil II: Prime,Wii,2008,Fighting,Take-Two Interactive,0.43,0.19,0.14,0.08,0.84
+884,Tetris Revolution,WiiU,2016,Puzzle,Nintendo,0.39,0.24,0.05,0.16,0.84
+885,Age of Empires Legacy,PSP,2009,Strategy,LucasArts,0.39,0.22,0.04,0.19,0.84
+886,Tom Clancy's 2012,GC,2005,Shooter,Ubisoft,0.42,0.19,0.06,0.17,0.84
+887,Bioshock 2014,N64,1996,Shooter,Take-Two Interactive,0.37,0.19,0.06,0.22,0.84
+888,Need for Speed Chronicles,PC,2002,Racing,Electronic Arts,0.41,0.24,0.05,0.13,0.83
+889,Borderlands 2012,PS4,2013,Shooter,Take-Two Interactive,0.32,0.18,0.06,0.27,0.83
+890,Tetris IV: 2008,Wii,2012,Puzzle,Nintendo,0.43,0.2,0.03,0.17,0.83
+891,Mortal Kombat IV: 2006,GC,2002,Fighting,Warner Bros. Interactive Entertainment,0.41,0.17,0.05,0.2,0.83
+892,Borderlands 3D: Chronicles,PC,2013,Shooter,Take-Two Interactive,0.29,0.2,0.04,0.3,0.83
+893,Castlevania IV: 2012,DS,2007,Platform,Konami Digital Entertainment,0.31,0.22,0.03,0.26,0.82
+894,Tony Hawk's Pro Skater 3D: Generations,PS4,2013,Sports,Activision,0.33,0.19,0.04,0.26,0.82
+895,FIFA IV: 2010,GBA,2005,Sports,Electronic Arts,0.31,0.26,0.04,0.21,0.82
+896,God of War Prime,XB,2002,Action,LucasArts,0.36,0.27,0.02,0.17,0.82
+897,Need for Speed 3D: Vengeance,PS3,2011,Racing,Electronic Arts,0.3,0.29,0.01,0.22,0.82
+898,Just Dance 6: Evolution,PC,2014,Misc,Ubisoft,0.31,0.27,0.04,0.19,0.81
+899,SimCity HD: Tournament,GC,2000,Simulation,Electronic Arts,0.33,0.22,0.02,0.24,0.81
+900,Civilization Tournament,WiiU,2016,Strategy,Take-Two Interactive,0.29,0.22,0.03,0.27,0.81
+901,Guitar Hero Legacy,PC,2015,Misc,Sony Computer Entertainment,0.38,0.16,0.03,0.24,0.81
+902,Silent Hill: 2014,GC,2002,Action,Konami Digital Entertainment,0.38,0.21,0.01,0.21,0.81
+903,The Sims: 2008,WiiU,2016,Misc,Electronic Arts,0.3,0.19,0.05,0.27,0.81
+904,Need for Speed 4: Evolution,PC,2006,Puzzle,Electronic Arts,0.41,0.18,0.05,0.17,0.81
+905,Need for Speed: 2008,Wii,2009,Racing,Electronic Arts,0.34,0.17,0.08,0.22,0.81
+906,Age of Empires HD: Retribution,XB,2005,Strategy,Microsoft Game Studios,0.38,0.21,0.03,0.19,0.81
+907,Super Mario II: 2006,PC,2013,Platform,Nintendo,0.31,0.22,0.07,0.2,0.8
+908,Madden NFL 2010,GC,2004,Shooter,Electronic Arts,0.38,0.22,0.03,0.17,0.8
+909,Civilization HD: 2010,GC,2000,Strategy,Take-Two Interactive,0.36,0.23,0.06,0.15,0.8
+910,Command & Conquer 5: Unleashed,N64,1997,Strategy,Electronic Arts,0.36,0.25,0.06,0.13,0.8
+911,Sonic the Hedgehog II: Revolution,PC,2003,Platform,Sega,0.4,0.27,0.01,0.12,0.8
+912,Crash Bandicoot: Legacy,GB,1996,Platform,Sony Computer Entertainment,0.43,0.2,0.02,0.15,0.8
+913,Silent Hill 3: Ultimate,GB,1998,Action,Konami Digital Entertainment,0.35,0.19,0.07,0.19,0.8
+914,Mega Man 3: Chronicles,N64,1997,Platform,Capcom,0.39,0.2,0.07,0.14,0.8
+915,Civilization: Arena,N64,1999,Strategy,Take-Two Interactive,0.33,0.24,0.04,0.19,0.8
+916,Battlefield III: 2014,PS4,2015,Shooter,Electronic Arts,0.34,0.22,0.03,0.21,0.8
+917,Borderlands III: All-Stars,N64,1996,Shooter,Take-Two Interactive,0.43,0.18,0.05,0.14,0.8
+918,Far Cry Revolution,PC,2016,Shooter,Ubisoft,0.39,0.27,0.02,0.12,0.8
+919,Resident Evil 3D: 2016,PS,1997,Action,Capcom,0.3,0.25,0.02,0.23,0.8
+920,Fallout Prime,PC,2014,Role-Playing,Bethesda Softworks,0.31,0.26,0.11,0.12,0.8
+921,Silent Hill Legacy,XOne,2015,Strategy,Konami Digital Entertainment,0.36,0.18,0.03,0.22,0.79
+922,SimCity Chronicles,PS,1995,Simulation,Electronic Arts,0.43,0.17,0.05,0.14,0.79
+923,Assassin's Creed IV: 2008,GB,1997,Action,Ubisoft,0.35,0.19,0.02,0.23,0.79
+924,Guitar Hero IV: Ultimate,GC,2005,Misc,Activision,0.41,0.25,0.04,0.09,0.79
+925,Tom Clancy's 2012,PS,1998,Shooter,Ubisoft,0.32,0.27,0.06,0.14,0.79
+926,Guitar Hero HD: Evolution,PSP,2006,Misc,Activision,0.39,0.25,0.03,0.12,0.79
+927,Guitar Hero Generations,PC,2008,Misc,Activision,0.38,0.22,0.02,0.17,0.79
+928,WWE SmackDown: 2006,PC,2003,Fighting,THQ,0.35,0.23,0.18,0.02,0.78
+929,Tekken 5: Origins,PS3,2010,Fighting,Namco Bandai Games,0.38,0.23,0.05,0.12,0.78
+930,Mega Man HD: Ultimate,PSP,2011,Platform,Capcom,0.39,0.21,0.05,0.13,0.78
+931,Silent Hill 3D: Retribution,GB,1998,Action,Konami Digital Entertainment,0.33,0.17,0.08,0.2,0.78
+932,Sonic the Hedgehog IV: Prime,N64,1996,Platform,Sega,0.33,0.25,0.06,0.14,0.78
+933,Bioshock 2014,GBA,2000,Shooter,Take-Two Interactive,0.29,0.25,0.04,0.2,0.78
+934,LEGO Ultimate,PS3,2007,Role-Playing,Eidos Interactive,0.33,0.26,0.14,0.05,0.78
+935,Star Wars 4: Arena,DS,2009,Action,LucasArts,0.36,0.16,0.07,0.18,0.77
+936,FIFA Legacy,GBA,2000,Sports,Electronic Arts,0.42,0.26,0.07,0.02,0.77
+937,Castlevania II: Evolution,PS3,2012,Platform,Konami Digital Entertainment,0.3,0.21,0.06,0.19,0.76
+938,Bioshock 4: Generations,PS3,2008,Adventure,Take-Two Interactive,0.34,0.24,0.05,0.13,0.76
+939,Battlefield II: 2006,PS,1995,Strategy,Electronic Arts,0.31,0.2,0.02,0.23,0.76
+940,FIFA 4: Revolution,GC,2004,Sports,Electronic Arts,0.29,0.21,0.02,0.24,0.76
+941,Pokemon II: Arena,3DS,2016,Role-Playing,Nintendo,0.36,0.25,0.08,0.07,0.76
+942,Fallout 2: 2008,GB,1998,Role-Playing,Ubisoft,0.36,0.17,0.11,0.11,0.75
+943,Bioshock II: 2012,PS,1995,Shooter,Take-Two Interactive,0.31,0.19,0.06,0.19,0.75
+944,God of War 3D: Evolution,PS4,2016,Action,Sony Computer Entertainment,0.32,0.21,0.04,0.18,0.75
+945,The Sims 1: Arena,N64,1999,Simulation,Electronic Arts,0.27,0.18,0.03,0.27,0.75
+946,God of War IV: All-Stars,GC,2005,Action,Sony Computer Entertainment,0.38,0.19,0.03,0.15,0.75
+947,Final Fantasy Evolution,GB,1999,Role-Playing,Square Enix,0.4,0.17,0.07,0.11,0.75
+948,Sonic the Hedgehog 7: All-Stars,PS3,2012,Fighting,Sega,0.28,0.25,0.15,0.07,0.75
+949,Pac-Man Legacy,PS,1999,Puzzle,Namco Bandai Games,0.38,0.18,0.06,0.13,0.75
+950,Fallout 2016,GB,1999,Role-Playing,Bethesda Softworks,0.33,0.16,0.12,0.14,0.75
+951,WWE SmackDown 3: Retribution,PSP,2007,Fighting,THQ,0.35,0.19,0.09,0.12,0.75
+952,God of War 2016,Wii,2008,Action,Sony Computer Entertainment,0.28,0.16,0.07,0.24,0.75
+953,The Sims 3D: Revolution,PSP,2008,Adventure,Electronic Arts,0.35,0.25,0.05,0.1,0.75
+954,Age of Empires Origins,PC,2007,Sports,Microsoft Game Studios,0.34,0.17,0.04,0.2,0.75
+955,Fallout 3D: Tournament,PSP,2012,Role-Playing,Bethesda Softworks,0.38,0.21,0.15,0.01,0.75
+956,WWE SmackDown HD: Revolution,XB,2001,Fighting,THQ,0.28,0.24,0.17,0.06,0.75
+957,Final Fantasy III: Unleashed,XB,2000,Role-Playing,Nintendo,0.36,0.2,0.04,0.14,0.74
+958,Silent Hill 3: Ultimate,GBA,2002,Action,Konami Digital Entertainment,0.32,0.19,0.03,0.2,0.74
+959,Guitar Hero Prime,X360,2008,Misc,Activision,0.36,0.16,0.07,0.15,0.74
+960,Sonic the Hedgehog 3D: All-Stars,PS,1998,Misc,Sega,0.29,0.2,0.05,0.2,0.74
+961,Assassin's Creed 2008,GC,2000,Action,Ubisoft,0.28,0.19,0.02,0.25,0.74
+962,Gran Turismo Ultimate,PC,2014,Racing,Sony Computer Entertainment,0.28,0.21,0.06,0.19,0.74
+963,Command & Conquer Ultimate,GC,2000,Strategy,Electronic Arts,0.4,0.22,0.07,0.05,0.74
+964,Pac-Man II: Vengeance,PSP,2010,Puzzle,Namco Bandai Games,0.31,0.16,0.05,0.22,0.74
+965,Madden NFL Evolution,GB,1999,Misc,Electronic Arts,0.32,0.2,0.07,0.15,0.74
+966,LEGO 1: 2010,GBA,2005,Misc,Warner Bros. Interactive Entertainment,0.27,0.18,0.02,0.27,0.74
+967,SimCity 5: Tournament,PC,2008,Simulation,Electronic Arts,0.26,0.17,0.03,0.28,0.74
+968,Just Dance Arena,PC,2011,Misc,Ubisoft,0.29,0.26,0.03,0.16,0.74
+969,Rayman Unleashed,XB,2004,Platform,Ubisoft,0.38,0.18,0.02,0.16,0.74
+970,Street Fighter HD: 2016,PSP,2007,Fighting,Capcom,0.35,0.22,0.06,0.11,0.74
+971,Command & Conquer HD: 2006,GBA,2003,Strategy,Electronic Arts,0.3,0.25,0.06,0.13,0.74
+972,Gran Turismo II: Prime,PS4,2016,Misc,Sony Computer Entertainment,0.37,0.17,0.01,0.18,0.73
+973,Resident Evil Evolution,PS2,2001,Action,Capcom,0.3,0.19,0.04,0.2,0.73
+974,Metal Gear Solid 4: Revolution,DS,2012,Action,Konami Digital Entertainment,0.36,0.16,0.04,0.17,0.73
+975,Pokemon IV: Retribution,N64,1995,Role-Playing,Nintendo,0.29,0.16,0.16,0.12,0.73
+976,Castlevania II: 2012,GBA,2003,Platform,Activision,0.36,0.22,0.06,0.08,0.72
+977,Halo Generations,GBA,2005,Shooter,Nintendo,0.29,0.24,0.02,0.17,0.72
+978,Fallout Chronicles,PS,1995,Role-Playing,Bethesda Softworks,0.35,0.18,0.07,0.12,0.72
+979,Guitar Hero Tournament,X360,2012,Puzzle,Activision,0.35,0.25,0.02,0.1,0.72
+980,LEGO 4: 2012,XB,2004,Adventure,Warner Bros. Interactive Entertainment,0.32,0.21,0.06,0.12,0.71
+981,Tetris IV: Revolution,GB,1998,Puzzle,Nintendo,0.38,0.24,0.02,0.07,0.71
+982,Metal Gear Solid 2006,PS3,2012,Action,Konami Digital Entertainment,0.36,0.23,0.04,0.08,0.71
+983,Metal Gear Solid Origins,DS,2011,Action,Konami Digital Entertainment,0.33,0.22,0.01,0.15,0.71
+984,Spyro the Dragon II: 2012,PS3,2009,Role-Playing,Sony Computer Entertainment,0.38,0.2,0.12,0.01,0.71
+985,Spyro the Dragon II: 2012,PS4,2014,Platform,Sony Computer Entertainment,0.32,0.2,0.01,0.18,0.71
+986,Civilization 2006,PSP,2007,Misc,Take-Two Interactive,0.37,0.16,0.06,0.12,0.71
+987,Halo 3D: All-Stars,PS,1996,Shooter,Microsoft Game Studios,0.38,0.24,0.02,0.06,0.7
+988,Madden NFL III: Prime,PC,2009,Sports,Electronic Arts,0.26,0.14,0.05,0.25,0.7
+989,Sonic the Hedgehog III: Tournament,PC,2015,Platform,Sega,0.33,0.23,0.05,0.09,0.7
+990,Assassin's Creed Origins,N64,1997,Action,Ubisoft,0.34,0.15,0.05,0.16,0.7
+991,Tony Hawk's Pro Skater 2010,GBA,2003,Sports,Activision,0.29,0.23,0.06,0.12,0.7
+992,Dragon Quest 2014,Wii,2010,Role-Playing,Square Enix,0.3,0.23,0.16,0.01,0.7
+993,Borderlands Generations,PSP,2007,Racing,Take-Two Interactive,0.29,0.23,0.01,0.17,0.7
+994,Tomb Raider: 2012,XOne,2013,Action,Nintendo,0.29,0.18,0.04,0.19,0.7
+995,Tom Clancy's IV: 2016,PS2,2003,Shooter,Take-Two Interactive,0.27,0.24,0.05,0.14,0.7
+996,FIFA 2: Vengeance,DS,2011,Sports,Electronic Arts,0.31,0.19,0.03,0.17,0.7
+997,Pac-Man Origins,PS,1997,Puzzle,Namco Bandai Games,0.33,0.21,0.02,0.14,0.7
+998,SimCity II: Ultimate,GBA,2005,Simulation,Microsoft Game Studios,0.26,0.16,0.06,0.21,0.69
+999,Far Cry IV: 2012,XOne,2016,Shooter,Ubisoft,0.37,0.22,0.02,0.08,0.69
+1000,Just Dance Tournament,N64,1998,Misc,Ubisoft,0.35,0.16,0.03,0.15,0.69
+1001,Metal Gear Solid III: 2006,PSP,2006,Action,Konami Digital Entertainment,0.28,0.2,0.01,0.2,0.69
+1002,Silent Hill: Generations,XB,2003,Shooter,Konami Digital Entertainment,0.29,0.18,0.05,0.17,0.69
+1003,Dragon Quest HD: Evolution,GB,1995,Role-Playing,Square Enix,0.26,0.21,0.11,0.11,0.69
+1004,Pokemon HD: 2010,PS,1995,Role-Playing,Nintendo,0.3,0.19,0.17,0.03,0.69
+1005,Final Fantasy III: 2016,GB,1997,Puzzle,Square Enix,0.31,0.2,0.01,0.16,0.68
+1006,Pac-Man II: Retribution,PC,2013,Puzzle,Namco Bandai Games,0.3,0.19,0.04,0.15,0.68
+1007,Pro Evolution Soccer III: Vengeance,PS,1995,Sports,Konami Digital Entertainment,0.25,0.21,0.02,0.2,0.68
+1008,SimCity: Retribution,N64,1995,Simulation,Electronic Arts,0.35,0.2,0.01,0.12,0.68
+1009,Metal Gear Solid II: All-Stars,GC,2000,Action,Konami Digital Entertainment,0.25,0.14,0.06,0.23,0.68
+1010,Gran Turismo 2012,3DS,2015,Racing,Sony Computer Entertainment,0.26,0.2,0.06,0.16,0.68
+1011,Civilization 2014,PS2,2004,Strategy,Take-Two Interactive,0.27,0.19,0.06,0.16,0.68
+1012,FIFA III: Unleashed,GB,1996,Sports,Electronic Arts,0.35,0.21,0.06,0.05,0.67
+1013,LEGO II: Arena,PS3,2010,Adventure,Warner Bros. Interactive Entertainment,0.33,0.23,0.05,0.06,0.67
+1014,Call of Duty HD: All-Stars,PS2,2001,Shooter,Activision,0.32,0.14,0.06,0.15,0.67
+1015,Tony Hawk's Pro Skater 2008,GB,1999,Sports,Activision,0.27,0.17,0.07,0.16,0.67
+1016,The Sims IV: Vengeance,PC,2004,Simulation,Electronic Arts,0.35,0.22,0.01,0.09,0.67
+1017,Star Wars 6: 2010,Wii,2011,Shooter,LucasArts,0.31,0.15,0.03,0.18,0.67
+1018,Monster Hunter: All-Stars,PC,2006,Role-Playing,Capcom,0.33,0.17,0.1,0.07,0.67
+1019,Grand Theft Auto II: 2016,GBA,2002,Action,Take-Two Interactive,0.34,0.13,0.04,0.15,0.66
+1020,Resident Evil HD: Vengeance,PC,2011,Action,Microsoft Game Studios,0.31,0.17,0.02,0.16,0.66
+1021,SimCity Arena,3DS,2014,Simulation,Electronic Arts,0.36,0.19,0.04,0.07,0.66
+1022,Just Dance 3D: Arena,PC,2000,Misc,Ubisoft,0.25,0.17,0.01,0.23,0.66
+1023,Guitar Hero 3D: Retribution,PSP,2012,Misc,Nintendo,0.27,0.23,0.03,0.13,0.66
+1024,Bioshock Retribution,XOne,2015,Shooter,Take-Two Interactive,0.27,0.2,0.02,0.17,0.66
+1025,Assassin's Creed IV: Chronicles,X360,2008,Action,Ubisoft,0.3,0.17,0.01,0.18,0.66
+1026,Castlevania 5: 2010,GBA,2000,Platform,Konami Digital Entertainment,0.3,0.15,0.02,0.19,0.66
+1027,Borderlands IV: Ultimate,3DS,2016,Shooter,Nintendo,0.31,0.15,0.03,0.17,0.66
+1028,Metal Gear Solid Chronicles,GB,1997,Action,Konami Digital Entertainment,0.27,0.17,0.05,0.16,0.65
+1029,Tony Hawk's Pro Skater All-Stars,GB,1996,Sports,Activision,0.29,0.17,0.01,0.18,0.65
+1030,Assassin's Creed 2016,WiiU,2015,Action,Ubisoft,0.32,0.14,0.02,0.17,0.65
+1031,Super Mario Prime,XOne,2015,Platform,Nintendo,0.25,0.19,0.02,0.19,0.65
+1032,Star Wars 2016,DS,2011,Action,LucasArts,0.25,0.19,0.04,0.17,0.65
+1033,Final Fantasy 8: Vengeance,GBA,2004,Role-Playing,Square Enix,0.32,0.17,0.15,0.01,0.65
+1034,Madden NFL 1: Evolution,PC,2009,Racing,Electronic Arts,0.25,0.2,0.05,0.15,0.65
+1035,Pokemon 3D: Prime,PS2,2002,Role-Playing,Nintendo,0.29,0.14,0.05,0.17,0.65
+1036,Tom Clancy's 6: 2010,PC,2006,Shooter,Ubisoft,0.24,0.14,0.06,0.21,0.65
+1037,Tekken: Arena,PS2,2003,Fighting,Namco Bandai Games,0.3,0.15,0.05,0.14,0.64
+1038,Spyro the Dragon IV: Arena,GC,2005,Platform,Sony Computer Entertainment,0.24,0.18,0.04,0.18,0.64
+1039,Madden NFL Evolution,X360,2010,Sports,Electronic Arts,0.31,0.17,0.04,0.12,0.64
+1040,Final Fantasy: Legacy,GC,2000,Adventure,Square Enix,0.24,0.18,0.03,0.19,0.64
+1041,SimCity III: Legacy,PC,2008,Platform,Electronic Arts,0.29,0.15,0.04,0.15,0.63
+1042,Age of Empires IV: Vengeance,PC,2002,Strategy,Microsoft Game Studios,0.32,0.21,0.01,0.09,0.63
+1043,Castlevania IV: Tournament,3DS,2014,Platform,Konami Digital Entertainment,0.26,0.15,0.03,0.19,0.63
+1044,Final Fantasy Ultimate,PS2,2002,Role-Playing,Square Enix,0.26,0.21,0.12,0.04,0.63
+1045,Bioshock Generations,PS3,2010,Platform,Take-Two Interactive,0.33,0.15,0.04,0.11,0.63
+1046,Pac-Man: 2016,PSP,2006,Puzzle,Namco Bandai Games,0.31,0.16,0.01,0.15,0.63
+1047,Call of Duty III: 2008,GB,1995,Shooter,Activision,0.31,0.16,0.06,0.1,0.63
+1048,Borderlands All-Stars,PSP,2012,Shooter,Take-Two Interactive,0.32,0.17,0.05,0.09,0.63
+1049,Resident Evil IV: 2012,PS,1996,Racing,Capcom,0.24,0.2,0.02,0.17,0.63
+1050,Metal Gear Solid 2008,PS2,2005,Sports,Konami Digital Entertainment,0.25,0.13,0.03,0.21,0.62
+1051,WWE SmackDown All-Stars,PC,2016,Fighting,THQ,0.34,0.18,0.07,0.03,0.62
+1052,Castlevania III: All-Stars,PC,2011,Platform,Square Enix,0.28,0.17,0.01,0.16,0.62
+1053,Star Wars 2: 2016,N64,1997,Sports,LucasArts,0.29,0.17,0.04,0.12,0.62
+1054,Far Cry Evolution,PS2,2003,Shooter,Ubisoft,0.29,0.14,0.06,0.13,0.62
+1055,Metal Gear Solid Arena,GB,1998,Action,Konami Digital Entertainment,0.33,0.2,0.03,0.06,0.62
+1056,Rayman 2012,PS4,2013,Platform,Ubisoft,0.24,0.22,0.03,0.13,0.62
+1057,Mortal Kombat HD: 2014,GB,1996,Fighting,Capcom,0.25,0.17,0.13,0.07,0.62
+1058,Civilization III: 2014,XB,2004,Action,Take-Two Interactive,0.26,0.14,0.06,0.16,0.62
+1059,Pokemon Chronicles,GB,1999,Role-Playing,Nintendo,0.27,0.13,0.13,0.08,0.61
+1060,Far Cry 3D: Chronicles,X360,2006,Role-Playing,Ubisoft,0.31,0.21,0.08,0.01,0.61
+1061,Tom Clancy's HD: 2012,PS,1997,Shooter,Ubisoft,0.23,0.19,0.06,0.13,0.61
+1062,Civilization Vengeance,3DS,2014,Strategy,Take-Two Interactive,0.26,0.13,0.03,0.19,0.61
+1063,Tony Hawk's Pro Skater 2014,Wii,2009,Sports,Activision,0.28,0.2,0.06,0.07,0.61
+1064,Resident Evil IV: 2012,DS,2009,Action,Capcom,0.29,0.13,0.04,0.15,0.61
+1065,Age of Empires Evolution,PC,2010,Shooter,Microsoft Game Studios,0.22,0.2,0.05,0.14,0.61
+1066,LEGO III: Evolution,X360,2010,Adventure,Warner Bros. Interactive Entertainment,0.24,0.18,0.06,0.12,0.6
+1067,Super Mario III: Generations,Wii,2010,Platform,Nintendo,0.31,0.21,0.01,0.07,0.6
+1068,Star Wars Revolution,DS,2010,Action,LucasArts,0.26,0.2,0.01,0.13,0.6
+1069,Pokemon 2006,PS2,2002,Misc,THQ,0.29,0.14,0.05,0.12,0.6
+1070,LEGO 2008,GB,1995,Adventure,Warner Bros. Interactive Entertainment,0.3,0.15,0.05,0.1,0.6
+1071,Civilization 5: Generations,XB,2002,Strategy,Take-Two Interactive,0.26,0.21,0.04,0.09,0.6
+1072,Star Wars III: Tournament,PS,1996,Action,LucasArts,0.3,0.2,0.01,0.09,0.6
+1073,Rayman HD: 2014,XB,2004,Puzzle,Ubisoft,0.26,0.18,0.03,0.13,0.6
+1074,Pac-Man II: Retribution,XB,2000,Fighting,Namco Bandai Games,0.22,0.16,0.11,0.11,0.6
+1075,Tetris Revolution,PS,1995,Puzzle,Nintendo,0.22,0.2,0.03,0.15,0.6
+1076,Tomb Raider II: Legacy,PSP,2011,Action,Square Enix,0.33,0.16,0.05,0.06,0.6
+1077,Borderlands: Ultimate,PS2,2001,Shooter,Sony Computer Entertainment,0.26,0.17,0.05,0.12,0.6
+1078,Pac-Man 2012,N64,1999,Puzzle,Namco Bandai Games,0.27,0.14,0.01,0.17,0.59
+1079,Crash Bandicoot 2016,N64,1998,Platform,Sony Computer Entertainment,0.24,0.21,0.03,0.11,0.59
+1080,God of War III: 2014,GC,2002,Action,Ubisoft,0.3,0.18,0.05,0.06,0.59
+1081,Mega Man Evolution,PC,2001,Platform,Capcom,0.28,0.15,0.02,0.14,0.59
+1082,Mega Man III: 2008,N64,1997,Platform,Capcom,0.26,0.15,0.02,0.16,0.59
+1083,LEGO All-Stars,DS,2009,Adventure,Warner Bros. Interactive Entertainment,0.21,0.13,0.02,0.23,0.59
+1084,Street Fighter 3D: 2016,X360,2010,Fighting,Capcom,0.24,0.19,0.04,0.11,0.58
+1085,Command & Conquer Tournament,GC,2005,Strategy,Electronic Arts,0.31,0.13,0.05,0.09,0.58
+1086,Tom Clancy's HD: All-Stars,GB,1999,Shooter,Ubisoft,0.21,0.15,0.06,0.16,0.58
+1087,Command & Conquer Arena,PSP,2008,Strategy,Electronic Arts,0.26,0.14,0.04,0.14,0.58
+1088,Call of Duty II: Evolution,DS,2010,Shooter,Activision,0.26,0.17,0.05,0.1,0.58
+1089,Final Fantasy: 2016,PS4,2014,Role-Playing,Square Enix,0.28,0.18,0.09,0.03,0.58
+1090,Pokemon 1: Prime,PSP,2008,Role-Playing,Nintendo,0.29,0.16,0.12,0.01,0.58
+1091,Crash Bandicoot HD: Prime,PC,2013,Platform,Sony Computer Entertainment,0.25,0.15,0.04,0.13,0.57
+1092,Metal Gear Solid III: Generations,N64,1999,Action,Konami Digital Entertainment,0.27,0.19,0.01,0.1,0.57
+1093,Fallout 8: Revolution,GBA,2005,Role-Playing,Tecmo Koei,0.23,0.12,0.04,0.18,0.57
+1094,Pac-Man III: 2008,Wii,2010,Puzzle,Namco Bandai Games,0.31,0.13,0.04,0.09,0.57
+1095,Assassin's Creed Vengeance,PS,1996,Action,Ubisoft,0.24,0.18,0.03,0.11,0.56
+1096,Mega Man IV: Ultimate,PC,2016,Platform,Capcom,0.24,0.18,0.05,0.09,0.56
+1097,Resident Evil III: Chronicles,3DS,2016,Action,Capcom,0.22,0.17,0.03,0.14,0.56
+1098,Sonic the Hedgehog 2014,WiiU,2016,Platform,Sega,0.24,0.13,0.05,0.14,0.56
+1099,Far Cry 8: 2006,PS4,2016,Shooter,Activision,0.26,0.19,0.03,0.08,0.56
+1100,The Elder Scrolls III: Ultimate,XB,2005,Role-Playing,Bethesda Softworks,0.29,0.16,0.07,0.04,0.56
+1101,Mortal Kombat Ultimate,N64,1997,Fighting,Warner Bros. Interactive Entertainment,0.27,0.12,0.1,0.07,0.56
+1102,NBA 2K III: Vengeance,GBA,2004,Sports,Take-Two Interactive,0.3,0.18,0.01,0.06,0.55
+1103,Age of Empires 3D: Evolution,PS2,2003,Strategy,Microsoft Game Studios,0.23,0.11,0.05,0.16,0.55
+1104,Far Cry Retribution,PS3,2010,Racing,Ubisoft,0.28,0.14,0.05,0.08,0.55
+1105,Pac-Man IV: 2016,N64,1997,Puzzle,Namco Bandai Games,0.22,0.12,0.03,0.18,0.55
+1106,God of War HD: Tournament,X360,2010,Sports,Sony Computer Entertainment,0.2,0.19,0.05,0.11,0.55
+1107,Far Cry 1: Prime,3DS,2013,Shooter,Ubisoft,0.23,0.18,0.05,0.08,0.54
+1108,Madden NFL III: Tournament,Wii,2011,Sports,Electronic Arts,0.25,0.19,0.03,0.07,0.54
+1109,Tekken IV: Ultimate,GC,2002,Fighting,Namco Bandai Games,0.28,0.12,0.09,0.05,0.54
+1110,Mega Man III: 2008,PS3,2010,Platform,Capcom,0.25,0.12,0.02,0.15,0.54
+1111,Tetris HD: Vengeance,Wii,2009,Puzzle,Nintendo,0.26,0.17,0.01,0.1,0.54
+1112,Civilization II: Legacy,PC,2002,Shooter,Take-Two Interactive,0.21,0.12,0.01,0.2,0.54
+1113,Age of Empires HD: Unleashed,PS,1998,Strategy,Microsoft Game Studios,0.24,0.17,0.03,0.1,0.54
+1114,Spyro the Dragon HD: Tournament,GB,1998,Platform,Sony Computer Entertainment,0.23,0.16,0.04,0.11,0.54
+1115,Rayman 2006,GC,2004,Platform,Ubisoft,0.19,0.12,0.04,0.19,0.54
+1116,Grand Theft Auto Revolution,XB,2001,Action,Take-Two Interactive,0.26,0.13,0.03,0.12,0.54
+1117,Civilization HD: Tournament,GBA,2003,Strategy,Ubisoft,0.25,0.16,0.02,0.1,0.53
+1118,Age of Empires 3D: Vengeance,PS2,2005,Strategy,Microsoft Game Studios,0.21,0.15,0.05,0.12,0.53
+1119,Assassin's Creed 2010,PC,2008,Action,Ubisoft,0.24,0.18,0.03,0.08,0.53
+1120,Spyro the Dragon 5: Tournament,PC,2006,Platform,Sony Computer Entertainment,0.2,0.15,0.01,0.17,0.53
+1121,Rayman: Evolution,3DS,2014,Role-Playing,Microsoft Game Studios,0.21,0.16,0.03,0.13,0.53
+1122,LEGO Chronicles,DS,2012,Adventure,Warner Bros. Interactive Entertainment,0.21,0.16,0.01,0.15,0.53
+1123,Monster Hunter Tournament,GC,2001,Role-Playing,Capcom,0.19,0.12,0.12,0.1,0.53
+1124,WWE SmackDown 2006,GB,1999,Fighting,THQ,0.24,0.17,0.04,0.08,0.53
+1125,Pac-Man Ultimate,PS2,2003,Puzzle,Microsoft Game Studios,0.29,0.14,0.02,0.08,0.53
+1126,Guitar Hero HD: Chronicles,PS2,2000,Simulation,Activision,0.2,0.18,0.05,0.1,0.53
+1127,Just Dance Chronicles,GC,2002,Misc,Ubisoft,0.19,0.12,0.05,0.16,0.52
+1128,Resident Evil Revolution,PS3,2012,Action,Capcom,0.21,0.17,0.05,0.09,0.52
+1129,Assassin's Creed Generations,PS,1996,Action,Ubisoft,0.24,0.13,0.05,0.1,0.52
+1130,Guitar Hero III: Revolution,PSP,2007,Misc,Activision,0.19,0.15,0.01,0.17,0.52
+1131,Age of Empires HD: Chronicles,GBA,2005,Strategy,Microsoft Game Studios,0.26,0.13,0.02,0.11,0.52
+1132,Tetris Evolution,PS2,2002,Shooter,Nintendo,0.21,0.15,0.05,0.11,0.52
+1133,Fallout 3D: 2012,Wii,2008,Role-Playing,Bethesda Softworks,0.22,0.18,0.08,0.04,0.52
+1134,Far Cry HD: 2008,XB,2003,Role-Playing,Microsoft Game Studios,0.2,0.11,0.03,0.18,0.52
+1135,Pac-Man HD: Revolution,PC,2004,Puzzle,Namco Bandai Games,0.18,0.15,0.05,0.14,0.52
+1136,Tekken 3: Tournament,PS4,2015,Fighting,Namco Bandai Games,0.21,0.11,0.09,0.11,0.52
+1137,Resident Evil All-Stars,PC,2015,Action,Capcom,0.27,0.16,0.01,0.07,0.51
+1138,Battlefield Revolution,Wii,2007,Shooter,Electronic Arts,0.25,0.16,0.04,0.06,0.51
+1139,Far Cry Prime,PS2,2004,Shooter,Ubisoft,0.24,0.15,0.04,0.08,0.51
+1140,Resident Evil 4: Prime,XB,2005,Action,Capcom,0.28,0.18,0.03,0.02,0.51
+1141,Grand Theft Auto Chronicles,WiiU,2013,Action,Take-Two Interactive,0.2,0.12,0.01,0.18,0.51
+1142,Need for Speed 2010,PS2,2001,Racing,Electronic Arts,0.24,0.11,0.01,0.15,0.51
+1143,Battlefield III: Revolution,N64,1997,Racing,Electronic Arts,0.26,0.13,0.03,0.09,0.51
+1144,Gran Turismo Legacy,PS2,2002,Racing,Sony Computer Entertainment,0.24,0.14,0.04,0.09,0.51
+1145,Mega Man III: Generations,3DS,2013,Action,Capcom,0.22,0.17,0.01,0.11,0.51
+1146,Pokemon 3D: Prime,PS2,2001,Role-Playing,Nintendo,0.22,0.17,0.1,0.02,0.51
+1147,Just Dance Origins,PC,2010,Misc,Ubisoft,0.28,0.11,0.04,0.08,0.51
+1148,Command & Conquer IV: Ultimate,GB,1997,Strategy,Electronic Arts,0.21,0.14,0.01,0.14,0.5
+1149,Pokemon HD: Ultimate,XB,2003,Role-Playing,Nintendo,0.18,0.16,0.11,0.05,0.5
+1150,Rayman 3D: 2008,Wii,2010,Platform,Ubisoft,0.27,0.15,0.05,0.03,0.5
+1151,Rayman Generations,N64,1995,Platform,Ubisoft,0.24,0.17,0.01,0.08,0.5
+1152,Command & Conquer III: All-Stars,GB,1996,Strategy,Sony Computer Entertainment,0.2,0.13,0.02,0.15,0.5
+1153,Civilization Origins,DS,2010,Strategy,Take-Two Interactive,0.21,0.13,0.03,0.13,0.5
+1154,Street Fighter III: Arena,XB,2002,Fighting,Capcom,0.23,0.16,0.04,0.07,0.5
+1155,FIFA 1: Unleashed,PSP,2008,Sports,Electronic Arts,0.27,0.14,0.02,0.07,0.5
+1156,Madden NFL 2: Prime,GC,2000,Sports,Electronic Arts,0.26,0.14,0.03,0.06,0.49
+1157,Pac-Man Tournament,PS2,2003,Puzzle,Warner Bros. Interactive Entertainment,0.18,0.15,0.03,0.13,0.49
+1158,Command & Conquer 3D: 2012,PC,2008,Strategy,Electronic Arts,0.2,0.16,0.04,0.09,0.49
+1159,Metal Gear Solid 2006,N64,1997,Action,Microsoft Game Studios,0.21,0.13,0.04,0.11,0.49
+1160,Star Wars 2008,Wii,2008,Action,LucasArts,0.23,0.13,0.01,0.12,0.49
+1161,Pokemon Retribution,N64,1998,Role-Playing,Nintendo,0.22,0.14,0.09,0.04,0.49
+1162,Command & Conquer III: 2008,Wii,2008,Strategy,Electronic Arts,0.21,0.15,0.04,0.09,0.49
+1163,Metal Gear Solid IV: 2010,X360,2011,Action,Konami Digital Entertainment,0.24,0.1,0.04,0.1,0.48
+1164,Castlevania Revolution,X360,2008,Platform,Konami Digital Entertainment,0.25,0.1,0.02,0.11,0.48
+1165,Tekken Chronicles,DS,2006,Fighting,Namco Bandai Games,0.26,0.1,0.06,0.06,0.48
+1166,Battlefield Legacy,GBA,2003,Shooter,Capcom,0.2,0.14,0.04,0.1,0.48
+1167,Mortal Kombat 6: Ultimate,PS,1995,Fighting,Warner Bros. Interactive Entertainment,0.25,0.12,0.06,0.05,0.48
+1168,Star Wars III: Revolution,DS,2008,Action,LucasArts,0.18,0.13,0.01,0.16,0.48
+1169,Mega Man Generations,GBA,2004,Platform,Capcom,0.19,0.1,0.01,0.18,0.48
+1170,Rayman HD: 2006,PS,1999,Platform,Ubisoft,0.19,0.16,0.03,0.1,0.48
+1171,Pro Evolution Soccer II: 2008,XB,2005,Sports,Konami Digital Entertainment,0.24,0.1,0.01,0.13,0.48
+1172,Tom Clancy's 2016,Wii,2011,Shooter,Ubisoft,0.25,0.13,0.03,0.07,0.48
+1173,Far Cry 6: All-Stars,PS,1999,Shooter,Ubisoft,0.26,0.14,0.04,0.04,0.48
+1174,Need for Speed III: Legacy,GB,1998,Racing,Electronic Arts,0.24,0.17,0.03,0.04,0.48
+1175,Crash Bandicoot II: Vengeance,PSP,2006,Platform,Sony Computer Entertainment,0.2,0.1,0.01,0.17,0.48
+1176,Tetris All-Stars,GB,1995,Puzzle,Nintendo,0.17,0.13,0.03,0.15,0.48
+1177,Spyro the Dragon 3D: Ultimate,Wii,2008,Platform,Sony Computer Entertainment,0.23,0.12,0.02,0.11,0.48
+1178,Bioshock Ultimate,PC,2004,Shooter,Take-Two Interactive,0.23,0.13,0.02,0.1,0.48
+1179,Bioshock Arena,XB,2005,Shooter,Take-Two Interactive,0.19,0.14,0.04,0.1,0.47
+1180,Street Fighter II: 2006,GB,1998,Fighting,Capcom,0.22,0.11,0.11,0.03,0.47
+1181,Monster Hunter: 2014,PS3,2011,Role-Playing,Capcom,0.2,0.15,0.03,0.09,0.47
+1182,Tom Clancy's 3D: 2010,GC,2003,Shooter,Ubisoft,0.22,0.13,0.03,0.09,0.47
+1183,Resident Evil 8: Prime,GB,1995,Action,Capcom,0.21,0.11,0.04,0.11,0.47
+1184,Age of Empires Chronicles,GC,2004,Strategy,Microsoft Game Studios,0.23,0.15,0.03,0.06,0.47
+1185,Metal Gear Solid Evolution,GC,2003,Action,Konami Digital Entertainment,0.25,0.1,0.01,0.11,0.47
+1186,Pac-Man: 2016,PS3,2006,Puzzle,Namco Bandai Games,0.18,0.11,0.03,0.15,0.47
+1187,Grand Theft Auto HD: 2014,PS,1995,Action,Take-Two Interactive,0.18,0.11,0.03,0.15,0.47
+1188,Fallout: Generations,PS,1996,Role-Playing,Bethesda Softworks,0.23,0.13,0.1,0.01,0.47
+1189,Civilization Vengeance,GB,1998,Strategy,Take-Two Interactive,0.23,0.16,0.03,0.05,0.47
+1190,Assassin's Creed II: 2006,PS4,2016,Action,Ubisoft,0.25,0.16,0.01,0.05,0.47
+1191,Final Fantasy IV: Arena,PS,1996,Role-Playing,Square Enix,0.18,0.15,0.03,0.1,0.46
+1192,Tekken 2: Retribution,WiiU,2015,Fighting,Namco Bandai Games,0.17,0.11,0.03,0.15,0.46
+1193,The Sims 2008,3DS,2015,Simulation,Electronic Arts,0.21,0.12,0.03,0.1,0.46
+1194,Borderlands HD: Revolution,X360,2006,Shooter,Take-Two Interactive,0.22,0.12,0.02,0.1,0.46
+1195,Tom Clancy's 3D: Arena,GB,1996,Shooter,Ubisoft,0.23,0.14,0.04,0.05,0.46
+1196,Assassin's Creed Unleashed,Wii,2006,Action,Ubisoft,0.17,0.13,0.01,0.15,0.46
+1197,Halo Retribution,XOne,2016,Shooter,Electronic Arts,0.24,0.11,0.03,0.08,0.46
+1198,God of War HD: 2010,GB,1996,Action,Sony Computer Entertainment,0.2,0.16,0.02,0.08,0.46
+1199,Madden NFL 1: Unleashed,PC,2001,Sports,Electronic Arts,0.17,0.13,0.01,0.15,0.46
+1200,Monster Hunter 2012,WiiU,2013,Role-Playing,Capcom,0.2,0.14,0.06,0.06,0.46
+1201,FIFA II: Generations,Wii,2009,Sports,Electronic Arts,0.16,0.1,0.02,0.17,0.45
+1202,Pokemon HD: Evolution,WiiU,2013,Role-Playing,Nintendo,0.24,0.12,0.06,0.03,0.45
+1203,Guitar Hero: 2016,GBA,2004,Misc,Activision,0.23,0.11,0.03,0.08,0.45
+1204,Pokemon: Tournament,GC,2003,Role-Playing,Nintendo,0.17,0.15,0.08,0.05,0.45
+1205,Tetris 3D: Arena,XB,2001,Puzzle,Nintendo,0.2,0.14,0.01,0.1,0.45
+1206,Battlefield III: Legacy,N64,1997,Shooter,Electronic Arts,0.22,0.13,0.04,0.06,0.45
+1207,Pokemon Generations,PS2,2002,Role-Playing,Nintendo,0.25,0.09,0.05,0.06,0.45
+1208,Civilization Legacy,PC,2014,Strategy,Take-Two Interactive,0.2,0.11,0.01,0.13,0.45
+1209,Command & Conquer III: 2008,PC,2003,Racing,Electronic Arts,0.17,0.11,0.01,0.16,0.45
+1210,Super Mario II: Revolution,PC,2006,Platform,Nintendo,0.24,0.1,0.04,0.07,0.45
+1211,Pro Evolution Soccer II: Tournament,XOne,2015,Sports,Konami Digital Entertainment,0.21,0.1,0.04,0.1,0.45
+1212,FIFA: 2010,PSP,2012,Sports,Electronic Arts,0.17,0.15,0.01,0.12,0.45
+1213,Guitar Hero 2010,GC,2001,Misc,Activision,0.17,0.09,0.04,0.14,0.44
+1214,Tekken All-Stars,PC,2002,Fighting,Namco Bandai Games,0.2,0.14,0.06,0.04,0.44
+1215,Halo 2016,WiiU,2016,Shooter,Microsoft Game Studios,0.17,0.12,0.01,0.14,0.44
+1216,WWE SmackDown 3: Arena,XOne,2014,Fighting,THQ,0.19,0.12,0.1,0.03,0.44
+1217,Street Fighter: Tournament,PS2,2005,Fighting,Capcom,0.16,0.13,0.06,0.09,0.44
+1218,Tekken Generations,3DS,2013,Fighting,Namco Bandai Games,0.21,0.15,0.04,0.04,0.44
+1219,Monster Hunter III: Generations,PS3,2012,Role-Playing,Capcom,0.19,0.15,0.09,0.01,0.44
+1220,Tomb Raider II: Legacy,PSP,2009,Action,Square Enix,0.24,0.15,0.04,0.01,0.44
+1221,Call of Duty Ultimate,X360,2010,Shooter,Activision,0.22,0.1,0.02,0.1,0.44
+1222,Crash Bandicoot III: Unleashed,3DS,2013,Platform,Sony Computer Entertainment,0.19,0.1,0.02,0.13,0.44
+1223,Final Fantasy III: Tournament,PC,2000,Role-Playing,Square Enix,0.18,0.14,0.07,0.05,0.44
+1224,Guitar Hero II: 2006,PS,1998,Misc,Activision,0.22,0.14,0.02,0.06,0.44
+1225,Madden NFL II: Chronicles,N64,1996,Puzzle,Electronic Arts,0.2,0.09,0.03,0.12,0.44
+1226,Crash Bandicoot Vengeance,X360,2009,Platform,Sony Computer Entertainment,0.16,0.09,0.04,0.15,0.44
+1227,Need for Speed IV: Arena,Wii,2012,Strategy,Electronic Arts,0.17,0.09,0.02,0.15,0.43
+1228,Guitar Hero Tournament,X360,2007,Misc,Activision,0.18,0.11,0.01,0.13,0.43
+1229,Final Fantasy 3: 2016,PS,1998,Role-Playing,Square Enix,0.22,0.11,0.09,0.01,0.43
+1230,Fallout Ultimate,GB,1999,Role-Playing,Bethesda Softworks,0.21,0.14,0.05,0.03,0.43
+1231,Just Dance HD: Retribution,PS2,2001,Misc,Ubisoft,0.18,0.13,0.02,0.1,0.43
+1232,Super Mario III: 2012,GB,1997,Platform,Nintendo,0.17,0.14,0.03,0.09,0.43
+1233,Pro Evolution Soccer HD: 2008,PS2,2001,Sports,Konami Digital Entertainment,0.2,0.14,0.03,0.06,0.43
+1234,WWE SmackDown Generations,3DS,2013,Platform,THQ,0.22,0.11,0.01,0.08,0.42
+1235,Crash Bandicoot 2016,GBA,2001,Platform,Sony Computer Entertainment,0.18,0.12,0.02,0.1,0.42
+1236,Castlevania HD: Arena,PS4,2013,Platform,Konami Digital Entertainment,0.21,0.12,0.01,0.08,0.42
+1237,The Elder Scrolls 3D: Origins,PS,1999,Role-Playing,Bethesda Softworks,0.17,0.1,0.08,0.07,0.42
+1238,NBA 2K 7: Evolution,XB,2004,Sports,Take-Two Interactive,0.21,0.14,0.01,0.06,0.42
+1239,Tomb Raider HD: Retribution,PC,2004,Action,Square Enix,0.17,0.11,0.01,0.13,0.42
+1240,Street Fighter III: 2010,X360,2010,Misc,Capcom,0.17,0.1,0.04,0.11,0.42
+1241,Mortal Kombat: 2010,PC,2002,Fighting,Warner Bros. Interactive Entertainment,0.15,0.08,0.09,0.1,0.42
+1242,The Elder Scrolls II: Unleashed,3DS,2014,Role-Playing,Bethesda Softworks,0.18,0.1,0.08,0.06,0.42
+1243,Pokemon II: 2016,PS2,2000,Shooter,Sony Computer Entertainment,0.18,0.14,0.04,0.06,0.42
+1244,Just Dance: Prime,PS3,2009,Misc,Ubisoft,0.16,0.08,0.01,0.16,0.41
+1245,Monster Hunter 2006,WiiU,2016,Role-Playing,Sega,0.21,0.13,0.06,0.01,0.41
+1246,God of War 2010,PS2,2004,Action,Sony Computer Entertainment,0.15,0.1,0.02,0.14,0.41
+1247,Pokemon 2008,WiiU,2016,Platform,Nintendo,0.16,0.1,0.02,0.13,0.41
+1248,Pro Evolution Soccer Chronicles,PC,2005,Platform,Konami Digital Entertainment,0.2,0.12,0.04,0.05,0.41
+1249,Rayman II: Evolution,N64,1998,Platform,Ubisoft,0.21,0.12,0.01,0.07,0.41
+1250,FIFA II: 2006,GB,1997,Strategy,Electronic Arts,0.2,0.09,0.03,0.09,0.41
+1251,Resident Evil II: 2010,PS,1998,Action,Capcom,0.19,0.1,0.01,0.11,0.41
+1252,WWE SmackDown Arena,XB,2004,Fighting,LucasArts,0.17,0.13,0.08,0.03,0.41
+1253,WWE SmackDown III: 2014,Wii,2007,Fighting,THQ,0.19,0.09,0.04,0.09,0.41
+1254,Castlevania III: Legacy,XB,2005,Platform,Konami Digital Entertainment,0.15,0.12,0.01,0.13,0.41
+1255,Tetris: Vengeance,PS,1997,Puzzle,Nintendo,0.2,0.11,0.03,0.07,0.41
+1256,Pokemon III: Tournament,PS2,2000,Role-Playing,Nintendo,0.21,0.1,0.07,0.03,0.41
+1257,Need for Speed III: 2008,N64,1996,Racing,Electronic Arts,0.21,0.1,0.03,0.07,0.41
+1258,Super Mario 7: Ultimate,PC,2009,Platform,Nintendo,0.22,0.13,0.01,0.04,0.4
+1259,Battlefield IV: 2012,N64,1999,Shooter,Electronic Arts,0.16,0.12,0.02,0.1,0.4
+1260,Pro Evolution Soccer Chronicles,N64,1998,Sports,Konami Digital Entertainment,0.2,0.13,0.01,0.06,0.4
+1261,Final Fantasy 2016,X360,2008,Role-Playing,Square Enix,0.16,0.08,0.05,0.11,0.4
+1262,The Elder Scrolls Origins,DS,2009,Adventure,Bethesda Softworks,0.16,0.11,0.01,0.12,0.4
+1263,Mega Man Arena,GB,1999,Platform,Capcom,0.17,0.13,0.01,0.09,0.4
+1264,Dragon Quest Unleashed,N64,1999,Role-Playing,Square Enix,0.21,0.1,0.06,0.03,0.4
+1265,FIFA Legacy,PC,2005,Sports,Electronic Arts,0.19,0.12,0.01,0.08,0.4
+1266,Grand Theft Auto 2012,PC,2015,Action,Take-Two Interactive,0.14,0.12,0.03,0.1,0.39
+1267,Call of Duty IV: Revolution,N64,1997,Shooter,Activision,0.19,0.11,0.01,0.08,0.39
+1268,WWE SmackDown: Chronicles,WiiU,2013,Fighting,THQ,0.14,0.13,0.06,0.06,0.39
+1269,Final Fantasy Ultimate,XOne,2014,Role-Playing,Square Enix,0.18,0.11,0.09,0.01,0.39
+1270,Madden NFL 8: Retribution,DS,2012,Sports,Electronic Arts,0.15,0.09,0.03,0.12,0.39
+1271,Battlefield 5: Vengeance,PSP,2008,Shooter,Electronic Arts,0.14,0.13,0.02,0.1,0.39
+1272,Just Dance Arena,3DS,2013,Misc,Ubisoft,0.19,0.13,0.03,0.04,0.39
+1273,God of War HD: Arena,XOne,2014,Action,Sony Computer Entertainment,0.19,0.12,0.02,0.06,0.39
+1274,Madden NFL 3D: Tournament,PS,1999,Sports,Electronic Arts,0.21,0.11,0.0,0.07,0.39
+1275,Civilization III: Revolution,PS3,2008,Strategy,Take-Two Interactive,0.19,0.08,0.01,0.11,0.39
+1276,Super Mario III: Chronicles,DS,2012,Platform,THQ,0.19,0.12,0.02,0.06,0.39
+1277,SimCity Origins,PC,2003,Simulation,Electronic Arts,0.14,0.1,0.02,0.13,0.39
+1278,Mega Man IV: 2006,PS3,2010,Platform,Capcom,0.18,0.12,0.01,0.07,0.38
+1279,Sonic the Hedgehog 2016,DS,2012,Platform,Sega,0.19,0.11,0.01,0.07,0.38
+1280,Guitar Hero 3D: 2012,N64,1996,Misc,Activision,0.18,0.1,0.04,0.06,0.38
+1281,Street Fighter IV: 2014,DS,2006,Fighting,Capcom,0.15,0.11,0.05,0.07,0.38
+1282,God of War II: All-Stars,GB,1998,Action,Sony Computer Entertainment,0.2,0.11,0.01,0.06,0.38
+1283,Sonic the Hedgehog Origins,N64,1999,Platform,Sega,0.18,0.09,0.01,0.1,0.38
+1284,Resident Evil Vengeance,GB,1995,Action,Capcom,0.14,0.09,0.02,0.13,0.38
+1285,The Sims 3: Origins,PC,2011,Fighting,Electronic Arts,0.16,0.1,0.04,0.08,0.38
+1286,Final Fantasy II: Revolution,N64,1995,Role-Playing,Square Enix,0.16,0.12,0.09,0.01,0.38
+1287,Madden NFL HD: Tournament,PC,2016,Sports,Sega,0.2,0.09,0.01,0.07,0.37
+1288,Call of Duty 1: Tournament,PSP,2010,Shooter,Activision,0.17,0.11,0.02,0.07,0.37
+1289,Rayman Evolution,XB,2004,Platform,Ubisoft,0.14,0.08,0.01,0.14,0.37
+1290,The Elder Scrolls HD: Retribution,GC,2000,Role-Playing,Bethesda Softworks,0.17,0.08,0.09,0.03,0.37
+1291,Tomb Raider 3D: Vengeance,PS3,2008,Action,Square Enix,0.16,0.1,0.01,0.1,0.37
+1292,Resident Evil IV: All-Stars,XB,2004,Action,Capcom,0.15,0.09,0.02,0.11,0.37
+1293,Madden NFL 2: Ultimate,PS4,2016,Sports,Electronic Arts,0.17,0.12,0.01,0.07,0.37
+1294,Dragon Quest HD: Prime,PS,1999,Role-Playing,Square Enix,0.13,0.11,0.08,0.05,0.37
+1295,Rayman IV: 2012,N64,1999,Platform,Ubisoft,0.16,0.09,0.01,0.11,0.37
+1296,NBA 2K II: 2012,GB,1995,Sports,Take-Two Interactive,0.2,0.11,0.03,0.03,0.37
+1297,Pro Evolution Soccer 2: Evolution,PC,2006,Sports,Konami Digital Entertainment,0.19,0.09,0.01,0.08,0.37
+1298,Spyro the Dragon II: 2006,PS4,2014,Platform,Sony Computer Entertainment,0.18,0.08,0.02,0.09,0.37
+1299,Call of Duty III: Arena,PC,2013,Shooter,Atari,0.17,0.11,0.03,0.05,0.36
+1300,Spyro the Dragon Revolution,GBA,2005,Platform,Sony Computer Entertainment,0.19,0.09,0.02,0.06,0.36
+1301,Mortal Kombat: Retribution,PS2,2003,Fighting,Warner Bros. Interactive Entertainment,0.15,0.09,0.07,0.05,0.36
+1302,Call of Duty IV: All-Stars,GBA,2000,Shooter,Activision,0.19,0.11,0.03,0.03,0.36
+1303,WWE SmackDown IV: 2010,PS,1998,Shooter,THQ,0.15,0.1,0.02,0.09,0.36
+1304,LEGO 2006,3DS,2014,Strategy,Disney Interactive Studios,0.18,0.1,0.01,0.07,0.36
+1305,Metal Gear Solid HD: Tournament,PSP,2006,Action,Sega,0.13,0.09,0.03,0.11,0.36
+1306,Assassin's Creed 7: Arena,DS,2009,Action,Ubisoft,0.17,0.09,0.01,0.09,0.36
+1307,Tony Hawk's Pro Skater Chronicles,PS,1996,Sports,Activision,0.16,0.08,0.03,0.09,0.36
+1308,NBA 2K 2006,PS,1997,Sports,Take-Two Interactive,0.17,0.09,0.0,0.1,0.36
+1309,Spyro the Dragon II: Arena,PC,2015,Platform,Sony Computer Entertainment,0.18,0.1,0.02,0.06,0.36
+1310,Spyro the Dragon IV: Origins,PC,2004,Platform,Sony Computer Entertainment,0.15,0.09,0.01,0.11,0.36
+1311,Pac-Man 2012,DS,2007,Puzzle,Namco Bandai Games,0.18,0.11,0.04,0.03,0.36
+1312,Silent Hill Arena,PS,1995,Strategy,Konami Digital Entertainment,0.18,0.1,0.02,0.06,0.36
+1313,Fallout Ultimate,PC,2010,Role-Playing,Bethesda Softworks,0.19,0.07,0.09,0.01,0.36
+1314,Street Fighter Unleashed,GBA,2005,Fighting,Capcom,0.16,0.1,0.04,0.06,0.36
+1315,Tony Hawk's Pro Skater II: Legacy,XB,2002,Sports,Activision,0.14,0.08,0.01,0.13,0.36
+1316,Mortal Kombat 2014,PS,1998,Fighting,Warner Bros. Interactive Entertainment,0.17,0.11,0.07,0.01,0.36
+1317,Madden NFL II: 2010,PS4,2013,Shooter,Electronic Arts,0.19,0.12,0.03,0.02,0.36
+1318,Civilization 2006,XB,2003,Strategy,Take-Two Interactive,0.15,0.09,0.01,0.1,0.35
+1319,FIFA II: 2016,PC,2008,Sports,Warner Bros. Interactive Entertainment,0.14,0.08,0.01,0.12,0.35
+1320,Super Mario HD: All-Stars,XB,2004,Simulation,Nintendo,0.18,0.09,0.01,0.07,0.35
+1321,Age of Empires HD: 2012,GB,1997,Strategy,Microsoft Game Studios,0.15,0.11,0.02,0.07,0.35
+1322,SimCity Generations,XB,2002,Puzzle,Electronic Arts,0.18,0.09,0.03,0.05,0.35
+1323,WWE SmackDown HD: 2006,N64,1996,Fighting,THQ,0.17,0.11,0.05,0.02,0.35
+1324,Final Fantasy II: 2008,DS,2010,Role-Playing,Square Enix,0.18,0.09,0.02,0.06,0.35
+1325,Tom Clancy's HD: 2010,PS3,2011,Shooter,Ubisoft,0.17,0.1,0.03,0.05,0.35
+1326,Monster Hunter IV: Ultimate,PS2,2004,Role-Playing,Capcom,0.16,0.09,0.08,0.02,0.35
+1327,Dragon Quest 2006,Wii,2008,Adventure,Square Enix,0.14,0.11,0.02,0.08,0.35
+1328,Tom Clancy's 2006,3DS,2016,Shooter,Electronic Arts,0.15,0.09,0.01,0.09,0.34
+1329,Sonic the Hedgehog III: Legacy,3DS,2014,Platform,Sega,0.14,0.1,0.01,0.09,0.34
+1330,Tom Clancy's IV: 2006,N64,1997,Shooter,Ubisoft,0.12,0.09,0.03,0.1,0.34
+1331,Final Fantasy Evolution,PS4,2015,Role-Playing,Square Enix,0.14,0.09,0.05,0.06,0.34
+1332,The Elder Scrolls Origins,X360,2010,Role-Playing,Bethesda Softworks,0.15,0.08,0.07,0.04,0.34
+1333,Castlevania 2006,DS,2008,Platform,Konami Digital Entertainment,0.17,0.09,0.02,0.06,0.34
+1334,Madden NFL II: Generations,Wii,2007,Sports,Electronic Arts,0.14,0.12,0.02,0.06,0.34
+1335,Halo: Generations,WiiU,2013,Shooter,Microsoft Game Studios,0.13,0.07,0.01,0.13,0.34
+1336,Assassin's Creed Evolution,XB,2005,Action,Ubisoft,0.19,0.08,0.03,0.04,0.34
+1337,The Elder Scrolls IV: All-Stars,DS,2011,Role-Playing,Bethesda Softworks,0.16,0.08,0.07,0.03,0.34
+1338,Rayman 3D: 2008,PS3,2010,Platform,Ubisoft,0.16,0.09,0.02,0.07,0.34
+1339,Gran Turismo IV: 2014,PC,2009,Racing,Sony Computer Entertainment,0.15,0.08,0.0,0.11,0.34
+1340,Gran Turismo 3D: Chronicles,PC,2011,Racing,Sony Computer Entertainment,0.16,0.1,0.02,0.05,0.33
+1341,Tetris: Ultimate,PS,1995,Misc,Nintendo,0.18,0.11,0.02,0.02,0.33
+1342,Crash Bandicoot HD: Unleashed,N64,1996,Platform,Sony Computer Entertainment,0.18,0.07,0.02,0.06,0.33
+1343,God of War III: Retribution,PS,1999,Action,Sony Computer Entertainment,0.12,0.07,0.01,0.13,0.33
+1344,Halo 3D: Vengeance,PS3,2008,Shooter,Microsoft Game Studios,0.15,0.11,0.02,0.05,0.33
+1345,The Sims Origins,PC,2004,Simulation,Electronic Arts,0.12,0.08,0.03,0.1,0.33
+1346,Call of Duty IV: Chronicles,XOne,2015,Shooter,Take-Two Interactive,0.18,0.08,0.0,0.07,0.33
+1347,Age of Empires 2: Unleashed,X360,2008,Strategy,Microsoft Game Studios,0.16,0.07,0.01,0.09,0.33
+1348,Tetris HD: Evolution,3DS,2013,Puzzle,Nintendo,0.14,0.1,0.03,0.05,0.32
+1349,Age of Empires IV: Legacy,PS,1998,Strategy,Microsoft Game Studios,0.12,0.09,0.03,0.08,0.32
+1350,Assassin's Creed 3: 2008,PS2,2005,Puzzle,Ubisoft,0.12,0.09,0.01,0.1,0.32
+1351,Spyro the Dragon HD: 2006,PC,2013,Fighting,Sony Computer Entertainment,0.16,0.07,0.07,0.02,0.32
+1352,Pac-Man Retribution,GBA,2000,Puzzle,Namco Bandai Games,0.14,0.09,0.02,0.07,0.32
+1353,Pokemon 2010,GB,1998,Role-Playing,Nintendo,0.13,0.1,0.06,0.02,0.31
+1354,Rayman II: Ultimate,PC,2012,Platform,Ubisoft,0.14,0.1,0.03,0.04,0.31
+1355,Pac-Man IV: 2014,DS,2007,Adventure,Namco Bandai Games,0.16,0.07,0.03,0.05,0.31
+1356,Sonic the Hedgehog Revolution,PSP,2008,Platform,Microsoft Game Studios,0.12,0.1,0.02,0.07,0.31
+1357,Mega Man Revolution,Wii,2009,Platform,Capcom,0.12,0.09,0.01,0.09,0.31
+1358,Final Fantasy 2016,GB,1995,Role-Playing,Square Enix,0.13,0.09,0.02,0.07,0.31
+1359,Age of Empires 3D: 2008,PSP,2011,Strategy,Microsoft Game Studios,0.16,0.07,0.01,0.07,0.31
+1360,Just Dance II: Arena,PC,2001,Misc,Ubisoft,0.15,0.07,0.02,0.07,0.31
+1361,Silent Hill III: 2008,PC,2001,Action,Konami Digital Entertainment,0.16,0.07,0.03,0.05,0.31
+1362,Grand Theft Auto All-Stars,PS2,2002,Action,Take-Two Interactive,0.12,0.11,0.02,0.06,0.31
+1363,Battlefield IV: Generations,PS,1999,Shooter,Disney Interactive Studios,0.15,0.07,0.01,0.08,0.31
+1364,WWE SmackDown Unleashed,PC,2000,Fighting,THQ,0.16,0.07,0.05,0.03,0.31
+1365,Castlevania 2006,GB,1995,Platform,Konami Digital Entertainment,0.13,0.06,0.02,0.1,0.31
+1366,Assassin's Creed Legacy,X360,2010,Action,Ubisoft,0.16,0.07,0.03,0.05,0.31
+1367,Tom Clancy's Unleashed,WiiU,2016,Shooter,Ubisoft,0.16,0.08,0.02,0.04,0.3
+1368,Sonic the Hedgehog: Generations,N64,1997,Strategy,Sega,0.11,0.1,0.02,0.07,0.3
+1369,Mortal Kombat Unleashed,PS2,2005,Strategy,Warner Bros. Interactive Entertainment,0.14,0.07,0.02,0.07,0.3
+1370,Street Fighter Evolution,PC,2014,Fighting,Electronic Arts,0.13,0.08,0.04,0.05,0.3
+1371,Fallout Prime,PS,1997,Role-Playing,Bethesda Softworks,0.16,0.1,0.03,0.01,0.3
+1372,Mega Man II: Evolution,GBA,2000,Platform,Capcom,0.15,0.1,0.03,0.02,0.3
+1373,Star Wars Generations,PS2,2000,Action,LucasArts,0.16,0.1,0.0,0.04,0.3
+1374,Civilization Generations,GB,1996,Sports,Take-Two Interactive,0.13,0.06,0.01,0.1,0.3
+1375,Age of Empires HD: 2016,PC,2000,Strategy,Microsoft Game Studios,0.13,0.08,0.01,0.08,0.3
+1376,Call of Duty II: Legacy,GB,1999,Shooter,Activision,0.11,0.09,0.02,0.08,0.3
+1377,Star Wars IV: 2012,PC,2015,Action,LucasArts,0.16,0.07,0.02,0.05,0.3
+1378,Gran Turismo 5: Chronicles,XOne,2015,Racing,Sony Computer Entertainment,0.14,0.09,0.03,0.04,0.3
+1379,Halo 4: 2008,PS3,2006,Shooter,Microsoft Game Studios,0.12,0.09,0.03,0.06,0.3
+1380,WWE SmackDown Evolution,PS3,2012,Fighting,THQ,0.13,0.07,0.02,0.08,0.3
+1381,SimCity 6: Legacy,N64,1997,Simulation,Disney Interactive Studios,0.12,0.08,0.01,0.09,0.3
+1382,Guitar Hero 3D: Origins,GC,2003,Misc,Activision,0.16,0.1,0.02,0.02,0.3
+1383,NBA 2K Revolution,PS4,2014,Sports,Take-Two Interactive,0.15,0.07,0.02,0.05,0.29
+1384,Crash Bandicoot HD: Vengeance,PS,1995,Platform,Sony Computer Entertainment,0.14,0.06,0.02,0.07,0.29
+1385,Mega Man 2014,GC,2005,Platform,Capcom,0.14,0.06,0.01,0.08,0.29
+1386,FIFA II: Retribution,X360,2008,Sports,Electronic Arts,0.15,0.07,0.02,0.05,0.29
+1387,Super Mario IV: Tournament,X360,2012,Platform,Nintendo,0.13,0.07,0.02,0.07,0.29
+1388,Star Wars 4: Vengeance,N64,1998,Adventure,LucasArts,0.12,0.1,0.01,0.06,0.29
+1389,Rayman: Vengeance,XOne,2016,Platform,Tecmo Koei,0.12,0.08,0.01,0.08,0.29
+1390,Tekken Generations,DS,2009,Fighting,Namco Bandai Games,0.12,0.08,0.02,0.07,0.29
+1391,Pac-Man II: All-Stars,DS,2007,Puzzle,Sega,0.15,0.06,0.02,0.06,0.29
+1392,Command & Conquer 2006,PS2,2003,Strategy,Electronic Arts,0.11,0.07,0.01,0.1,0.29
+1393,WWE SmackDown 2012,PC,2011,Fighting,THQ,0.11,0.07,0.06,0.05,0.29
+1394,Sonic the Hedgehog Evolution,PS4,2014,Platform,Sega,0.16,0.08,0.02,0.03,0.29
+1395,Need for Speed 2014,DS,2008,Racing,Electronic Arts,0.15,0.1,0.0,0.04,0.29
+1396,Resident Evil III: Unleashed,3DS,2016,Action,Capcom,0.15,0.07,0.02,0.05,0.29
+1397,Bioshock IV: Evolution,GB,1995,Shooter,Take-Two Interactive,0.15,0.1,0.0,0.04,0.29
+1398,Monster Hunter IV: 2016,PS,1999,Strategy,Capcom,0.12,0.06,0.03,0.08,0.29
+1399,WWE SmackDown All-Stars,PC,2008,Fighting,THQ,0.15,0.08,0.01,0.04,0.28
+1400,Gran Turismo II: All-Stars,3DS,2013,Racing,Sony Computer Entertainment,0.14,0.09,0.01,0.04,0.28
+1401,Tetris 2008,PS,1997,Puzzle,Nintendo,0.12,0.07,0.01,0.08,0.28
+1402,Assassin's Creed III: Legacy,PS3,2011,Action,Ubisoft,0.14,0.08,0.03,0.03,0.28
+1403,Pro Evolution Soccer II: 2016,DS,2007,Sports,Konami Digital Entertainment,0.15,0.06,0.01,0.06,0.28
+1404,SimCity 7: Vengeance,PS,1999,Strategy,Electronic Arts,0.14,0.08,0.02,0.04,0.28
+1405,Crash Bandicoot 2008,PC,2006,Platform,Sony Computer Entertainment,0.12,0.06,0.02,0.08,0.28
+1406,Call of Duty All-Stars,PS,1997,Shooter,Activision,0.11,0.08,0.02,0.07,0.28
+1407,WWE SmackDown 3D: 2006,WiiU,2016,Fighting,THQ,0.12,0.07,0.02,0.07,0.28
+1408,Command & Conquer IV: Revolution,XOne,2013,Strategy,Electronic Arts,0.15,0.08,0.01,0.04,0.28
+1409,Dragon Quest 3D: Legacy,PS4,2013,Role-Playing,Square Enix,0.15,0.09,0.02,0.02,0.28
+1410,Tetris 2008,GB,1997,Puzzle,Nintendo,0.12,0.06,0.02,0.08,0.28
+1411,Final Fantasy: Prime,N64,1996,Role-Playing,Square Enix,0.11,0.1,0.06,0.01,0.28
+1412,Far Cry III: Prime,PS,1997,Fighting,Ubisoft,0.13,0.09,0.05,0.01,0.28
+1413,Crash Bandicoot Evolution,Wii,2009,Platform,Sony Computer Entertainment,0.11,0.07,0.01,0.09,0.28
+1414,Madden NFL II: All-Stars,X360,2008,Sports,Electronic Arts,0.1,0.07,0.0,0.1,0.27
+1415,Gran Turismo IV: Arena,Wii,2011,Racing,Sony Computer Entertainment,0.13,0.09,0.02,0.03,0.27
+1416,Sonic the Hedgehog HD: 2008,DS,2006,Misc,Sega,0.11,0.06,0.01,0.09,0.27
+1417,Final Fantasy IV: Legacy,N64,1995,Role-Playing,Square Enix,0.13,0.06,0.06,0.02,0.27
+1418,Fallout Unleashed,XOne,2015,Role-Playing,Bethesda Softworks,0.12,0.07,0.04,0.04,0.27
+1419,Silent Hill Legacy,PS,1998,Action,Konami Digital Entertainment,0.12,0.08,0.01,0.06,0.27
+1420,WWE SmackDown II: Chronicles,PS2,2001,Fighting,THQ,0.14,0.09,0.03,0.01,0.27
+1421,Super Mario II: 2008,PC,2009,Platform,Nintendo,0.1,0.08,0.01,0.08,0.27
+1422,God of War Legacy,XB,2002,Action,Sony Computer Entertainment,0.12,0.07,0.02,0.06,0.27
+1423,Pac-Man Retribution,Wii,2007,Puzzle,Namco Bandai Games,0.11,0.09,0.01,0.06,0.27
+1424,Age of Empires IV: Prime,WiiU,2014,Platform,Atari,0.12,0.06,0.01,0.08,0.27
+1425,Mortal Kombat 6: 2016,N64,1995,Fighting,Warner Bros. Interactive Entertainment,0.12,0.07,0.02,0.05,0.26
+1426,Tom Clancy's: Generations,PC,2008,Shooter,Ubisoft,0.14,0.08,0.02,0.02,0.26
+1427,Grand Theft Auto 2012,3DS,2014,Action,Take-Two Interactive,0.13,0.06,0.02,0.05,0.26
+1428,Dragon Quest IV: 2012,PC,2008,Role-Playing,Square Enix,0.09,0.08,0.03,0.06,0.26
+1429,Tom Clancy's 2010,3DS,2016,Shooter,Ubisoft,0.12,0.06,0.01,0.07,0.26
+1430,Far Cry 2010,PC,2004,Shooter,Ubisoft,0.12,0.08,0.02,0.04,0.26
+1431,Madden NFL HD: Prime,PSP,2006,Adventure,Electronic Arts,0.13,0.07,0.01,0.05,0.26
+1432,Pro Evolution Soccer HD: 2016,PS2,2005,Role-Playing,Konami Digital Entertainment,0.11,0.09,0.02,0.04,0.26
+1433,Age of Empires IV: 2012,N64,1998,Strategy,Microsoft Game Studios,0.1,0.09,0.02,0.05,0.26
+1434,God of War 3D: Revolution,PC,2002,Action,Eidos Interactive,0.11,0.05,0.02,0.08,0.26
+1435,Final Fantasy III: Origins,GB,1995,Role-Playing,Square Enix,0.12,0.05,0.04,0.05,0.26
+1436,Street Fighter 3: Tournament,PS2,2003,Role-Playing,Capcom,0.14,0.06,0.05,0.01,0.26
+1437,Grand Theft Auto Chronicles,XB,2001,Action,Take-Two Interactive,0.09,0.07,0.01,0.09,0.26
+1438,Metal Gear Solid 3D: 2016,GBA,2002,Action,Konami Digital Entertainment,0.11,0.09,0.02,0.04,0.26
+1439,Pokemon Generations,XB,2004,Puzzle,Nintendo,0.1,0.08,0.01,0.07,0.26
+1440,WWE SmackDown 2008,N64,1999,Sports,THQ,0.1,0.08,0.0,0.08,0.26
+1441,Borderlands Prime,PS3,2007,Shooter,Take-Two Interactive,0.13,0.09,0.01,0.03,0.26
+1442,Just Dance Arena,Wii,2007,Role-Playing,Take-Two Interactive,0.13,0.05,0.02,0.06,0.26
+1443,Tom Clancy's 3D: Vengeance,N64,1998,Shooter,Warner Bros. Interactive Entertainment,0.11,0.08,0.01,0.06,0.26
+1444,The Sims Generations,GBA,2002,Simulation,Activision,0.14,0.06,0.02,0.04,0.26
+1445,The Elder Scrolls Vengeance,X360,2009,Role-Playing,Bethesda Softworks,0.1,0.06,0.06,0.04,0.26
+1446,Halo Generations,GC,2002,Shooter,Microsoft Game Studios,0.11,0.08,0.0,0.07,0.26
+1447,FIFA Origins,PS4,2015,Sports,Electronic Arts,0.13,0.06,0.01,0.06,0.26
+1448,Crash Bandicoot 2010,N64,1998,Platform,Sony Computer Entertainment,0.13,0.07,0.01,0.05,0.26
+1449,Super Mario II: Vengeance,GC,2005,Racing,Nintendo,0.12,0.06,0.0,0.08,0.26
+1450,Grand Theft Auto Generations,PS,1998,Action,Take-Two Interactive,0.14,0.06,0.01,0.05,0.26
+1451,SimCity HD: Chronicles,GBA,2004,Misc,Electronic Arts,0.1,0.08,0.01,0.06,0.25
+1452,Gran Turismo III: Prime,GBA,2004,Racing,Namco Bandai Games,0.13,0.08,0.02,0.02,0.25
+1453,Street Fighter II: 2006,3DS,2015,Fighting,Capcom,0.12,0.06,0.02,0.05,0.25
+1454,Rayman III: Prime,X360,2010,Platform,Ubisoft,0.13,0.08,0.01,0.03,0.25
+1455,Mega Man IV: Evolution,PS4,2016,Platform,Capcom,0.11,0.06,0.02,0.06,0.25
+1456,Command & Conquer 7: Prime,PC,2003,Strategy,Electronic Arts,0.09,0.05,0.02,0.09,0.25
+1457,Pac-Man HD: Tournament,PC,2008,Puzzle,Namco Bandai Games,0.09,0.08,0.01,0.07,0.25
+1458,Metal Gear Solid II: 2014,PC,2003,Action,Konami Digital Entertainment,0.11,0.08,0.02,0.04,0.25
+1459,Far Cry IV: 2008,PSP,2006,Shooter,Warner Bros. Interactive Entertainment,0.11,0.08,0.01,0.04,0.24
+1460,Madden NFL HD: 2006,DS,2011,Sports,Electronic Arts,0.13,0.07,0.01,0.03,0.24
+1461,Age of Empires All-Stars,N64,1996,Platform,Microsoft Game Studios,0.09,0.06,0.02,0.07,0.24
+1462,Far Cry 3D: Ultimate,PSP,2010,Shooter,Ubisoft,0.13,0.07,0.01,0.03,0.24
+1463,Sonic the Hedgehog III: Chronicles,3DS,2013,Strategy,Sega,0.1,0.08,0.01,0.05,0.24
+1464,Dragon Quest 2014,3DS,2015,Role-Playing,Square Enix,0.11,0.07,0.05,0.01,0.24
+1465,Call of Duty II: 2006,GC,2002,Shooter,Activision,0.11,0.08,0.02,0.03,0.24
+1466,Rayman II: Legacy,PS2,2002,Platform,Ubisoft,0.1,0.06,0.02,0.06,0.24
+1467,Call of Duty 2010,PS,1998,Shooter,Activision,0.09,0.07,0.02,0.06,0.24
+1468,Age of Empires IV: All-Stars,PSP,2011,Strategy,Microsoft Game Studios,0.09,0.07,0.01,0.07,0.24
+1469,Command & Conquer III: Origins,N64,1998,Strategy,Electronic Arts,0.13,0.05,0.02,0.04,0.24
+1470,Tom Clancy's 2010,PSP,2008,Shooter,Ubisoft,0.08,0.08,0.02,0.06,0.24
+1471,Grand Theft Auto 3D: All-Stars,PC,2000,Action,Warner Bros. Interactive Entertainment,0.12,0.08,0.0,0.04,0.24
+1472,Mortal Kombat Chronicles,N64,1999,Fighting,Warner Bros. Interactive Entertainment,0.11,0.05,0.03,0.05,0.24
+1473,Pro Evolution Soccer Evolution,GB,1996,Sports,Konami Digital Entertainment,0.11,0.05,0.01,0.07,0.24
+1474,Halo 2014,N64,1999,Shooter,Microsoft Game Studios,0.11,0.06,0.0,0.07,0.24
+1475,Age of Empires IV: Origins,PC,2008,Strategy,Microsoft Game Studios,0.08,0.07,0.0,0.08,0.23
+1476,God of War II: Tournament,GBA,2004,Action,Sony Computer Entertainment,0.09,0.07,0.02,0.05,0.23
+1477,SimCity HD: Unleashed,GB,1997,Simulation,Electronic Arts,0.11,0.05,0.01,0.06,0.23
+1478,Tomb Raider 4: 2010,GC,2001,Action,Square Enix,0.13,0.07,0.0,0.03,0.23
+1479,Star Wars 1: 2010,X360,2011,Action,LucasArts,0.09,0.07,0.0,0.07,0.23
+1480,Crash Bandicoot Prime,GC,2004,Platform,Sony Computer Entertainment,0.1,0.06,0.01,0.06,0.23
+1481,Gran Turismo Prime,PC,2011,Racing,Sony Computer Entertainment,0.12,0.07,0.01,0.03,0.23
+1482,Halo II: Evolution,GBA,2004,Shooter,Microsoft Game Studios,0.1,0.06,0.0,0.07,0.23
+1483,Super Mario Tournament,PS,1996,Platform,Nintendo,0.11,0.06,0.02,0.04,0.23
+1484,Pokemon Prime,PC,2016,Role-Playing,Nintendo,0.12,0.05,0.03,0.03,0.23
+1485,Star Wars Prime,PC,2000,Action,LucasArts,0.09,0.08,0.01,0.05,0.23
+1486,Star Wars Origins,PS3,2006,Action,LucasArts,0.09,0.06,0.02,0.06,0.23
+1487,Dragon Quest HD: 2006,PSP,2009,Role-Playing,Square Enix,0.08,0.06,0.04,0.04,0.22
+1488,SimCity Generations,GB,1996,Simulation,Capcom,0.1,0.06,0.02,0.04,0.22
+1489,WWE SmackDown 2012,PS4,2014,Fighting,THQ,0.08,0.07,0.02,0.05,0.22
+1490,WWE SmackDown: 2006,WiiU,2014,Fighting,THQ,0.1,0.05,0.01,0.06,0.22
+1491,Dragon Quest 2012,3DS,2014,Role-Playing,Square Enix,0.08,0.05,0.02,0.07,0.22
+1492,Grand Theft Auto 3D: 2016,Wii,2006,Action,Take-Two Interactive,0.09,0.06,0.01,0.06,0.22
+1493,Age of Empires 2008,GBA,2004,Strategy,Microsoft Game Studios,0.11,0.07,0.02,0.02,0.22
+1494,The Elder Scrolls Prime,Wii,2010,Role-Playing,Bethesda Softworks,0.1,0.07,0.05,0.0,0.22
+1495,Borderlands II: Generations,PC,2007,Shooter,Take-Two Interactive,0.09,0.05,0.0,0.08,0.22
+1496,NBA 2K 5: 2016,DS,2007,Sports,Eidos Interactive,0.09,0.05,0.02,0.06,0.22
+1497,Tom Clancy's 2010,PSP,2006,Shooter,Ubisoft,0.08,0.06,0.0,0.08,0.22
+1498,Pro Evolution Soccer Legacy,PC,2002,Sports,Konami Digital Entertainment,0.1,0.06,0.02,0.03,0.21
+1499,Castlevania Origins,PC,2002,Platform,Konami Digital Entertainment,0.11,0.05,0.02,0.03,0.21
+1500,Borderlands HD: Generations,N64,1995,Shooter,Take-Two Interactive,0.08,0.05,0.02,0.06,0.21
+1501,Madden NFL 8: Origins,PS2,2001,Adventure,Electronic Arts,0.08,0.05,0.0,0.08,0.21
+1502,Final Fantasy: 2016,N64,1996,Role-Playing,Square Enix,0.08,0.07,0.03,0.03,0.21
+1503,The Sims III: 2010,DS,2012,Simulation,Electronic Arts,0.08,0.07,0.02,0.04,0.21
+1504,Resident Evil 3D: Chronicles,PS2,2005,Action,Capcom,0.09,0.07,0.01,0.04,0.21
+1505,God of War Unleashed,PS2,2004,Fighting,Sony Computer Entertainment,0.1,0.05,0.03,0.03,0.21
+1506,Battlefield III: Generations,PC,2014,Puzzle,Electronic Arts,0.1,0.05,0.01,0.05,0.21
+1507,Castlevania 2006,GB,1996,Platform,LucasArts,0.1,0.07,0.01,0.03,0.21
+1508,Just Dance Legacy,PS,1995,Misc,Ubisoft,0.11,0.05,0.01,0.04,0.21
+1509,Borderlands IV: 2006,PS,1998,Shooter,Take-Two Interactive,0.09,0.05,0.01,0.06,0.21
+1510,Borderlands Evolution,N64,1997,Shooter,Disney Interactive Studios,0.11,0.06,0.01,0.03,0.21
+1511,Castlevania III: Ultimate,PC,2004,Platform,Konami Digital Entertainment,0.09,0.06,0.0,0.05,0.2
+1512,Halo 3D: Evolution,PS2,2001,Shooter,Square Enix,0.1,0.06,0.02,0.02,0.2
+1513,Pac-Man HD: Arena,N64,1999,Puzzle,Namco Bandai Games,0.1,0.05,0.02,0.03,0.2
+1514,SimCity II: Revolution,PS3,2011,Simulation,Bethesda Softworks,0.09,0.06,0.01,0.04,0.2
+1515,Bioshock 3D: 2012,PC,2000,Shooter,Take-Two Interactive,0.07,0.07,0.02,0.04,0.2
+1516,Tetris 3D: All-Stars,Wii,2007,Puzzle,Nintendo,0.09,0.04,0.01,0.06,0.2
+1517,Pro Evolution Soccer 2: 2016,XB,2005,Sports,Konami Digital Entertainment,0.08,0.07,0.02,0.03,0.2
+1518,God of War III: Ultimate,PS,1996,Action,Sony Computer Entertainment,0.08,0.04,0.02,0.05,0.19
+1519,LEGO 3: Evolution,PS,1997,Adventure,THQ,0.07,0.06,0.01,0.05,0.19
+1520,Resident Evil HD: Evolution,GB,1997,Action,Capcom,0.07,0.04,0.01,0.07,0.19
+1521,Far Cry II: 2006,PC,2009,Simulation,Ubisoft,0.09,0.06,0.01,0.03,0.19
+1522,Silent Hill HD: 2008,PS,1996,Action,Konami Digital Entertainment,0.09,0.04,0.01,0.05,0.19
+1523,Mortal Kombat Prime,PS2,2004,Fighting,Capcom,0.09,0.05,0.03,0.02,0.19
+1524,Guitar Hero III: 2016,GC,2004,Misc,Activision,0.08,0.04,0.0,0.07,0.19
+1525,Pac-Man 8: 2008,N64,1995,Action,Namco Bandai Games,0.1,0.05,0.0,0.04,0.19
+1526,Pokemon: Ultimate,PSP,2010,Role-Playing,Nintendo,0.09,0.06,0.03,0.01,0.19
+1527,Castlevania 3D: Origins,XB,2000,Platform,Konami Digital Entertainment,0.08,0.04,0.02,0.05,0.19
+1528,Dragon Quest Vengeance,N64,1996,Role-Playing,Square Enix,0.08,0.04,0.04,0.03,0.19
+1529,Tomb Raider: Origins,PSP,2007,Role-Playing,Square Enix,0.09,0.04,0.04,0.02,0.19
+1530,Super Mario IV: Chronicles,XOne,2015,Platform,Take-Two Interactive,0.08,0.06,0.01,0.04,0.19
+1531,Castlevania II: 2006,GBA,2000,Platform,Konami Digital Entertainment,0.07,0.06,0.01,0.05,0.19
+1532,Battlefield 6: Evolution,DS,2007,Shooter,Electronic Arts,0.08,0.05,0.0,0.06,0.19
+1533,The Elder Scrolls 2016,WiiU,2015,Role-Playing,Bethesda Softworks,0.07,0.05,0.02,0.04,0.18
+1534,Madden NFL III: Revolution,X360,2012,Sports,Atari,0.08,0.06,0.01,0.03,0.18
+1535,Age of Empires 2010,Wii,2007,Strategy,Microsoft Game Studios,0.09,0.05,0.01,0.03,0.18
+1536,Mega Man 7: 2014,PC,2013,Platform,Capcom,0.08,0.05,0.01,0.04,0.18
+1537,Tetris: All-Stars,XB,2001,Puzzle,Sony Computer Entertainment,0.08,0.04,0.01,0.05,0.18
+1538,The Sims III: Chronicles,X360,2011,Simulation,Electronic Arts,0.09,0.05,0.02,0.02,0.18
+1539,Guitar Hero III: 2010,DS,2008,Misc,Activision,0.09,0.04,0.0,0.05,0.18
+1540,Grand Theft Auto 2010,DS,2010,Action,Take-Two Interactive,0.07,0.04,0.02,0.05,0.18
+1541,LEGO HD: Chronicles,PC,2007,Role-Playing,Warner Bros. Interactive Entertainment,0.08,0.06,0.02,0.02,0.18
+1542,Star Wars 2010,N64,1996,Misc,LucasArts,0.09,0.06,0.01,0.02,0.18
+1543,FIFA Evolution,WiiU,2016,Sports,Electronic Arts,0.09,0.06,0.01,0.02,0.18
+1544,Assassin's Creed IV: Ultimate,DS,2012,Action,Ubisoft,0.07,0.03,0.01,0.06,0.17
+1545,Castlevania 2008,GB,1996,Platform,Konami Digital Entertainment,0.08,0.05,0.01,0.03,0.17
+1546,Just Dance: Revolution,GC,2004,Misc,Ubisoft,0.06,0.05,0.01,0.05,0.17
+1547,Street Fighter HD: Legacy,PC,2001,Fighting,Capcom,0.06,0.05,0.01,0.05,0.17
+1548,God of War Evolution,PC,2015,Action,Sony Computer Entertainment,0.09,0.05,0.01,0.02,0.17
+1549,Mega Man II: Origins,GC,2004,Platform,Capcom,0.08,0.04,0.01,0.04,0.17
+1550,FIFA Chronicles,PS4,2014,Sports,Electronic Arts,0.08,0.06,0.01,0.02,0.17
+1551,Spyro the Dragon 6: Legacy,PC,2008,Platform,Sony Computer Entertainment,0.07,0.04,0.01,0.05,0.17
+1552,Tony Hawk's Pro Skater Origins,PC,2001,Role-Playing,Activision,0.08,0.05,0.02,0.02,0.17
+1553,Sonic the Hedgehog II: Vengeance,XB,2004,Platform,THQ,0.06,0.04,0.0,0.07,0.17
+1554,Rayman III: Vengeance,N64,1998,Platform,Ubisoft,0.08,0.04,0.01,0.04,0.17
+1555,Need for Speed 3D: Ultimate,N64,1997,Racing,Electronic Arts,0.09,0.06,0.01,0.01,0.17
+1556,Far Cry II: Vengeance,PS,1999,Shooter,Ubisoft,0.08,0.03,0.01,0.05,0.17
+1557,FIFA Vengeance,GB,1999,Sports,Electronic Arts,0.07,0.04,0.01,0.04,0.16
+1558,Grand Theft Auto III: 2016,XOne,2016,Strategy,Take-Two Interactive,0.07,0.04,0.01,0.04,0.16
+1559,Madden NFL HD: 2012,GBA,2005,Sports,Electronic Arts,0.08,0.04,0.0,0.04,0.16
+1560,Final Fantasy II: Ultimate,DS,2009,Role-Playing,Square Enix,0.08,0.05,0.03,0.0,0.16
+1561,Rayman HD: Tournament,GB,1999,Platform,Ubisoft,0.07,0.05,0.01,0.03,0.16
+1562,Super Mario Revolution,GC,2002,Platform,Nintendo,0.06,0.03,0.01,0.06,0.16
+1563,Borderlands Arena,PS3,2010,Shooter,Take-Two Interactive,0.07,0.05,0.01,0.03,0.16
+1564,Command & Conquer: Arena,DS,2006,Strategy,Electronic Arts,0.07,0.04,0.0,0.05,0.16
+1565,Civilization Evolution,PS,1995,Strategy,Take-Two Interactive,0.07,0.03,0.01,0.05,0.16
+1566,Grand Theft Auto 6: Arena,XB,2000,Action,Take-Two Interactive,0.06,0.05,0.01,0.04,0.16
+1567,Spyro the Dragon HD: Origins,PS2,2005,Role-Playing,Sony Computer Entertainment,0.07,0.04,0.02,0.03,0.16
+1568,Grand Theft Auto Arena,X360,2006,Action,Take-Two Interactive,0.07,0.05,0.0,0.04,0.16
+1569,The Elder Scrolls Chronicles,PS3,2006,Role-Playing,Bethesda Softworks,0.06,0.05,0.01,0.04,0.16
+1570,Civilization All-Stars,PC,2009,Strategy,Take-Two Interactive,0.08,0.05,0.01,0.01,0.15
+1571,Tony Hawk's Pro Skater: 2016,PS4,2015,Racing,Disney Interactive Studios,0.06,0.04,0.01,0.04,0.15
+1572,Just Dance III: Tournament,3DS,2016,Misc,Ubisoft,0.07,0.05,0.01,0.02,0.15
+1573,SimCity 8: Vengeance,Wii,2007,Simulation,Electronic Arts,0.06,0.03,0.01,0.05,0.15
+1574,Sonic the Hedgehog IV: 2016,GB,1998,Platform,Sega,0.07,0.05,0.0,0.03,0.15
+1575,Castlevania HD: Legacy,GB,1999,Platform,Konami Digital Entertainment,0.08,0.04,0.0,0.03,0.15
+1576,FIFA 2006,PS,1999,Sports,Electronic Arts,0.08,0.05,0.01,0.01,0.15
+1577,Resident Evil Retribution,PS,1998,Action,Capcom,0.05,0.04,0.01,0.05,0.15
+1578,Command & Conquer Generations,XOne,2014,Strategy,Electronic Arts,0.05,0.04,0.0,0.05,0.14
+1579,FIFA All-Stars,PS3,2011,Fighting,Electronic Arts,0.05,0.03,0.03,0.03,0.14
+1580,WWE SmackDown III: Arena,PS,1995,Fighting,THQ,0.06,0.05,0.03,0.0,0.14

@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Game Sales Analytics & AI Predictor</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- ApexCharts CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand-container">
+                <div class="brand-icon">
+                    <i class="bi bi-controller"></i>
+                </div>
+                <div class="brand-text">
+                    <h2>GamePulse</h2>
+                    <span>Sales Analytics</span>
+                </div>
+            </div>
+
+            <nav class="nav-links">
+                <a href="#overview" class="nav-item active" data-tab="overview">
+                    <i class="bi bi-grid-1x2"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#explorer" class="nav-item" data-tab="explorer">
+                    <i class="bi bi-database"></i>
+                    <span>Data Explorer (CRUD)</span>
+                </a>
+                <a href="#predictor" class="nav-item" data-tab="predictor">
+                    <i class="bi bi-cpu"></i>
+                    <span>AI Sales Predictor</span>
+                </a>
+                <a href="#insights" class="nav-item" data-tab="insights">
+                    <i class="bi bi-graph-up-arrow"></i>
+                    <span>Market Insights</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div style="font-size: 0.8rem; color: var(--text-muted);">
+                    <small>Database: SQLite</small><br>
+                    <small>Backend: Python Flask</small>
+                </div>
+                <button id="theme-toggle-btn" class="btn-icon" title="Toggle Theme">
+                    <i class="bi bi-sun"></i>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <div class="main-wrapper">
+            <!-- Topbar -->
+            <header class="topbar">
+                <div class="topbar-left">
+                    <h1 class="page-title" id="page-header-title">Executive Dashboard & KPIs</h1>
+                </div>
+                <div class="topbar-actions">
+                    <button class="btn-secondary" id="btn-export-csv">
+                        <i class="bi bi-download"></i>
+                        <span>Export CSV</span>
+                    </button>
+                    <button class="btn-primary" id="btn-open-add-modal">
+                        <i class="bi bi-plus-lg"></i>
+                        <span>Add Game</span>
+                    </button>
+                </div>
+            </header>
+
+            <div class="content-body">
+                <!-- Global Filter Bar -->
+                <div class="filter-bar">
+                    <div class="filter-group">
+                        <label for="filter-platform">Gaming Platform</label>
+                        <select id="filter-platform" class="form-select">
+                            <option value="All">All Platforms</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="filter-genre">Game Genre</label>
+                        <select id="filter-genre" class="form-select">
+                            <option value="All">All Genres</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="filter-year-start">Start Year</label>
+                        <input type="number" id="filter-year-start" class="form-input" placeholder="e.g. 1995" min="1980" max="2025">
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="filter-year-end">End Year</label>
+                        <input type="number" id="filter-year-end" class="form-input" placeholder="e.g. 2020" min="1980" max="2025">
+                    </div>
+
+                    <div class="filter-actions">
+                        <button id="btn-reset-filters" class="btn-secondary" title="Reset Filters">
+                            <i class="bi bi-arrow-counterclockwise"></i>
+                            <span>Reset</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TAB 1: EXECUTIVE DASHBOARD -->
+                <div class="tab-view" id="overview-view">
+                    <!-- KPI Metric Scorecards -->
+                    <div class="metrics-grid">
+                        <div class="kpi-card">
+                            <div class="kpi-header">
+                                <span class="kpi-title">Total Games Tracked</span>
+                                <div class="kpi-icon"><i class="bi bi-disc"></i></div>
+                            </div>
+                            <div class="kpi-value" id="kpi-total-games">0</div>
+                            <div class="kpi-subtitle">
+                                <span class="kpi-badge positive"><i class="bi bi-check2"></i> In Database</span>
+                                <span>Global dataset</span>
+                            </div>
+                        </div>
+
+                        <div class="kpi-card blue">
+                            <div class="kpi-header">
+                                <span class="kpi-title">Global Gross Revenue</span>
+                                <div class="kpi-icon"><i class="bi bi-cash-stack"></i></div>
+                            </div>
+                            <div class="kpi-value" id="kpi-global-revenue">$0M</div>
+                            <div class="kpi-subtitle">
+                                <span id="kpi-na-sub">$0M NA</span> • <span id="kpi-eu-sub">$0M EU</span>
+                            </div>
+                        </div>
+
+                        <div class="kpi-card purple">
+                            <div class="kpi-header">
+                                <span class="kpi-title">Top Gaming Platform</span>
+                                <div class="kpi-icon"><i class="bi bi-nintendo-switch"></i></div>
+                            </div>
+                            <div class="kpi-value" id="kpi-top-platform">--</div>
+                            <div class="kpi-subtitle">
+                                <span>Highest historical grossing platform</span>
+                            </div>
+                        </div>
+
+                        <div class="kpi-card green">
+                            <div class="kpi-header">
+                                <span class="kpi-title">Leading Game Genre</span>
+                                <div class="kpi-icon"><i class="bi bi-joystick"></i></div>
+                            </div>
+                            <div class="kpi-value" id="kpi-top-genre">--</div>
+                            <div class="kpi-subtitle">
+                                <span>Most popular worldwide category</span>
+                            </div>
+                        </div>
+
+                        <div class="kpi-card orange">
+                            <div class="kpi-header">
+                                <span class="kpi-title">North America Share</span>
+                                <div class="kpi-icon"><i class="bi bi-pie-chart"></i></div>
+                            </div>
+                            <div class="kpi-value" id="kpi-na-share">0%</div>
+                            <div class="kpi-subtitle">
+                                <span>Leading geographic video game market</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Visualizations Charts Grid -->
+                    <div class="charts-grid" style="margin-top: 1.5rem;">
+                        <!-- Timeline Chart -->
+                        <div class="chart-card col-12">
+                            <div class="chart-header">
+                                <div>
+                                    <h3 class="chart-title">Global Video Game Revenue Evolution (1980 - Present)</h3>
+                                    <p class="chart-subtitle">Annual worldwide sales volume broken down by major geographic territories</p>
+                                </div>
+                            </div>
+                            <div class="chart-body" id="chart-yearly-trend"></div>
+                        </div>
+
+                        <!-- Top Platforms -->
+                        <div class="chart-card col-6">
+                            <div class="chart-header">
+                                <div>
+                                    <h3 class="chart-title">Top 10 Consoles & Platforms by Revenue</h3>
+                                    <p class="chart-subtitle">Historical worldwide game sales (in Millions of units)</p>
+                                </div>
+                            </div>
+                            <div class="chart-body" id="chart-platform-sales"></div>
+                        </div>
+
+                        <!-- Genre Donut -->
+                        <div class="chart-card col-6">
+                            <div class="chart-header">
+                                <div>
+                                    <h3 class="chart-title">Global Genre Market Share</h3>
+                                    <p class="chart-subtitle">Revenue distribution by category (Action, Sports, Shooter, RPG)</p>
+                                </div>
+                            </div>
+                            <div class="chart-body" id="chart-genre-distribution"></div>
+                        </div>
+
+                        <!-- Regional Distribution -->
+                        <div class="chart-card col-6">
+                            <div class="chart-header">
+                                <div>
+                                    <h3 class="chart-title">Regional Revenue Split</h3>
+                                    <p class="chart-subtitle">Market share breakdown across NA, Europe, Japan, and other regions</p>
+                                </div>
+                            </div>
+                            <div class="chart-body" id="chart-regional-distribution"></div>
+                        </div>
+
+                        <!-- Publisher Rankings -->
+                        <div class="chart-card col-6">
+                            <div class="chart-header">
+                                <div>
+                                    <h3 class="chart-title">Top Video Game Publishers</h3>
+                                    <p class="chart-subtitle">Industry giants dominating commercial sales rankings</p>
+                                </div>
+                            </div>
+                            <div class="chart-body" id="chart-publisher-sales"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: DATA EXPLORER & CRUD TABLE -->
+                <div class="tab-view" id="explorer-view" style="display: none;">
+                    <div class="table-card">
+                        <div class="table-toolbar">
+                            <div class="search-box">
+                                <i class="bi bi-search" style="color: var(--text-muted);"></i>
+                                <input type="text" id="table-search-input" placeholder="Search by game title...">
+                            </div>
+
+                            <div style="display: flex; align-items: center; gap: 1rem;">
+                                <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--text-muted);">
+                                    <span>Rows:</span>
+                                    <select id="per-page-select" class="form-select" style="width: auto; padding: 0.35rem 0.65rem;">
+                                        <option value="10">10</option>
+                                        <option value="25">25</option>
+                                        <option value="50">50</option>
+                                        <option value="100">100</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="table-responsive">
+                            <table class="custom-table">
+                                <thead>
+                                    <tr>
+                                        <th>Rank</th>
+                                        <th>Title</th>
+                                        <th>Platform</th>
+                                        <th>Year</th>
+                                        <th>Genre</th>
+                                        <th>Publisher</th>
+                                        <th>NA Sales</th>
+                                        <th>Global Sales</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="games-table-body">
+                                    <!-- Populated dynamically via JS -->
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="pagination-container">
+                            <div id="pagination-info">Showing 0 to 0 of 0 games</div>
+                            <div class="pagination-controls" id="pagination-controls"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 3: AI SALES PREDICTOR -->
+                <div class="tab-view" id="predictor-view" style="display: none;">
+                    <div class="predictor-grid">
+                        <!-- Input Card -->
+                        <div class="table-card">
+                            <div class="chart-header">
+                                <div>
+                                    <h3 class="chart-title"><i class="bi bi-cpu" style="color: var(--accent-cyan);"></i> Machine Learning Sales Simulator</h3>
+                                    <p class="chart-subtitle">Configure release parameters to predict global revenue and potential success tier</p>
+                                </div>
+                            </div>
+
+                            <form id="predictor-form" style="display: flex; flex-direction: column; gap: 1.15rem; margin-top: 1rem;">
+                                <div class="filter-group">
+                                    <label for="pred-platform">Target Gaming Platform</label>
+                                    <select id="pred-platform" class="form-select" required></select>
+                                </div>
+
+                                <div class="filter-group">
+                                    <label for="pred-genre">Game Genre</label>
+                                    <select id="pred-genre" class="form-select" required></select>
+                                </div>
+
+                                <div class="filter-group">
+                                    <label for="pred-publisher">Publishing Label</label>
+                                    <select id="pred-publisher" class="form-select" required></select>
+                                </div>
+
+                                <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.75rem;">
+                                    <div class="filter-group">
+                                        <label for="pred-na-sales">Projected NA ($M)</label>
+                                        <input type="number" step="0.01" id="pred-na-sales" class="form-input" value="4.50" min="0" required>
+                                    </div>
+                                    <div class="filter-group">
+                                        <label for="pred-eu-sales">Projected EU ($M)</label>
+                                        <input type="number" step="0.01" id="pred-eu-sales" class="form-input" value="3.20" min="0" required>
+                                    </div>
+                                    <div class="filter-group">
+                                        <label for="pred-jp-sales">Projected JP ($M)</label>
+                                        <input type="number" step="0.01" id="pred-jp-sales" class="form-input" value="0.80" min="0" required>
+                                    </div>
+                                </div>
+
+                                <button type="submit" id="btn-run-prediction" class="btn-primary" style="justify-content: center; padding: 0.85rem; margin-top: 0.5rem;">
+                                    <i class="bi bi-cpu"></i>
+                                    <span>Predict Worldwide Revenue</span>
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Output Prediction & Model Stats -->
+                        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                            <!-- Result Box -->
+                            <div class="prediction-result-box" id="prediction-card-result">
+                                <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                                    <div>
+                                        <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent-cyan); font-weight: 700;">Forecast Result</span>
+                                        <h2 style="font-size: 2.3rem; font-weight: 800; margin: 0.25rem 0;" id="pred-result-val">10.25M Units</h2>
+                                        <p style="font-size: 1.15rem; color: var(--accent-green); font-weight: 700;" id="pred-revenue-val">$614.9M USD</p>
+                                    </div>
+                                    <span class="badge" id="pred-badge" style="background: rgba(59, 130, 246, 0.2); color: var(--accent-blue); font-size: 0.95rem; padding: 0.5rem 0.85rem;">Triple-A Blockbuster</span>
+                                </div>
+
+                                <p style="font-size: 0.88rem; color: var(--text-muted);" id="pred-desc">High probability of multi-region commercial success with substantial franchise potential.</p>
+
+                                <div class="metric-pill">
+                                    <span style="font-size: 0.85rem; color: var(--text-muted);">Estimated Rest of World Sales:</span>
+                                    <strong id="pred-other-est" style="color: var(--accent-cyan);">$1.75M</strong>
+                                </div>
+                            </div>
+
+                            <!-- Model Metrics Card -->
+                            <div class="table-card">
+                                <h3 class="chart-title" style="margin-bottom: 1rem;"><i class="bi bi-shield-check" style="color: var(--accent-green);"></i> ML Model Performance</h3>
+                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                    <div class="metric-pill">
+                                        <span style="font-size: 0.85rem; color: var(--text-muted);">Accuracy ($R^2$ Score):</span>
+                                        <strong id="ml-r2-val" style="color: var(--accent-green);">89.9%</strong>
+                                    </div>
+                                    <div class="metric-pill">
+                                        <span style="font-size: 0.85rem; color: var(--text-muted);">Mean Error (MAE):</span>
+                                        <strong id="ml-mae-val" style="color: var(--accent-cyan);">±0.22M</strong>
+                                    </div>
+                                    <div class="metric-pill">
+                                        <span style="font-size: 0.85rem; color: var(--text-muted);">Training Records:</span>
+                                        <strong id="ml-samples-val">1,580</strong>
+                                    </div>
+                                    <div class="metric-pill">
+                                        <span style="font-size: 0.85rem; color: var(--text-muted);">Algorithm:</span>
+                                        <strong id="ml-algo-val" style="font-size: 0.8rem;">Random Forest</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 4: MARKET INSIGHTS & ERAS -->
+                <div class="tab-view" id="insights-view" style="display: none;">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                        <!-- Correlation Matrix -->
+                        <div class="table-card">
+                            <div class="chart-header">
+                                <div>
+                                    <h3 class="chart-title">Regional Sales Correlation Matrix</h3>
+                                    <p class="chart-subtitle">Pearson statistical correlation between geographic territories</p>
+                                </div>
+                            </div>
+                            <div id="correlation-table-container" style="margin-top: 1rem;"></div>
+                        </div>
+
+                        <!-- Historical Eras -->
+                        <div class="table-card">
+                            <div class="chart-header">
+                                <div>
+                                    <h3 class="chart-title">Gaming Eras Performance Breakdown</h3>
+                                    <p class="chart-subtitle">Evolution of titles, gross volume, and average yield per title across eras</p>
+                                </div>
+                            </div>
+                            <div id="era-table-container" style="margin-top: 1rem;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ADD / EDIT GAME MODAL -->
+    <div class="modal-backdrop" id="game-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title" id="modal-title">Add New Game Record</h3>
+                <button class="modal-close" id="btn-close-modal"><i class="bi bi-x-lg"></i></button>
+            </div>
+
+            <form id="game-modal-form" class="modal-form">
+                <input type="hidden" id="modal-game-id">
+
+                <div class="filter-group form-full">
+                    <label for="modal-name">Game Title *</label>
+                    <input type="text" id="modal-name" class="form-input" placeholder="e.g. Elden Ring" required>
+                </div>
+
+                <div class="filter-group">
+                    <label for="modal-platform">Platform *</label>
+                    <select id="modal-platform" class="form-select" required></select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="modal-genre">Genre *</label>
+                    <select id="modal-genre" class="form-select" required></select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="modal-publisher">Publisher *</label>
+                    <input type="text" id="modal-publisher" class="form-input" placeholder="e.g. Bandai Namco" required>
+                </div>
+
+                <div class="filter-group">
+                    <label for="modal-year">Release Year</label>
+                    <input type="number" id="modal-year" class="form-input" placeholder="e.g. 2022" min="1980" max="2030">
+                </div>
+
+                <div class="filter-group">
+                    <label for="modal-na-sales">North America Sales ($M)</label>
+                    <input type="number" step="0.01" id="modal-na-sales" class="form-input" value="0.00" min="0">
+                </div>
+
+                <div class="filter-group">
+                    <label for="modal-eu-sales">Europe Sales ($M)</label>
+                    <input type="number" step="0.01" id="modal-eu-sales" class="form-input" value="0.00" min="0">
+                </div>
+
+                <div class="filter-group">
+                    <label for="modal-jp-sales">Japan Sales ($M)</label>
+                    <input type="number" step="0.01" id="modal-jp-sales" class="form-input" value="0.00" min="0">
+                </div>
+
+                <div class="filter-group">
+                    <label for="modal-other-sales">Other Regions Sales ($M)</label>
+                    <input type="number" step="0.01" id="modal-other-sales" class="form-input" value="0.00" min="0">
+                </div>
+
+                <div class="filter-group form-full">
+                    <label for="modal-global-sales">Global Total Sales ($M) [Auto-calculated]</label>
+                    <input type="number" step="0.01" id="modal-global-sales" class="form-input" value="0.00" style="background: rgba(6, 182, 212, 0.1); font-weight: 700; color: var(--accent-cyan);" readonly>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn-secondary" id="btn-cancel-modal">Cancel</button>
+                    <button type="submit" class="btn-primary" id="btn-save-game">
+                        <i class="bi bi-check-lg"></i>
+                        <span>Save Record</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Custom App JS -->
+    <script src="/assets/app.js"></script>
+</body>
+</html>
